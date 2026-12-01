@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30 03:07:48",
+  "generated_at": "2026-12-01 10:23:42",
   "timezone": "Asia/Shanghai",
   "query": "(见 keyword_groups)",
-  "total_articles": 70,
+  "total_articles": 73,
   "calendar": {
     "2026-08-04": [
       "43077114"
@@ -15,204 +15,213 @@
       "42679766"
     ],
     "2026-08-07": [
-      "43083207"
+      "43107858"
     ],
     "2026-08-10": [
-      "43031466"
+      "43107814"
     ],
     "2026-08-11": [
-      "42992892"
+      "43083207"
     ],
     "2026-08-12": [
-      "42969221"
+      "43031466"
     ],
     "2026-08-13": [
-      "42906176"
+      "42992892"
     ],
     "2026-08-14": [
-      "42822555"
+      "42969221"
     ],
     "2026-08-17": [
-      "42737515"
+      "42906176"
     ],
     "2026-08-18": [
-      "42586433"
+      "42822555"
     ],
     "2026-08-19": [
-      "42496057"
+      "42737515"
     ],
     "2026-08-20": [
-      "42415423"
+      "42586433"
     ],
     "2026-08-21": [
-      "42415185"
+      "42496057"
     ],
     "2026-08-24": [
-      "43081712"
+      "42415423"
     ],
     "2026-08-25": [
-      "42687332"
+      "42415185"
     ],
     "2026-08-26": [
-      "42563142"
+      "43081712"
     ],
     "2026-08-27": [
-      "42402251"
+      "42687332"
     ],
     "2026-08-28": [
-      "42323147"
+      "42563142"
     ],
     "2026-08-31": [
-      "43074657"
+      "42402251"
     ],
     "2026-09-01": [
-      "42962190"
+      "42323147"
     ],
     "2026-09-02": [
-      "42834531"
+      "43108448"
     ],
     "2026-09-03": [
-      "42570623"
+      "43074657"
     ],
     "2026-09-04": [
-      "42470740"
+      "42962190"
     ],
     "2026-09-07": [
-      "42368154"
+      "42834531"
     ],
     "2026-09-08": [
-      "42346963"
+      "42570623"
     ],
     "2026-09-09": [
-      "42307050"
+      "42470740"
     ],
     "2026-09-10": [
-      "43062593"
+      "42368154"
     ],
     "2026-09-11": [
-      "43061969"
+      "42346963"
     ],
     "2026-09-14": [
-      "43051413"
+      "42307050"
     ],
     "2026-09-15": [
-      "42982626"
+      "43108477"
     ],
     "2026-09-16": [
-      "42951158"
+      "43062593"
     ],
     "2026-09-17": [
-      "42773271"
+      "43061969"
     ],
     "2026-09-18": [
-      "42768232"
+      "43051413"
     ],
     "2026-09-21": [
-      "42745724"
+      "42982626"
     ],
     "2026-09-22": [
-      "42655115"
+      "42951158"
     ],
     "2026-09-23": [
-      "42645420"
+      "42773271"
     ],
     "2026-09-24": [
-      "42489360"
+      "42768232"
     ],
     "2026-09-25": [
-      "42450443"
+      "42745724"
     ],
     "2026-09-28": [
-      "42376876"
+      "42655115"
     ],
     "2026-09-29": [
-      "42332429"
+      "42645420"
     ],
     "2026-09-30": [
-      "42292894"
+      "42489360"
     ],
     "2026-10-01": [
-      "43085032"
+      "42450443"
     ],
     "2026-10-02": [
-      "43067544"
+      "42376876"
     ],
     "2026-10-05": [
-      "43049398"
+      "42332429"
     ],
     "2026-10-06": [
-      "42969552"
+      "43085032"
     ],
     "2026-10-07": [
-      "42958438"
+      "43067544"
     ],
     "2026-10-08": [
-      "42915931"
+      "43049398"
     ],
     "2026-10-09": [
-      "42864475"
+      "42969552"
     ],
     "2026-10-12": [
-      "42754776"
+      "42958438"
     ],
     "2026-10-13": [
-      "42725489"
+      "42915931"
     ],
     "2026-10-14": [
-      "42652006"
+      "42864475"
     ],
     "2026-10-15": [
-      "42546983"
+      "42754776"
     ],
     "2026-10-16": [
-      "42429162"
+      "42725489"
     ],
     "2026-10-19": [
-      "42414861"
+      "42652006"
     ],
     "2026-10-20": [
-      "42345899"
+      "42546983"
     ],
     "2026-10-21": [
-      "43093259"
+      "42429162"
     ],
     "2026-10-22": [
-      "43083725"
+      "42414861"
     ],
     "2026-10-23": [
-      "42911708"
+      "42345899"
     ],
     "2026-10-26": [
-      "42896357"
+      "43093259"
     ],
     "2026-10-27": [
-      "42862297"
+      "43083725"
     ],
     "2026-10-28": [
-      "42825421"
+      "42911708"
     ],
     "2026-10-29": [
-      "42799870"
+      "42896357"
     ],
     "2026-10-30": [
-      "42794422"
+      "42862297"
     ],
     "2026-11-02": [
-      "42667144"
+      "42825421"
     ],
     "2026-11-03": [
-      "42568918"
+      "42799870"
     ],
     "2026-11-04": [
-      "42554770"
+      "42794422"
     ],
     "2026-11-05": [
-      "42487284"
+      "42667144"
     ],
     "2026-11-06": [
-      "42458707"
+      "42568918"
     ],
     "2026-11-09": [
+      "42554770"
+    ],
+    "2026-11-10": [
+      "42487284"
+    ],
+    "2026-11-11": [
+      "42458707"
+    ],
+    "2026-11-12": [
       "42449784"
     ]
   },
@@ -330,6 +339,85 @@
       "pushed_at": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42679766/",
       "doi_url": "https://doi.org/10.1016/j.jchromb.2026.125273"
+    },
+    "43107858": {
+      "pmid": "43107858",
+      "title": "Evaluation of robust polishing steps for multiple antibody purification to establish a two-column process platform.",
+      "abstract": "Traditional monoclonal antibody (mAb) downstream purification commonly employs a three-column process: Protein A capture followed by two polishing chromatography steps. To simplify downstream processing and lower costs at scale, a two-column strategy (Protein A capture plus a single polishing step) can be feasible for certain mAbs. In this study, four representative mAbs with different impurity profiles (SEC monomer range 90%-99%) were evaluated, and a two-column process platform was developed that accommodated varying impurity burdens. We describe decision criteria, demonstrate scenarios in which cation exchange chromatography can be omitted when upstream optimization yields sufficiently high purity (SEC monomer ≥98%) after Protein A, and show that mixed-mode chromatography can serve as the sole polishing step for mAbs with medium post-capture purity (SEC monomer ≥95%). For mAbs with low post-capture purity (SEC monomer <95%), retaining a bind-elute polishing step remains advisable. The advantages, key implementation considerations and potential risks of impurity clearance, especially those pertaining to viral clearance and host cell proteins related to polysorbate degradation, are elaborated on. Overall, a well-qualified two-column platform can increase total yield by 11%, manufacturing throughput by 17%, and reduce manufacturing cost by 14%-16% while supporting accelerated clinical timelines.",
+      "authors": [
+        "Hao Li",
+        "Hanyu Cao",
+        "Fei Huang",
+        "Renning Liu",
+        "Na Liu"
+      ],
+      "journal": "Biotechnology progress",
+      "journal_abbr": "Biotechnol Prog",
+      "pub_date": "2026-11-29",
+      "entrez_date": "2026-11-29",
+      "doi": "10.1002/btpr.88573",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "keywords": [
+        "affinity chromatography",
+        "bioprocessing",
+        "monoclonal antibodies",
+        "polishing chromatography",
+        "purification",
+        "two‐column process"
+      ],
+      "affiliation": "Downstream Process Development (DSPD), WuXi Biologics, Shanghai, China.",
+      "language": "eng",
+      "title_zh": "评估多种抗体纯化的稳健抛光步骤，以建立两柱工艺平台。",
+      "abstract_zh": "传统的单克隆抗体 (mAb) 下游纯化通常采用三柱流程：蛋白 A 捕获，然后是两个抛光层析步骤。为了简化下游处理并大规模降低成本，两柱策略（蛋白 A 捕获加单个精制步骤）对于某些 mAb 来说是可行的。在本研究中，评估了四种具有不同杂质特征（SEC 单体范围 90%-99%）的代表性单克隆抗体，并开发了一个可适应不同杂质含量的两柱工艺平台。我们描述了决策标准，演示了当上游优化在 Protein A 之后产生足够高的纯度（SEC 单体≥98%）时可以省略阳离子交换层析的方案，并表明混合模式层析可以作为具有中等捕获后纯度（SEC 单体≥95%）的 mAb 的唯一精制步骤。对于捕获后纯度较低（SEC 单体 <95%）的 mAb，建议保留结合洗脱精制步骤。\n详细阐述了杂质清除的优点、关键实施考虑因素和潜在风险，特别是与病毒清除和聚山梨醇酯降解相关的宿主细胞蛋白相关的风险。总体而言，合格的两柱平台可以将总产量提高 11%，制造吞吐量提高 17%，并降低制造成本 14%-16%，同时支持加速临床时间表。",
+      "translate_provider": "google",
+      "score": 9,
+      "source": "PubMed",
+      "source_url": "",
+      "pushed_at": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43107858/",
+      "doi_url": "https://doi.org/10.1002/btpr.88573"
+    },
+    "43107814": {
+      "pmid": "43107814",
+      "title": "Exploratory characterization of host cell proteins co-purified with monoclonal antibodies during protein a chromatography by LC-MS/MS.",
+      "abstract": "Host cell proteins (HCPs) are process-related impurities derived from the host cells used to produce biopharmaceuticals. In this exploratory study, we characterized HCPs that remained after Protein A chromatography using four of our proprietary monoclonal antibodies (mAbs). The same HCP solution prepared from Chinese hamster ovary cells was added to each mAb, and all samples were purified under the same conditions. HCP concentrations were measured by enzyme-linked immunosorbent assay. Liquid chromatography-tandem mass spectrometry (LC-MS/MS) identified 578 HCPs across the load, flow-through, and elution fractions analyzed in this study. Of these, 43 HCPs in the elution fractions met the predefined identification and selection criteria for detailed characterization. HCP profiles in the elution fractions differed among the four mAbs. Functional annotation identified proteins involved in inflammatory processes and proteins with theoretical relevance to product quality. Many of these 43 HCPs were annotated as intracellular or membrane-associated, indicating that cell disruption during culture and harvest, as well as the purification process, should be considered when developing a strategy for HCP control. Overall, this study provides exploratory data on individual HCPs that remained after Protein A purification and demonstrates how LC-MS/MS can support the identification and monitoring of HCPs during process development.",
+      "authors": [
+        "Ippei Takeuchi",
+        "Yu Hayashi",
+        "Tomohiro Takasugi",
+        "Yutaka Minote",
+        "Wataru Mizumura",
+        "Hiroyuki Kenmoku",
+        "Shunsuke Ohira"
+      ],
+      "journal": "Preparative biochemistry & biotechnology",
+      "journal_abbr": "Prep Biochem Biotechnol",
+      "pub_date": "2026-11-29",
+      "entrez_date": "2026-11-29",
+      "doi": "10.1080/10826068.2026.2768380",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "keywords": [
+        "Chinese hamster ovary",
+        "Protein A affinity chromatography",
+        "host cell protein",
+        "liquid chromatography-tandem mass spectrometry",
+        "monoclonal antibody"
+      ],
+      "affiliation": "Upstream Bioprocess Science, Chemical & Biological Technology Labs., CMC Development, Astellas Pharma Inc, Ibaraki, Japan.",
+      "language": "eng",
+      "title_zh": "通过 LC-MS/MS 进行蛋白质 a 层析期间与单克隆抗体共纯化的宿主细胞蛋白质的探索性表征。",
+      "abstract_zh": "宿主细胞蛋白 (HCP) 是源自用于生产生物制药的宿主细胞的与工艺相关的杂质。在这项探索性研究中，我们使用我们的四种专有单克隆抗体 (mAb) 对 Protein A 层析后残留的 HCP 进行了表征。将由中国仓鼠卵巢细胞制备的相同 HCP 溶液添加到每种 mAb 中，并在相同条件下纯化所有样品。通过酶联免疫吸附测定法测量 HCP 浓度。液相色谱-串联质谱 (LC-MS/MS) 在本研究分析的上样、流通和洗脱馏分中鉴定出了 578 种 HCP。其中，洗脱组分中的 43 个 HCP 符合详细表征的预定义识别和选择标准。四种 mAb 的洗脱组分中的 HCP 谱不同。功能注释鉴定了参与炎症过程的蛋白质以及与产品质量具有理论相关性的蛋白质。\n这 43 种 HCP 中有许多被注释为细胞内或膜相关的，表明在制定 HCP 控制策略时应考虑培养和收获期间的细胞破坏以及纯化过程。总体而言，本研究提供了 Protein A 纯化后残留的单个 HCP 的探索性数据，并展示了 LC-MS/MS 如何支持工艺开发过程中 HCP 的识别和监测。",
+      "translate_provider": "google",
+      "score": 9,
+      "source": "PubMed",
+      "source_url": "",
+      "pushed_at": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43107814/",
+      "doi_url": "https://doi.org/10.1080/10826068.2026.2768380"
     },
     "43083207": {
       "pmid": "43083207",
@@ -999,6 +1087,48 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42323147/",
       "doi_url": "https://doi.org/10.1016/j.ejpb.2026.115160"
     },
+    "43108448": {
+      "pmid": "43108448",
+      "title": "A Rapid Liquid Chromatography-Tandem Mass Spectrometry Method for Quantifying Obinutuzumab in Human Serum.",
+      "abstract": "Obinutuzumab is a humanized, glycoengineered anti-CD20 monoclonal antibody used to treat B-cell malignancies and active lupus nephritis. Reliable serum quantification is needed for pharmacokinetic studies and for evaluating potential concentration-guided dosing strategies. We developed a liquid chromatography-tandem mass spectrometry method that uses protein G magnetic beads to enrich obinutuzumab from 5 µL of human serum, followed by tryptic digestion and quantification of the surrogate peptide IFPGDGDTDYNGK. Peptides were separated on an ACQUITY UPLC HSS T3 column (2.1 × 50 mm, 1.8 µm) using water and acetonitrile, each containing 0.1% formic acid, and gradient elution. The calibration range was 10.0-1500 µg/mL (r2 > 0.99). Intra-run and inter-run precision and accuracy met the acceptance criteria of the International Council for Harmonization M10 guideline. Matrix effects ranged from 94.3% to 102.9%, and recovery of the protein G capture step ranged from 66.7% to 73.3%. The method was applied to nine serum samples from six patients receiving obinutuzumab. This workflow provides a selective assay for obinutuzumab exposure assessment in pharmacokinetic research and may support future evaluation of therapeutic drug monitoring.",
+      "authors": [
+        "Wei He",
+        "Yu-Jiao Guo",
+        "Yi Ding",
+        "Jin Sun",
+        "Zhou-Yi Qian",
+        "Hai-Yang Fu",
+        "Xiao-Di Zhang",
+        "Yong-Qing Wang",
+        "Lu-Ning Sun"
+      ],
+      "journal": "Journal of separation science",
+      "journal_abbr": "J Sep Sci",
+      "pub_date": "2026-12",
+      "entrez_date": "2026-11-30",
+      "doi": "10.1002/jssc.70596",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "keywords": [
+        "LC‐MS/MS",
+        "immunocapture",
+        "obinutuzumab",
+        "serum",
+        "surrogate peptide"
+      ],
+      "affiliation": "Research Division of Clinical Pharmacology, The First Affiliated Hospital of Nanjing Medical University, Nanjing, China.",
+      "language": "eng",
+      "title_zh": "定量人血清中 Obinutuzumab 的快速液相色谱-串联质谱法。",
+      "abstract_zh": "Obinutuzumab 是一种人源化糖工程抗 CD20 单克隆抗体，用于治疗 B 细胞恶性肿瘤和活动性狼疮肾炎。药代动力学研究和评估潜在的浓度指导给药策略需要可靠的血清定量。我们开发了一种液相色谱-串联质谱方法，使用 Protein G 磁珠从 5 µL 人血清中富集 obinutuzumab，然后对替代肽 IFPGDGDTDYNGK 进行胰蛋白酶消化和定量。在 ACQUITY UPLC HSS T3 柱（2.1 × 50 mm，1.8 µm）上使用水和乙腈（各含 0.1% 甲酸）和梯度洗脱来分离肽。校准范围为 10.0-1500 µg/mL (r2 > 0.99)。批内和批间精密度和准确度均符合国际协调委员会 M10 指南的验收标准。基质效应范围为 94.3% 至 102.9%，蛋白 G 捕获步骤的回收率范围为 66.7% 至 73.3%。该方法适用于来自 6 名接受 obinutuzumab 治疗的患者的 9 份血清样本。\n该工作流程为药代动力学研究中的 obinutuzumab 暴露评估提供了选择性测定，并可能支持未来治疗药物监测的评估。",
+      "translate_provider": "google",
+      "score": 7,
+      "source": "PubMed",
+      "source_url": "",
+      "pushed_at": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43108448/",
+      "doi_url": "https://doi.org/10.1002/jssc.70596"
+    },
     "43074657": {
       "pmid": "43074657",
       "title": "High-Performance Antigen Affinity Chromatography of Monoclonal Antibodies in One- and Multidimensional Configurations.",
@@ -1311,6 +1441,44 @@
       "pushed_at": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42307050/",
       "doi_url": "https://doi.org/10.1002/biot.70265"
+    },
+    "43108477": {
+      "pmid": "43108477",
+      "title": "A Novel Method for Measuring the Amount of Sucrose and Trehalose in Monoclonal Antibodies Using Liquid Chromatography-Tandem Mass Spectrometry Technology.",
+      "abstract": "Sucrose and trehalose are the most widely used glycan protectors in lyophilized monoclonal antibody (mAb) formulations. They effectively reduce aggregation, denaturation, and loss of activity caused by dehydration during lyophilization while preserving the three-dimensional structure of proteins. Developing robust analytical methods for glycan quantification holds critical importance in ensuring mAb therapeutic quality, as excessive excipient concentrations may induce formulation instability and compromise therapeutic efficacy. Conventional analytical approaches, using liquid chromatography (LC) with universal detectors, have limitations in specificity and sensitivity, particularly for complex biological matrices. This study establishes a novel LC-tandem mass spectrometry approach for the simultaneous quantification of sucrose and trehalose in mAb formulations. Solid-phase microextraction plates were used to purify the samples. Chromatographic separation was achieved using an ACQUITY UPLC Glycan BEH Amide Column (150 mm × 2.1 mm I.D.), with a gradient elution of a mobile phase consisting of 0.1% ammonia-acetonitrile. Detection was carried out using electrospray ionization in negative ion mode. Method validation revealed excellent linearity (R2 > 0.999) over the concentration range of 2-500 ng/mL. The method demonstrated sensitivity with a limit of detection of 0.41-0.67 ng/mL and a limit of quantitation of 1.12-1.62 ng/mL. The accuracy recovery rate at low, medium, and high concentration levels ranged from 88.4% to 104.2%, and the relative standard deviations were within the range of 0.9%-3.9%. This highly sensitive and specific analytical platform provides reliable technical support for quality control of sugar excipients in biopharmaceutical manufacturing, enabling accurate excipient quantification critical to maintaining the stability and potency of mAb products.",
+      "authors": [
+        "Danshu Shi",
+        "Huiyu Wang",
+        "Shuping Qu",
+        "Yufei Wang",
+        "Hongyuan Hao",
+        "Changkun Li"
+      ],
+      "journal": "Journal of separation science",
+      "journal_abbr": "J Sep Sci",
+      "pub_date": "2026-12",
+      "entrez_date": "2026-11-30",
+      "doi": "10.1002/jssc.70589",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "keywords": [
+        "UHPLC‐MS/MS",
+        "monoclonal antibodies",
+        "sucrose",
+        "trehalose"
+      ],
+      "affiliation": "Shimadzu (China) Co., Ltd., Beijing Branch, Beijing, China.",
+      "language": "eng",
+      "title_zh": "利用液相色谱-串联质谱技术测定单克隆抗体中蔗糖和海藻糖含量的新方法。",
+      "abstract_zh": "蔗糖和海藻糖是冻干单克隆抗体 (mAb) 制剂中使用最广泛的聚糖保护剂。它们有效减少冻干过程中脱水引起的聚集、变性和活性丧失，同时保留蛋白质的三维结构。开发可靠的聚糖定量分析方法对于确保 mAb 治疗质量至关重要，因为过高的赋形剂浓度可能会导致制剂不稳定并损害治疗效果。使用带有通用检测器的液相色谱 (LC) 的传统分析方法在特异性和灵敏度方面存在局限性，特别是对于复杂的生物基质。本研究建立了一种新颖的 LC 串联质谱方法，用于同时定量 mAb 制剂中的蔗糖和海藻糖。使用固相微萃取板来纯化样品。使用 ACQUITY UPLC 聚糖 BEH 酰胺柱 (150 mm × 2.1 mm I.D.) 进行色谱分离，流动相由 0.1% 氨-乙腈组成进行梯度洗脱。\n使用负离子模式的电喷雾电离进行检测。方法验证显示在 2-500 ng/mL 的浓度范围内具有出色的线性 (R2 > 0.999)。该方法的灵敏度为 0.41-0.67 ng/mL，定量限为 1.12-1.62 ng/mL。低、中、高浓度水平的准确回收率范围为88.4%~104.2%，相对标准偏差在0.9%-3.9%范围内。这种高度灵敏且特异的分析平台为生物制药生产中糖辅料的质量控制提供可靠的技术支持，实现准确的辅料定量，这对于保持 mAb 产品的稳定性和效力至关重要。",
+      "translate_provider": "google",
+      "score": 6,
+      "source": "PubMed",
+      "source_url": "",
+      "pushed_at": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43108477/",
+      "doi_url": "https://doi.org/10.1002/jssc.70589"
     },
     "43062593": {
       "pmid": "43062593",
@@ -1847,47 +2015,6 @@
       "pushed_at": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42332429/",
       "doi_url": "https://doi.org/10.1021/acs.analchem.6c00640"
-    },
-    "42292894": {
-      "pmid": "42292894",
-      "title": "Identification of Fasciola hepatica gut-associated glycoproteins as potential vaccine candidates by lectin-affinity chromatography, flukicidal monoclonal antibodies, and affinity-enrichment mass spectrometry.",
-      "abstract": "A significant economic impact to the agriculture and declining drug efficacy due to anthelmintic resistance lead to the search for novel intervention approaches against the zoonotic liver fluke Fasciola hepatica. A cost-effective strategy is to induce protective immunity by vaccination. However, adaptation of the parasite to evade the host immune response hampers classical vaccine development. Therefore, an ideal protective epitope would not be subjected to this evolutionary selection. Antigens, which are not exposed to the host's immune system during a natural parasite infection, but which could be attacked by vaccine antibodies, have been shown to be valid candidates, especially those expressed in the gut of blood-feeding and tissue-dwelling helminths. Overall, helminth gut-associated glycoproteins-including hidden antigens-serve as a rich source for novel anthelminthic vaccine candidates. Here, we purified F. hepatica gut-associated glycoproteins assisted by lectin-affinity chromatography and specific monoclonal antibodies (mAbs). The protective capacity was demonstrated in vitro by feeding the mAbs to cultured F. hepatica, which impaired fluke survival assessed by reduced motility, fecundity, and reduced active secretion. Furthermore, we could demonstrate a binding of different mAbs to F. hepatica gut structures, indicating that liver flukes dine from their environment. Characterisation of the complex gut-associated glycoproteins by a quantitative affinity-enrichment proteomics approach revealed a list of 36 proteins with potential for further vaccine development. Given a conservation of many of these candidates in different F. hepatica life stages indicated by available transcriptomic data, such parasite gut-associated glycoproteins serve as a rich source for novel vaccines, directed also against early developmental stages responsible for pathological liver damage.",
-      "authors": [
-        "Sonja G Rechsteiner",
-        "Sina Hasler",
-        "Peter Gehrig",
-        "Peter Deplazes",
-        "Ramon M Eichenberger"
-      ],
-      "journal": "Frontiers in parasitology",
-      "journal_abbr": "Front Parasitol",
-      "pub_date": "2026-05-29",
-      "entrez_date": "2026-06-15",
-      "doi": "10.3389/fpara.2026.1746419",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "keywords": [
-        "Fasciola hepatica",
-        "LFQ-proteomics",
-        "gut protein",
-        "liver fluke",
-        "mass spectrometry",
-        "monoclonal antibody",
-        "pull-down",
-        "vaccine"
-      ],
-      "affiliation": "Institute of Parasitology, Vetsuisse Faculty, University of Zurich, Zurich, Switzerland.",
-      "language": "eng",
-      "title_zh": "通过凝集素亲和层析、杀吸虫单克隆抗体和亲和富集质谱法鉴定肝片形吸虫肠道相关糖蛋白作为潜在候选疫苗。",
-      "abstract_zh": "对农业的重大经济影响和由于抗蠕虫药耐药性而导致的药效下降导致人们寻找针对人畜共患肝吸虫肝片形吸虫的新干预方法。一种具有成本效益的策略是通过疫苗接种诱导保护性免疫力。然而，寄生虫逃避宿主免疫反应的适应阻碍了经典疫苗的开发。因此，理想的保护性表位不会受到这种进化选择。抗原在自然寄生虫感染期间不会暴露于宿主的免疫系统，但可能会受到疫苗抗体的攻击，已被证明是有效的候选者，特别是那些在吸血和组织居住的蠕虫肠道中表达的抗原。总体而言，蠕虫肠道相关糖蛋白（包括隐藏抗原）是新型驱虫疫苗候选物的丰富来源。在这里，我们在凝集素亲和层析和特异性单克隆抗体 (mAb) 的辅助下纯化了肝镰刀菌肠道相关糖蛋白。通过将单克隆抗体喂入培养的F. 体外，证明了其保护能力。\n肝吸虫，通过减少运动性、繁殖力和减少主动分泌来评估吸虫存活率。此外，我们可以证明不同的单克隆抗体与肝吸虫肠道结构的结合，表明肝吸虫从其环境中进食。通过定量亲和富集蛋白质组学方法对复杂的肠道相关糖蛋白进行表征，揭示了 36 种具有进一步疫苗开发潜力的蛋白质列表。鉴于现有转录组数据表明，许多这些候选物在不同的肝镰刀菌生命阶段具有保守性，因此这些寄生虫肠道相关糖蛋白可以作为新型疫苗的丰富来源，也可针对导致病理性肝损伤的早期发育阶段。",
-      "translate_provider": "",
-      "score": 6,
-      "source": "PubMed",
-      "source_url": "",
-      "pushed_at": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42292894/",
-      "doi_url": "https://doi.org/10.3389/fpara.2026.1746419"
     },
     "43085032": {
       "pmid": "43085032",
