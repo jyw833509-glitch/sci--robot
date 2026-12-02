@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01 10:23:42",
+  "generated_at": "2026-12-02 17:15:13",
   "timezone": "Asia/Shanghai",
   "query": "(见 keyword_groups)",
-  "total_articles": 73,
+  "total_articles": 75,
   "calendar": {
     "2026-08-04": [
       "43077114"
@@ -54,174 +54,180 @@
       "42415185"
     ],
     "2026-08-26": [
-      "43081712"
+      "43117417"
     ],
     "2026-08-27": [
-      "42687332"
+      "43081712"
     ],
     "2026-08-28": [
-      "42563142"
+      "42687332"
     ],
     "2026-08-31": [
-      "42402251"
+      "42563142"
     ],
     "2026-09-01": [
-      "42323147"
+      "42402251"
     ],
     "2026-09-02": [
-      "43108448"
+      "42323147"
     ],
     "2026-09-03": [
-      "43074657"
+      "43117486"
     ],
     "2026-09-04": [
-      "42962190"
+      "43108448"
     ],
     "2026-09-07": [
-      "42834531"
+      "43074657"
     ],
     "2026-09-08": [
-      "42570623"
+      "42962190"
     ],
     "2026-09-09": [
-      "42470740"
+      "42834531"
     ],
     "2026-09-10": [
-      "42368154"
+      "42570623"
     ],
     "2026-09-11": [
-      "42346963"
+      "42470740"
     ],
     "2026-09-14": [
-      "42307050"
+      "42368154"
     ],
     "2026-09-15": [
-      "43108477"
+      "42346963"
     ],
     "2026-09-16": [
-      "43062593"
+      "43108477"
     ],
     "2026-09-17": [
-      "43061969"
+      "43062593"
     ],
     "2026-09-18": [
-      "43051413"
+      "43061969"
     ],
     "2026-09-21": [
-      "42982626"
+      "43051413"
     ],
     "2026-09-22": [
-      "42951158"
+      "42982626"
     ],
     "2026-09-23": [
-      "42773271"
+      "42951158"
     ],
     "2026-09-24": [
-      "42768232"
+      "42773271"
     ],
     "2026-09-25": [
-      "42745724"
+      "42768232"
     ],
     "2026-09-28": [
-      "42655115"
+      "42745724"
     ],
     "2026-09-29": [
-      "42645420"
+      "42655115"
     ],
     "2026-09-30": [
-      "42489360"
+      "42645420"
     ],
     "2026-10-01": [
-      "42450443"
+      "42489360"
     ],
     "2026-10-02": [
-      "42376876"
+      "42450443"
     ],
     "2026-10-05": [
-      "42332429"
+      "42376876"
     ],
     "2026-10-06": [
-      "43085032"
+      "42332429"
     ],
     "2026-10-07": [
-      "43067544"
+      "43085032"
     ],
     "2026-10-08": [
-      "43049398"
+      "43067544"
     ],
     "2026-10-09": [
-      "42969552"
+      "43049398"
     ],
     "2026-10-12": [
-      "42958438"
+      "42969552"
     ],
     "2026-10-13": [
-      "42915931"
+      "42958438"
     ],
     "2026-10-14": [
-      "42864475"
+      "42915931"
     ],
     "2026-10-15": [
-      "42754776"
+      "42864475"
     ],
     "2026-10-16": [
-      "42725489"
+      "42754776"
     ],
     "2026-10-19": [
-      "42652006"
+      "42725489"
     ],
     "2026-10-20": [
-      "42546983"
+      "42652006"
     ],
     "2026-10-21": [
-      "42429162"
+      "42546983"
     ],
     "2026-10-22": [
-      "42414861"
+      "42429162"
     ],
     "2026-10-23": [
-      "42345899"
+      "42414861"
     ],
     "2026-10-26": [
-      "43093259"
+      "42345899"
     ],
     "2026-10-27": [
-      "43083725"
+      "43122884"
     ],
     "2026-10-28": [
-      "42911708"
+      "43093259"
     ],
     "2026-10-29": [
-      "42896357"
+      "43083725"
     ],
     "2026-10-30": [
-      "42862297"
+      "42911708"
     ],
     "2026-11-02": [
-      "42825421"
+      "42896357"
     ],
     "2026-11-03": [
-      "42799870"
+      "42862297"
     ],
     "2026-11-04": [
-      "42794422"
+      "42825421"
     ],
     "2026-11-05": [
-      "42667144"
+      "42799870"
     ],
     "2026-11-06": [
-      "42568918"
+      "42794422"
     ],
     "2026-11-09": [
-      "42554770"
+      "42667144"
     ],
     "2026-11-10": [
-      "42487284"
+      "42568918"
     ],
     "2026-11-11": [
-      "42458707"
+      "42554770"
     ],
     "2026-11-12": [
+      "42487284"
+    ],
+    "2026-11-13": [
+      "42458707"
+    ],
+    "2026-11-16": [
       "42449784"
     ]
   },
@@ -371,7 +377,7 @@
       "language": "eng",
       "title_zh": "评估多种抗体纯化的稳健抛光步骤，以建立两柱工艺平台。",
       "abstract_zh": "传统的单克隆抗体 (mAb) 下游纯化通常采用三柱流程：蛋白 A 捕获，然后是两个抛光层析步骤。为了简化下游处理并大规模降低成本，两柱策略（蛋白 A 捕获加单个精制步骤）对于某些 mAb 来说是可行的。在本研究中，评估了四种具有不同杂质特征（SEC 单体范围 90%-99%）的代表性单克隆抗体，并开发了一个可适应不同杂质含量的两柱工艺平台。我们描述了决策标准，演示了当上游优化在 Protein A 之后产生足够高的纯度（SEC 单体≥98%）时可以省略阳离子交换层析的方案，并表明混合模式层析可以作为具有中等捕获后纯度（SEC 单体≥95%）的 mAb 的唯一精制步骤。对于捕获后纯度较低（SEC 单体 <95%）的 mAb，建议保留结合洗脱精制步骤。\n详细阐述了杂质清除的优点、关键实施考虑因素和潜在风险，特别是与病毒清除和聚山梨醇酯降解相关的宿主细胞蛋白相关的风险。总体而言，合格的两柱平台可以将总产量提高 11%，制造吞吐量提高 17%，并降低制造成本 14%-16%，同时支持加速临床时间表。",
-      "translate_provider": "google",
+      "translate_provider": "",
       "score": 9,
       "source": "PubMed",
       "source_url": "",
@@ -411,7 +417,7 @@
       "language": "eng",
       "title_zh": "通过 LC-MS/MS 进行蛋白质 a 层析期间与单克隆抗体共纯化的宿主细胞蛋白质的探索性表征。",
       "abstract_zh": "宿主细胞蛋白 (HCP) 是源自用于生产生物制药的宿主细胞的与工艺相关的杂质。在这项探索性研究中，我们使用我们的四种专有单克隆抗体 (mAb) 对 Protein A 层析后残留的 HCP 进行了表征。将由中国仓鼠卵巢细胞制备的相同 HCP 溶液添加到每种 mAb 中，并在相同条件下纯化所有样品。通过酶联免疫吸附测定法测量 HCP 浓度。液相色谱-串联质谱 (LC-MS/MS) 在本研究分析的上样、流通和洗脱馏分中鉴定出了 578 种 HCP。其中，洗脱组分中的 43 个 HCP 符合详细表征的预定义识别和选择标准。四种 mAb 的洗脱组分中的 HCP 谱不同。功能注释鉴定了参与炎症过程的蛋白质以及与产品质量具有理论相关性的蛋白质。\n这 43 种 HCP 中有许多被注释为细胞内或膜相关的，表明在制定 HCP 控制策略时应考虑培养和收获期间的细胞破坏以及纯化过程。总体而言，本研究提供了 Protein A 纯化后残留的单个 HCP 的探索性数据，并展示了 LC-MS/MS 如何支持工艺开发过程中 HCP 的识别和监测。",
-      "translate_provider": "google",
+      "translate_provider": "",
       "score": 9,
       "source": "PubMed",
       "source_url": "",
@@ -877,6 +883,45 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42415185/",
       "doi_url": "https://doi.org/10.1002/btpr.88537"
     },
+    "43117417": {
+      "pmid": "43117417",
+      "title": "Evaluation of Various Reducing Agents on Disulfide Exchanged Engineered Cysteine Monoclonal Antibody Variants in Antibody-RNA Conjugate Synthesis.",
+      "abstract": "Described here is a plate-based screening method for the evaluation of disulfide reduction, re-oxidation, and conjugation sequences for three distinct engineered cysteine monoclonal antibodies (eCys mAbs) that differ in isotype, eCys site location, eCys disulfide cap, and sequence truncation. A reduction monitoring methodology was used that coupled cation exchange chromatography (CEX) and non-reduced capillary electrophoresis with sodium dodecyl sulfate (CE-SDS-NR) that was able to identify and measure the selectivity and extent of disulfide reduction using a small bank of common reducing agents featuring various structural and chemical characteristics. The products of reduction were then conjugated to a maleimide-based siRNA payload, and the conjugation was assayed by anion exchange chromatography (AEX). The culmination of this study identified specific pairs of disulfide cap reductant combinations that yield selective reduction, compared the efficiency of well-established reductants, and enabled a platform method for building rational selective reduction designs.",
+      "authors": [
+        "Nicholas J Kuehl",
+        "Elizabathe Davis",
+        "Jennifer A Pereira",
+        "Lingyi Sun",
+        "Tara MacCulloch",
+        "Jonathan E Lawrence",
+        "Sean O Crowe",
+        "Matt Whitaker",
+        "Hao Liu",
+        "Kathleen T Grassmyer",
+        "Carolina G Vega",
+        "Kevin P Cole"
+      ],
+      "journal": "Bioconjugate chemistry",
+      "journal_abbr": "Bioconjug Chem",
+      "pub_date": "2026-12-01",
+      "entrez_date": "2026-12-01",
+      "doi": "10.1021/acs.bioconjchem.6c00574",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "keywords": [],
+      "affiliation": "Bioproduct Research and Development, Lilly Research Laboratories, Eli Lilly and Company, Indianapolis, Indiana46285, United States.",
+      "language": "eng",
+      "title_zh": "抗体-RNA 缀合物合成中各种还原剂对二硫键交换工程半胱氨酸单克隆抗体变体的评价。",
+      "abstract_zh": "这里描述的是一种基于板的筛选方法，用于评估三种不同的工程化半胱氨酸单克隆抗体 (eCys mAb) 的二硫键还原、再氧化和缀合序列，这三种抗体在同种型、eCys 位点位置、eCys 二硫键帽和序列截断方面有所不同。采用还原监测方法，将阳离子交换色谱 (CEX) 和非还原毛细管电泳与十二烷基硫酸钠 (CE-SDS-NR) 结合起来，能够使用一小部分具有各种结构和化学特征的常见还原剂来识别和测量二硫化物还原的选择性和程度。然后将还原产物与基于马来酰亚胺的 siRNA 有效负载缀合，并通过阴离子交换色谱 (AEX) 分析缀合情况。这项研究的最终成果是确定了可产生选择性还原的特定二硫键还原剂组合对，比较了成熟还原剂的效率，并为构建合理的选择性还原设计提供了平台方法。",
+      "translate_provider": "google",
+      "score": 8,
+      "source": "PubMed",
+      "source_url": "",
+      "pushed_at": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43117417/",
+      "doi_url": "https://doi.org/10.1021/acs.bioconjchem.6c00574"
+    },
     "43081712": {
       "pmid": "43081712",
       "title": "A Three-Level Hierarchical Calibration Framework Enables Robust Mechanistic Modeling of Multi-Component Protein Ion-Exchange Chromatography.",
@@ -1087,6 +1132,58 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42323147/",
       "doi_url": "https://doi.org/10.1016/j.ejpb.2026.115160"
     },
+    "43117486": {
+      "pmid": "43117486",
+      "title": "Efficient Recombinant Production of Nipah Virus Glycoprotein, its Purification, Biophysical, and Functional Characterization.",
+      "abstract": "The Nipah virus glycoprotein (NiV G) ectodomain plays a crucial role in viral attachment and entry into the host cell, making it a major antigenic target for therapeutic antibodies and vaccine development. In this study, we performed high-yield expression and purification of the NiV G ectodomain in the mammalian expression system. The homogeneously purified NiV G was extensively characterised for its biochemical and biophysical properties. Structure folding, stability, oligomeric assembly, and structural integrity were further assessed using Circular Dichroism (CD) spectroscopy, Differential Scanning Calorimetry (DSC), native PAGE, Size-Exclusion Chromatography (SEC), and Negative-Stain Electron Microscopy (NSEM). For functional characterization, the antigenicity of the purified NiV G was analyzed through Enzyme-linked Immunosorbent Assay (ELISA), Co-Immunoprecipitation (Co-IP), and Biolayer Interferometry (BLI) assays, where it exhibited efficient binding with a well-characterised, humanised neutralizing mAb, m102.4 and nAH1.3. Finally, the potency of the purified NiV G ectodomain in blocking viral entry was examined using a competitive viral inhibition assay with pseudotyped NiV particles.",
+      "authors": [
+        "Anjali Saroj",
+        "Archana Rout",
+        "Anusha Jindal",
+        "Disharee Mallick",
+        "Chandrasekaran Arrchana",
+        "Santanu Kuilya",
+        "Urvashi Yadav",
+        "Surekha Verma",
+        "Megha Gupta",
+        "Vivek Kumar",
+        "Rishav Madhukalya",
+        "Muskan Kalra",
+        "Arpan Kayastha",
+        "Pravindra Kumar",
+        "Gayatree Mishra",
+        "Debasis Nayak",
+        "Guruprasad R Medigeshi",
+        "Dilip Kumar",
+        "Rajesh Kumar"
+      ],
+      "journal": "Applied biochemistry and biotechnology",
+      "journal_abbr": "Appl Biochem Biotechnol",
+      "pub_date": "2026-12-01",
+      "entrez_date": "2026-12-01",
+      "doi": "10.1007/s12010-026-05961-x",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "keywords": [
+        "Glycoprotein",
+        "High-yield expression",
+        "Inhibition assay",
+        "Mammalian expression",
+        "Nipah virus"
+      ],
+      "affiliation": "Department of Biosciences and Bioengineering, Indian Institute of Technology, Roorkee, 247667, Uttarakhand, India.",
+      "language": "eng",
+      "title_zh": "尼帕病毒糖蛋白的高效重组表达、纯化、生物物理和功能表征。",
+      "abstract_zh": "尼帕病毒糖蛋白（NiV G）胞外域在病毒附着和侵入宿主细胞中起着至关重要的作用，因此它是治疗性抗体和疫苗开发的主要抗原靶点。在本研究中，我们在哺乳动物表达系统中进行了NiV G胞外域的高产表达和纯化。对均质纯化的NiV G的生化和生物物理特性进行了广泛的表征。\n使用圆二色性（CD）光谱、差示扫描量热法（DSC）、天然PAGE、尺寸排阻色谱（SEC）和负染色电子显微镜（NSEM）进一步评估了结构折叠、稳定性、寡聚体组装和结构完整性。\n为了进行功能表征，通过酶联免疫吸附试验（ELISA）、共免疫沉淀（Co-IP）和生物层干涉（BLI）试验分析了纯化NiV G的抗原性，其中其表现出与表征明确的人源化中和mAb m102.4和nAH1.3的高效结合。\n最后，使用假型NiV颗粒的竞争性病毒抑制测定，检测了纯化的NiV G胞外域在阻断病毒侵入方面的效力。",
+      "translate_provider": "mymemory",
+      "score": 7,
+      "source": "PubMed",
+      "source_url": "",
+      "pushed_at": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43117486/",
+      "doi_url": "https://doi.org/10.1007/s12010-026-05961-x"
+    },
     "43108448": {
       "pmid": "43108448",
       "title": "A Rapid Liquid Chromatography-Tandem Mass Spectrometry Method for Quantifying Obinutuzumab in Human Serum.",
@@ -1121,7 +1218,7 @@
       "language": "eng",
       "title_zh": "定量人血清中 Obinutuzumab 的快速液相色谱-串联质谱法。",
       "abstract_zh": "Obinutuzumab 是一种人源化糖工程抗 CD20 单克隆抗体，用于治疗 B 细胞恶性肿瘤和活动性狼疮肾炎。药代动力学研究和评估潜在的浓度指导给药策略需要可靠的血清定量。我们开发了一种液相色谱-串联质谱方法，使用 Protein G 磁珠从 5 µL 人血清中富集 obinutuzumab，然后对替代肽 IFPGDGDTDYNGK 进行胰蛋白酶消化和定量。在 ACQUITY UPLC HSS T3 柱（2.1 × 50 mm，1.8 µm）上使用水和乙腈（各含 0.1% 甲酸）和梯度洗脱来分离肽。校准范围为 10.0-1500 µg/mL (r2 > 0.99)。批内和批间精密度和准确度均符合国际协调委员会 M10 指南的验收标准。基质效应范围为 94.3% 至 102.9%，蛋白 G 捕获步骤的回收率范围为 66.7% 至 73.3%。该方法适用于来自 6 名接受 obinutuzumab 治疗的患者的 9 份血清样本。\n该工作流程为药代动力学研究中的 obinutuzumab 暴露评估提供了选择性测定，并可能支持未来治疗药物监测的评估。",
-      "translate_provider": "google",
+      "translate_provider": "",
       "score": 7,
       "source": "PubMed",
       "source_url": "",
@@ -1403,45 +1500,6 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42346963/",
       "doi_url": "https://doi.org/10.3390/membranes16060207"
     },
-    "42307050": {
-      "pmid": "42307050",
-      "title": "Attenuation of Triple Selection Markers to Enhance mAb Expression in Tyrosine-Based Selection Systems via an Inducible CRISPRi Platform.",
-      "abstract": "Chinese hamster ovary (CHO) cells are the predominant host for monoclonal antibody (mAb) production, where the choice of selection system is critical. While metabolic selection systems are favored over antibiotic-based ones to avoid purification and safety issues, traditional single-marker systems poorly regulate the light-to-heavy chain (LC/HC) ratio, which is key for yield. Although novel multi-marker systems can address this, they often lack strategies to enhance expression. To overcome these limitations, our study employed a triple-marker system based on the tyrosine biosynthetic pathway to regulate the LC/HC ratio and eliminate the need for alkaline concentrated tyrosine feeding. Furthermore, we introduced an inducible CRISPR interference (iCRISPRi) platform, which integrates SV40 promoter-targeting CRISPRi with a Tet-on system, to enhance its efficiency. This strategy upregulated three fluorescent reporter genes, resulting in a selected mini-pool with 84.84% higher cell-specific productivity and 87.50% higher final titer in tyrosine-free perfusion culture. Mechanistically, doxycycline (Dox)-induced dCas9 expression inhibited the transcription of SV40-driven markers, enriching cells with high marker integration under tyrosine deprivation and consequently increasing HC and LC gene copy numbers to boost mAb yields. This iCRISPRi strategy serves as a potential enhancer for SV40 promoter-driven systems, offering novel insights for optimizing metabolic selection.",
-      "authors": [
-        "Lei Cao",
-        "Liang Zhao",
-        "Yan Zhou",
-        "Qian Ye",
-        "Wen-Song Tan"
-      ],
-      "journal": "Biotechnology journal",
-      "journal_abbr": "Biotechnol J",
-      "pub_date": "2026-06",
-      "entrez_date": "2026-06-17",
-      "doi": "10.1002/biot.70265",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "keywords": [
-        "CHO cell line development",
-        "CRISPR interference",
-        "metabolic selection system",
-        "monoclonal antibody",
-        "selection marker",
-        "tyrosine biosynthesis"
-      ],
-      "affiliation": "State Key Laboratory of Bioreactor Engineering, East China University of Science and Technology, Shanghai, China.",
-      "language": "eng",
-      "title_zh": "通过诱导型 CRISPRi 平台减弱三重选择标记以增强基于酪氨酸的选择系统中的 mAb 表达。",
-      "abstract_zh": "中国仓鼠卵巢 (CHO) 细胞是单克隆抗体 (mAb) 生产的主要宿主，其中选择系统的选择至关重要。虽然代谢选择系统比基于抗生素的系统更受青睐，以避免纯化和安全问题，但传统的单标记系统很难调节轻链与重链 (LC/HC) 的比率，而轻链与重链 (LC/HC) 的比率是产量的关键。尽管新型多标记系统可以解决这个问题，但它们通常缺乏增强表达的策略。为了克服这些限制，我们的研究采用了基于酪氨酸生物合成途径的三标记系统来调节 LC/HC 比率并消除对碱性浓缩酪氨酸喂养的需要。此外，我们引入了诱导型 CRISPR 干扰 (iCRISPRi) 平台，该平台将 SV40 启动子靶向 CRISPRi 与 Tet-on 系统集成，以提高其效率。该策略上调了三个荧光报告基因，导致选定的迷你库在无酪氨酸灌注培养中细胞比生产率提高了 84.84%，最终滴度提高了 87.50%。\n从机制上讲，多西环素 (Dox) 诱导的 dCas9 表达抑制 SV40 驱动的标记物的转录，在酪氨酸剥夺下富集具有高标记物整合的细胞，从而增加 HC 和 LC 基因拷贝数，从而提高 mAb 产量。这种 iCRISPRi 策略可作为 SV40 启动子驱动系统的潜在增强剂，为优化代谢选择提供新的见解。",
-      "translate_provider": "",
-      "score": 7,
-      "source": "PubMed",
-      "source_url": "",
-      "pushed_at": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42307050/",
-      "doi_url": "https://doi.org/10.1002/biot.70265"
-    },
     "43108477": {
       "pmid": "43108477",
       "title": "A Novel Method for Measuring the Amount of Sucrose and Trehalose in Monoclonal Antibodies Using Liquid Chromatography-Tandem Mass Spectrometry Technology.",
@@ -1472,7 +1530,7 @@
       "language": "eng",
       "title_zh": "利用液相色谱-串联质谱技术测定单克隆抗体中蔗糖和海藻糖含量的新方法。",
       "abstract_zh": "蔗糖和海藻糖是冻干单克隆抗体 (mAb) 制剂中使用最广泛的聚糖保护剂。它们有效减少冻干过程中脱水引起的聚集、变性和活性丧失，同时保留蛋白质的三维结构。开发可靠的聚糖定量分析方法对于确保 mAb 治疗质量至关重要，因为过高的赋形剂浓度可能会导致制剂不稳定并损害治疗效果。使用带有通用检测器的液相色谱 (LC) 的传统分析方法在特异性和灵敏度方面存在局限性，特别是对于复杂的生物基质。本研究建立了一种新颖的 LC 串联质谱方法，用于同时定量 mAb 制剂中的蔗糖和海藻糖。使用固相微萃取板来纯化样品。使用 ACQUITY UPLC 聚糖 BEH 酰胺柱 (150 mm × 2.1 mm I.D.) 进行色谱分离，流动相由 0.1% 氨-乙腈组成进行梯度洗脱。\n使用负离子模式的电喷雾电离进行检测。方法验证显示在 2-500 ng/mL 的浓度范围内具有出色的线性 (R2 > 0.999)。该方法的灵敏度为 0.41-0.67 ng/mL，定量限为 1.12-1.62 ng/mL。低、中、高浓度水平的准确回收率范围为88.4%~104.2%，相对标准偏差在0.9%-3.9%范围内。这种高度灵敏且特异的分析平台为生物制药生产中糖辅料的质量控制提供可靠的技术支持，实现准确的辅料定量，这对于保持 mAb 产品的稳定性和效力至关重要。",
-      "translate_provider": "google",
+      "translate_provider": "",
       "score": 6,
       "source": "PubMed",
       "source_url": "",
@@ -1587,16 +1645,16 @@
         "Journal Article"
       ],
       "keywords": [
+        "Biopharmaceutical characterization",
         "CMC",
+        "Charge variant",
+        "Functional assessment",
+        "Glucuronidation",
         "Monoclonal antibody",
-        "biopharmaceutical characterization",
-        "charge variant",
-        "functional assessment",
-        "glucuronidation",
-        "peptide mapping",
-        "post-translational modification",
-        "process origin",
-        "structural characterization"
+        "Peptide mapping",
+        "Post-translational modification",
+        "Process origin",
+        "Structural characterization"
       ],
       "affiliation": "Institute of Biopharmaceutical Research, Qilu Pharmaceutical Co, Ltd, Jinan Shandong, China.",
       "language": "eng",
@@ -2548,6 +2606,47 @@
       "pushed_at": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42345899/",
       "doi_url": "https://doi.org/10.3390/bios16060343"
+    },
+    "43122884": {
+      "pmid": "43122884",
+      "title": "Effects of PTMs on mAb-Ligand Binding Assessed by SEC with LC-MS/MS and Correlation to Affinity and Potency Measurements.",
+      "abstract": "Therapeutic monoclonal antibodies (mAbs) accumulate a wide variety of chemical and post-translational modifications (PTMs) during production, storage, and in vivo after administration to patients. In this study, we applied size exclusion chromatography (SEC) to isolate subpopulations of different binding stoichiometries of mAb-target complexes after subjecting the mAbs to stresses relevant to manufacturing and physiological conditions. The SEC-fractionated subpopulations were analyzed by LC-MS/MS peptide mapping to identify critical PTMs that decrease ligand binding. Modifications in complementarity determining regions (CDRs) at light chain (LC) N33, heavy chain (HC) W103, and HC N104 were observed to be enriched in the SEC mAb fractions that did not bind the ligand, indicating these modifications diminish binding to the ligand. Total deamidation of N33 resulted in a moderate decrease in binding; however, when delineated into the individual D33 and isoD33 components via electron-transfer dissociation (ETD), only the isoD product was observed to significantly impact binding. Surface plasmon resonance (SPR), bead-based receptor-ligand binding, and cell-based receptor activation assays were utilized to measure the functional impact of the identified PTMs, which indicated a slight decrease in binding capacity and potency for the stressed mAbs, mirroring the trend observed by the SEC and LC-MS methods. The combination of the SEC assay and the traditional binding and potency assays provides a more complete view of the site-specific and modification-specific attributes in the context of their functional impact on decreased mAb-ligand binding and overall potency.",
+      "authors": [
+        "Daniel W Woodall",
+        "David Fong",
+        "Pani Kiaei",
+        "Alexander Shcherbakov",
+        "Hong Yu Wang",
+        "Andrew B Dykstra",
+        "Prashant N Jethva",
+        "Joshua M Tokuda",
+        "Nicholas J Clark",
+        "Kelli Matthies",
+        "Qing Chen",
+        "Brian Bennett",
+        "Jonathan E Phillips",
+        "Pavel V Bondarenko"
+      ],
+      "journal": "Journal of the American Society for Mass Spectrometry",
+      "journal_abbr": "J Am Soc Mass Spectrom",
+      "pub_date": "2026-12-02",
+      "entrez_date": "2026-12-02",
+      "doi": "10.1021/jasms.6c00331",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "keywords": [],
+      "affiliation": "Attribute Sciences, Process Development, Amgen Inc., Thousand Oaks, California91320, United States.",
+      "language": "eng",
+      "title_zh": "通过 LC-MS/MS 的 SEC 评估 PTM 对 mAb-配体结合的影响，并与亲和力和效价测量结果进行关联。",
+      "abstract_zh": "在生产、储存以及向患者给药后的体内过程中，治疗性单克隆抗体 (mAb) 会积累各种化学修饰和翻译后修饰 (PTM)。在本研究中，我们将单克隆抗体 (mAb) 置于与生产和生理条件相关的应力下，然后采用尺寸排阻色谱法 (SEC) 分离具有不同结合化学计量比的 mAb-靶标复合物亚群。\n通过LC-MS/MS肽图分析SEC分级的亚群，以鉴定降低配体结合的关键PTM。观察到轻链 (LC) N33、重链 (HC) W103 和 HC N104 处的互补性决定区 (CDR) 的修饰在不与配体结合的 SEC mAb 级分中富集，这表明这些修饰削弱了与配体的结合。\nN33的完全脱酰胺导致结合力中度降低；然而，通过电子转移解离（ETD）将其划分为D33和异D33的单个组分时，仅观察到异D产物对结合力有显著影响。\n利用表面等离子体共振 (SPR)、基于微珠的受体-配体结合和基于细胞的受体活化测定来测量所鉴定 PTM 的功能影响，结果表明受应激的 mAb 的结合能力和效力略有下降，这与 SEC 和 LC-MS 方法观察到的趋势相一致。\nSEC 检测与传统结合和效价检测相结合，提供了在对 mAb-配体结合和总体效价的降低产生功能性影响的背景下，位点特异性和修饰特异性属性的更全面视图。",
+      "translate_provider": "mymemory",
+      "score": 4,
+      "source": "PubMed",
+      "source_url": "",
+      "pushed_at": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43122884/",
+      "doi_url": "https://doi.org/10.1021/jasms.6c00331"
     },
     "43093259": {
       "pmid": "43093259",
