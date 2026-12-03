@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02 17:15:13",
+  "generated_at": "2026-12-03 21:20:07",
   "timezone": "Asia/Shanghai",
   "query": "(见 keyword_groups)",
-  "total_articles": 75,
+  "total_articles": 72,
   "calendar": {
     "2026-08-04": [
       "43077114"
@@ -69,165 +69,156 @@
       "42402251"
     ],
     "2026-09-02": [
-      "42323147"
-    ],
-    "2026-09-03": [
       "43117486"
     ],
-    "2026-09-04": [
+    "2026-09-03": [
       "43108448"
     ],
-    "2026-09-07": [
+    "2026-09-04": [
       "43074657"
     ],
-    "2026-09-08": [
+    "2026-09-07": [
       "42962190"
     ],
-    "2026-09-09": [
+    "2026-09-08": [
       "42834531"
     ],
-    "2026-09-10": [
+    "2026-09-09": [
       "42570623"
     ],
-    "2026-09-11": [
+    "2026-09-10": [
       "42470740"
     ],
-    "2026-09-14": [
+    "2026-09-11": [
       "42368154"
     ],
-    "2026-09-15": [
+    "2026-09-14": [
       "42346963"
     ],
-    "2026-09-16": [
+    "2026-09-15": [
       "43108477"
     ],
-    "2026-09-17": [
+    "2026-09-16": [
       "43062593"
     ],
-    "2026-09-18": [
+    "2026-09-17": [
       "43061969"
     ],
-    "2026-09-21": [
+    "2026-09-18": [
       "43051413"
     ],
-    "2026-09-22": [
+    "2026-09-21": [
       "42982626"
     ],
-    "2026-09-23": [
+    "2026-09-22": [
       "42951158"
     ],
-    "2026-09-24": [
+    "2026-09-23": [
       "42773271"
     ],
-    "2026-09-25": [
+    "2026-09-24": [
       "42768232"
     ],
-    "2026-09-28": [
+    "2026-09-25": [
       "42745724"
     ],
-    "2026-09-29": [
+    "2026-09-28": [
       "42655115"
     ],
-    "2026-09-30": [
+    "2026-09-29": [
       "42645420"
     ],
-    "2026-10-01": [
+    "2026-09-30": [
       "42489360"
     ],
-    "2026-10-02": [
+    "2026-10-01": [
       "42450443"
     ],
-    "2026-10-05": [
+    "2026-10-02": [
       "42376876"
     ],
-    "2026-10-06": [
-      "42332429"
-    ],
-    "2026-10-07": [
+    "2026-10-05": [
       "43085032"
     ],
-    "2026-10-08": [
+    "2026-10-06": [
       "43067544"
     ],
-    "2026-10-09": [
+    "2026-10-07": [
       "43049398"
     ],
-    "2026-10-12": [
+    "2026-10-08": [
       "42969552"
     ],
-    "2026-10-13": [
+    "2026-10-09": [
       "42958438"
     ],
-    "2026-10-14": [
+    "2026-10-12": [
       "42915931"
     ],
-    "2026-10-15": [
+    "2026-10-13": [
       "42864475"
     ],
-    "2026-10-16": [
+    "2026-10-14": [
       "42754776"
     ],
-    "2026-10-19": [
+    "2026-10-15": [
       "42725489"
     ],
-    "2026-10-20": [
+    "2026-10-16": [
       "42652006"
     ],
-    "2026-10-21": [
+    "2026-10-19": [
       "42546983"
     ],
-    "2026-10-22": [
+    "2026-10-20": [
       "42429162"
     ],
-    "2026-10-23": [
+    "2026-10-21": [
       "42414861"
     ],
-    "2026-10-26": [
-      "42345899"
-    ],
-    "2026-10-27": [
+    "2026-10-22": [
       "43122884"
     ],
-    "2026-10-28": [
+    "2026-10-23": [
       "43093259"
     ],
-    "2026-10-29": [
+    "2026-10-26": [
       "43083725"
     ],
-    "2026-10-30": [
+    "2026-10-27": [
       "42911708"
     ],
-    "2026-11-02": [
+    "2026-10-28": [
       "42896357"
     ],
-    "2026-11-03": [
+    "2026-10-29": [
       "42862297"
     ],
-    "2026-11-04": [
+    "2026-10-30": [
       "42825421"
     ],
-    "2026-11-05": [
+    "2026-11-02": [
       "42799870"
     ],
-    "2026-11-06": [
+    "2026-11-03": [
       "42794422"
     ],
-    "2026-11-09": [
+    "2026-11-04": [
       "42667144"
     ],
-    "2026-11-10": [
+    "2026-11-05": [
       "42568918"
     ],
-    "2026-11-11": [
+    "2026-11-06": [
       "42554770"
     ],
-    "2026-11-12": [
+    "2026-11-09": [
       "42487284"
     ],
-    "2026-11-13": [
+    "2026-11-10": [
       "42458707"
     ],
-    "2026-11-16": [
+    "2026-11-11": [
       "42449784"
     ]
   },
@@ -914,7 +905,7 @@
       "language": "eng",
       "title_zh": "抗体-RNA 缀合物合成中各种还原剂对二硫键交换工程半胱氨酸单克隆抗体变体的评价。",
       "abstract_zh": "这里描述的是一种基于板的筛选方法，用于评估三种不同的工程化半胱氨酸单克隆抗体 (eCys mAb) 的二硫键还原、再氧化和缀合序列，这三种抗体在同种型、eCys 位点位置、eCys 二硫键帽和序列截断方面有所不同。采用还原监测方法，将阳离子交换色谱 (CEX) 和非还原毛细管电泳与十二烷基硫酸钠 (CE-SDS-NR) 结合起来，能够使用一小部分具有各种结构和化学特征的常见还原剂来识别和测量二硫化物还原的选择性和程度。然后将还原产物与基于马来酰亚胺的 siRNA 有效负载缀合，并通过阴离子交换色谱 (AEX) 分析缀合情况。这项研究的最终成果是确定了可产生选择性还原的特定二硫键还原剂组合对，比较了成熟还原剂的效率，并为构建合理的选择性还原设计提供了平台方法。",
-      "translate_provider": "google",
+      "translate_provider": "",
       "score": 8,
       "source": "PubMed",
       "source_url": "",
@@ -1092,46 +1083,6 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42402251/",
       "doi_url": "https://doi.org/10.1002/dta.70119"
     },
-    "42323147": {
-      "pmid": "42323147",
-      "title": "From candidate ranking to lead identification - Hydrophobic interaction chromatography, PAIA, and structure-based calculations for hydrophobicity determination during developability assessment of mAbs and a mAb-derived fusion protein.",
-      "abstract": "Antibody therapeutics have gained critical relevance in the treatment of numerous health conditions, yet their development is resource-intensive and bears a non-negligible failure risk. Consequently, developability assessment to predict a protein's likeliness to evolve into an approved drug has become a pivotal measure. Surface hydrophobicity is a crucial developability feature because of its relation to self-interaction and aggregation. In our study, we determined the hydrophobicity of 21 antibodies and one antibody-derived fusion protein by hydrophobic interaction chromatography (HIC), the emerging PAIA assay, and structure-based calculations. We derived data analysis concepts for PAIA and calculated surface descriptors by taking well-established HIC as reference. Based on these concepts and considering each technique's capabilities and limitations, we deduce how HIC, PAIA, and surface descriptors for hydrophobicity can efficiently be combined throughout the different developability assessment stages to meet material availability and required throughput and characterization depth. For discovery and early development, we illustrate the definition of in silico thresholds to identify low-risk candidates and reduce the initial candidate pool. We then show how data from 384-well plate-based PAIA screening can be used for the classification into low-, medium-, and high-hydrophobicity molecules, followed by the high-resolution hydrophobicity ranking of final lead candidate(s) by HIC.",
-      "authors": [
-        "Constanze Helbig",
-        "Andrea Arsiccio",
-        "Georg Schuster",
-        "Andrea Hawe",
-        "Tim Menzen"
-      ],
-      "journal": "European journal of pharmaceutics and biopharmaceutics : official journal of Arbeitsgemeinschaft fur Pharmazeutische Verfahrenstechnik e.V",
-      "journal_abbr": "Eur J Pharm Biopharm",
-      "pub_date": "2026-06-20",
-      "entrez_date": "2026-06-20",
-      "doi": "10.1016/j.ejpb.2026.115160",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "keywords": [
-        "Antibody therapeutics",
-        "Developability assessment",
-        "Drug development",
-        "Hydrophobic interaction chromatography",
-        "In silico modeling",
-        "PAIA assay",
-        "Surface hydrophobicity"
-      ],
-      "affiliation": "Coriolis Pharma Research GmbH, Fraunhoferstr. 18 b, 82152 Martinsried, Germany. Electronic address: constanze.helbig@coriolis-pharma.com.",
-      "language": "eng",
-      "title_zh": "从候选排序到先导化合物鉴定 - 在 mAb 和 mAb 衍生融合蛋白的可开发性评估过程中，疏水相互作用色谱、PAIA 和基于结构的疏水性计算。",
-      "abstract_zh": "抗体疗法在许多健康状况的治疗中已经获得了至关重要的相关性，但其开发是资源密集型的，并且具有不可忽视的失败风险。因此，预测蛋白质演变成批准药物的可能性的可开发性评估已成为一项关键措施。表面疏水性是一个重要的可开发性特征，因为它与自相互作用和聚集有关。在我们的研究中，我们通过疏水相互作用层析 (HIC)、新兴的 PAIA 测定和基于结构的计算确定了 21 种抗体和一种抗体衍生融合蛋白的疏水性。我们以成熟的 HIC 为参考，导出了 PAIA 的数据分析概念并计算了表面描述符。基于这些概念并考虑每种技术的能力和局限性，我们推断出如何在不同的可开发性评估阶段有效地组合 HIC、PAIA 和疏水性表面描述符，以满足材料可用性和所需的通量和表征深度。\n对于发现和早期开发，我们说明了计算机阈值的定义，以识别低风险候选者并减少初始候选者库。然后，我们展示了如何使用基于 384 孔板的 PAIA 筛选数据将分子分类为低、中和高疏水性分子，然后通过 HIC 对最终主要候选物进行高分辨率疏水性排名。",
-      "translate_provider": "",
-      "score": 8,
-      "source": "PubMed",
-      "source_url": "",
-      "pushed_at": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42323147/",
-      "doi_url": "https://doi.org/10.1016/j.ejpb.2026.115160"
-    },
     "43117486": {
       "pmid": "43117486",
       "title": "Efficient Recombinant Production of Nipah Virus Glycoprotein, its Purification, Biophysical, and Functional Characterization.",
@@ -1176,7 +1127,7 @@
       "language": "eng",
       "title_zh": "尼帕病毒糖蛋白的高效重组表达、纯化、生物物理和功能表征。",
       "abstract_zh": "尼帕病毒糖蛋白（NiV G）胞外域在病毒附着和侵入宿主细胞中起着至关重要的作用，因此它是治疗性抗体和疫苗开发的主要抗原靶点。在本研究中，我们在哺乳动物表达系统中进行了NiV G胞外域的高产表达和纯化。对均质纯化的NiV G的生化和生物物理特性进行了广泛的表征。\n使用圆二色性（CD）光谱、差示扫描量热法（DSC）、天然PAGE、尺寸排阻色谱（SEC）和负染色电子显微镜（NSEM）进一步评估了结构折叠、稳定性、寡聚体组装和结构完整性。\n为了进行功能表征，通过酶联免疫吸附试验（ELISA）、共免疫沉淀（Co-IP）和生物层干涉（BLI）试验分析了纯化NiV G的抗原性，其中其表现出与表征明确的人源化中和mAb m102.4和nAH1.3的高效结合。\n最后，使用假型NiV颗粒的竞争性病毒抑制测定，检测了纯化的NiV G胞外域在阻断病毒侵入方面的效力。",
-      "translate_provider": "mymemory",
+      "translate_provider": "",
       "score": 7,
       "source": "PubMed",
       "source_url": "",
@@ -2044,36 +1995,6 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42376876/",
       "doi_url": "https://doi.org/10.1021/acs.analchem.6c00568"
     },
-    "42332429": {
-      "pmid": "42332429",
-      "title": "Viral Inactivation Process Monitoring by APIES (Absorbance, Polarized Intrinsic Emission, and Light Scattering): Simultaneous Protein Aggregation, Concentration, and Stability Analysis.",
-      "abstract": "The manufacture of monoclonal antibody (mAb) therapeutics relies on stringent downstream processing, where low-pH viral inactivation (VIN) safeguards against enveloped viruses. Here we introduce simultaneous absorbance, polarized intrinsic emission, and scattering (APIES) measurements as a rapid (<1 min), robust analytical platform for real-time assessment of protein aggregation, concentration, and tertiary structural integrity during VIN. Dual excitation wavelengths (280 and 350 nm), multichannel detection, and parallel polarizers provide high sensitivity for aggregation monitoring. APIES provides three orthogonal readouts: protein concentration via A280, aggregation by an aggregation index (AggIndex = (A350/(A280 - A350)) × 100), Rayleigh-to-fluorescence ratios (IR/IF), and large tertiary structure changes (e.g., unfolding) via an intrinsic emission ratio (I350/I330). We evaluated APIES using a bovine IgG model (∼1 mg mL-1) undergoing simulated VIN at pH 3.4, 3.6, and 3.8 for 8 h. Measurements were acquired hourly using APIES, dynamic light scattering (DLS), and absorbance spectroscopy, with offline size exclusion chromatography (SEC) after sample neutralization. Under all pH conditions, DLS and APIES confirmed extensive increases of in-vessel aggregation, with AggIndex and IR/IF strongly correlating with DLS determined aggregate content (R2 > 0.9). However, SEC only showed an increase in irreversible aggregates (of ∼5% after 8 h) at pH 3.4, with no increase for pH 3.6 or 3.8. This highlights a limitation of SEC for in-process monitoring and shows that APIES better monitors in-vessel aggregation. Furthermore, APIES, via AggIndex and IR/IF ratio scatter plots, potentially distinguishes between reversible from irreversible aggregation pathways. Repeating these experiments using a flowcell over 3 h, with 1 min APIES measurement sampling intervals, confirmed that APIES was suitable for online aggregation monitoring. Overall, APIES is a simple, fast, and sensitive process analytical technology for real-time protein aggregation monitoring during industrial processes like VIN.",
-      "authors": [
-        "Jared Darrell Zang",
-        "Alan George Ryder"
-      ],
-      "journal": "Analytical chemistry",
-      "journal_abbr": "Anal Chem",
-      "pub_date": "2026-06-22",
-      "entrez_date": "2026-06-23",
-      "doi": "10.1021/acs.analchem.6c00640",
-      "publication_types": [
-        "Journal Article",
-        "Research Support, Non-U.S. Gov't"
-      ],
-      "keywords": [],
-      "affiliation": "Nanoscale BioPhotonics Laboratory, School of Natural Sciences (Physics), University of Galway, Galway H91 TK33, Ireland.",
-      "language": "eng",
-      "title_zh": "通过 APIES（吸光度、偏振本征发射和光散射）监测病毒灭活过程：同时进行蛋白质聚集、浓度和稳定性分析。",
-      "abstract_zh": "单克隆抗体 (mAb) 疗法的生产依赖于严格的下游加工，其中低 pH 病毒灭活 (VIN) 可防止包膜病毒。在这里，我们介绍同步吸光度、偏振本征发射和散射 (APIES) 测量，作为快速（<1 分钟）、强大的分析平台，用于实时评估 VIN 期间的蛋白质聚集、浓度和三级结构完整性。双激发波长（280 和 350 nm）、多通道检测和平行偏振器为聚集监测提供高灵敏度。 APIES 提供三种正交读数：通过 A280 的蛋白质浓度、通过聚合指数聚合 (AggIndex = (A350/(A280 - A350)) × 100)、瑞利荧光比 (IR/IF) 以及通过内在发射比 (I350/I330) 的大三级结构变化（例如，去折叠）。我们使用牛 IgG 模型 (∼1 mg mL-1) 评估 APIES，在 pH 3.4、3.6 和 3.8 下进行模拟 VIN 8 小时。每小时使用 APIES、动态光散射 (DLS) 和吸光度光谱进行测量，并在样品中和后使用离线尺寸排阻色谱 (SEC)。\n在所有 pH 条件下，DLS 和 APIES 证实了容器内聚集的广泛增加，AggIndex 和 IR/IF 与 DLS 测定的聚集体含量密切相关（R2 > 0.9）。然而，SEC 仅显示在 pH 3.4 时不可逆聚集体增加（8 小时后约 5%），而在 pH 3.6 或 3.8 时则没有增加。这凸显了 SEC 在过程监控方面的局限性，并表明 APIES 可以更好地监控容器内聚集。此外，APIES 通过 AggIndex 和 IR/IF 比率散点图，可以区分可逆和不可逆聚集途径。使用流通池重复这些实验超过 3 小时，APIES 测量采样间隔为 1 分钟，证实 APIES 适合在线聚合监测。总体而言，APIES 是一种简单、快速且灵敏的过程分析技术，适用于 VIN 等工业过程中的实时蛋白质聚集监测。",
-      "translate_provider": "",
-      "score": 6,
-      "source": "PubMed",
-      "source_url": "",
-      "pushed_at": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42332429/",
-      "doi_url": "https://doi.org/10.1021/acs.analchem.6c00640"
-    },
     "43085032": {
       "pmid": "43085032",
       "title": "An LC-HRMS workflow with deconvolution data processing for screening and classification of potential leachables in monoclonal antibody formulations.",
@@ -2564,49 +2485,6 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42414861/",
       "doi_url": "https://doi.org/10.1002/btpr.88541"
     },
-    "42345899": {
-      "pmid": "42345899",
-      "title": "Fluorescence Polarization Immunoassay with Modulated Selectivity for Effective Detection of the Agrochemical 4-Chlorophenoxyacetic Acid.",
-      "abstract": "4-Chlorophenoxyacetic acid (4-CPA), a synthetic auxin analog, is employed in agriculture both as a plant growth regulator and as a constituent of herbicide formulations. Consequently, the establishment of simple and rapid detection methods is essential for effective environmental monitoring. This study reports the first development of a homogeneous fluorescence polarization immunoassay (FPIA) for the determination of 4-CPA. The monoclonal antibody (M1), raised against 4-CPA, was evaluated as a recognition element. Furthermore, two fluorescently labeled 4-CPA tracers-with ethylenediamine fluorescein thiocarbamate and aminohexylaminocarbonylfluorescein-were synthesized and purified, and their structures were unequivocally confirmed by high-performance liquid chromatography coupled with high-resolution mass spectrometric detection (HPLC-HRMS). Optimal concentrations of monoclonal antibodies and tracers were established, yielding a limit of detection of 1.2 ng/mL. The assay demonstrated a broad dynamic range of 2.3-300 ng/mL and a rapid analysis time of 15 min. Validation via the standard addition method in authentic open water samples resulted in recovery rates of 98-112%. To address the cross-reactivity with the prevalent herbicide 2,4-dichlorophenoxyacetic acid (2,4-D), two novel strategies were devised and successfully implemented. The first approach involves the concurrent execution of two separate FPIAs-one for 2,4-D and one for 4-CPA-followed by the mathematical resolution of two analyte concentrations from the two measured binding values. The second strategy entails the preliminary selective removal of 2,4-D from sample matrices using affinity chromatography columns with immobilized anti-2,4-D antibodies prior to FPIA for 4-CPA. These proposed methodologies appear highly promising for overcoming the inherent limitations of traditional immunoassays when faced with significant cross-reactivity among structurally analogous compounds.",
-      "authors": [
-        "Marya K Kolokolova",
-        "Liliya I Mukhametova",
-        "Boris S Tupertsev",
-        "Anatoly V Zherdev",
-        "Xinxin Xu",
-        "Chuanlai Xu",
-        "Sergei A Eremin"
-      ],
-      "journal": "Biosensors",
-      "journal_abbr": "Biosensors (Basel)",
-      "pub_date": "2026-06-18",
-      "entrez_date": "2026-06-25",
-      "doi": "10.3390/bios16060343",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "keywords": [
-        "agrochemicals",
-        "chlorophenoxyacetic acids",
-        "fluorescence polarization",
-        "fluorophores",
-        "immunosensering",
-        "on-site detection",
-        "toxic contaminants",
-        "water safety control"
-      ],
-      "affiliation": "Faculty of Chemistry, M. V. Lomonosov Moscow State University, Leninsky Gory 1/3, 119991 Moscow, Russia.",
-      "language": "eng",
-      "title_zh": "具有调制选择性的荧光偏振免疫测定法可有效检测农用化学品 4-氯苯氧基乙酸。",
-      "abstract_zh": "4-氯苯氧基乙酸 (4-CPA) 是一种合成的生长素类似物，在农业中用作植物生长调节剂和除草剂配方的成分。因此，建立简单、快速的检测方法对于有效的环境监测至关重要。本研究报告了首次开发用于测定 4-CPA 的均相荧光偏振免疫分析 (FPIA)。针对 4-CPA 产生的单克隆抗体 (M1) 作为识别元件进行评估。此外，合成并纯化了两种荧光标记的4-CPA示踪剂——乙二胺荧光素硫代氨基甲酸酯和氨基己基氨基羰基荧光素——，并通过高效液相色谱与高分辨率质谱检测（HPLC-HRMS）明确证实了它们的结构。确定了单克隆抗体和示踪剂的最佳浓度，检测限为 1.2 ng/mL。该测定显示出 2.3-300 ng/mL 的宽动态范围和 15 分钟的快速分析时间。通过标准添加法在真实的开放水样品中进行验证，回收率为 98-112%。\n为了解决与常见除草剂 2,4-二氯苯氧基乙酸 (2,4-D) 的交叉反应问题，设计并成功实施了两种新策略。第一种方法涉及同时执行两个单独的 FPIA（一个用于 2,4-D，一个用于 4-CPA），然后根据两个测量的结合值对两个分析物浓度进行数学解析。第二种策略需要在 4-CPA 的 FPIA 之前使用带有固定化抗 2,4-D 抗体的亲和色谱柱从样品基质中初步选择性去除 2,4-D。当面临结构类似化合物之间的显着交叉反应性时，这些提出的方法似乎非常有希望克服传统免疫测定的固有局限性。",
-      "translate_provider": "",
-      "score": 5,
-      "source": "PubMed",
-      "source_url": "",
-      "pushed_at": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42345899/",
-      "doi_url": "https://doi.org/10.3390/bios16060343"
-    },
     "43122884": {
       "pmid": "43122884",
       "title": "Effects of PTMs on mAb-Ligand Binding Assessed by SEC with LC-MS/MS and Correlation to Affinity and Potency Measurements.",
@@ -2640,7 +2518,7 @@
       "language": "eng",
       "title_zh": "通过 LC-MS/MS 的 SEC 评估 PTM 对 mAb-配体结合的影响，并与亲和力和效价测量结果进行关联。",
       "abstract_zh": "在生产、储存以及向患者给药后的体内过程中，治疗性单克隆抗体 (mAb) 会积累各种化学修饰和翻译后修饰 (PTM)。在本研究中，我们将单克隆抗体 (mAb) 置于与生产和生理条件相关的应力下，然后采用尺寸排阻色谱法 (SEC) 分离具有不同结合化学计量比的 mAb-靶标复合物亚群。\n通过LC-MS/MS肽图分析SEC分级的亚群，以鉴定降低配体结合的关键PTM。观察到轻链 (LC) N33、重链 (HC) W103 和 HC N104 处的互补性决定区 (CDR) 的修饰在不与配体结合的 SEC mAb 级分中富集，这表明这些修饰削弱了与配体的结合。\nN33的完全脱酰胺导致结合力中度降低；然而，通过电子转移解离（ETD）将其划分为D33和异D33的单个组分时，仅观察到异D产物对结合力有显著影响。\n利用表面等离子体共振 (SPR)、基于微珠的受体-配体结合和基于细胞的受体活化测定来测量所鉴定 PTM 的功能影响，结果表明受应激的 mAb 的结合能力和效力略有下降，这与 SEC 和 LC-MS 方法观察到的趋势相一致。\nSEC 检测与传统结合和效价检测相结合，提供了在对 mAb-配体结合和总体效价的降低产生功能性影响的背景下，位点特异性和修饰特异性属性的更全面视图。",
-      "translate_provider": "mymemory",
+      "translate_provider": "",
       "score": 4,
       "source": "PubMed",
       "source_url": "",
