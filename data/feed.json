@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03 21:20:07",
+  "generated_at": "2026-12-04 10:55:18",
   "timezone": "Asia/Shanghai",
   "query": "(见 keyword_groups)",
-  "total_articles": 72,
+  "total_articles": 71,
   "calendar": {
     "2026-08-04": [
       "43077114"
@@ -93,132 +93,129 @@
       "42368154"
     ],
     "2026-09-14": [
-      "42346963"
-    ],
-    "2026-09-15": [
       "43108477"
     ],
-    "2026-09-16": [
+    "2026-09-15": [
       "43062593"
     ],
-    "2026-09-17": [
+    "2026-09-16": [
       "43061969"
     ],
-    "2026-09-18": [
+    "2026-09-17": [
       "43051413"
     ],
-    "2026-09-21": [
+    "2026-09-18": [
       "42982626"
     ],
-    "2026-09-22": [
+    "2026-09-21": [
       "42951158"
     ],
-    "2026-09-23": [
+    "2026-09-22": [
       "42773271"
     ],
-    "2026-09-24": [
+    "2026-09-23": [
       "42768232"
     ],
-    "2026-09-25": [
+    "2026-09-24": [
       "42745724"
     ],
-    "2026-09-28": [
+    "2026-09-25": [
       "42655115"
     ],
-    "2026-09-29": [
+    "2026-09-28": [
       "42645420"
     ],
-    "2026-09-30": [
+    "2026-09-29": [
       "42489360"
     ],
-    "2026-10-01": [
+    "2026-09-30": [
       "42450443"
     ],
-    "2026-10-02": [
+    "2026-10-01": [
       "42376876"
     ],
-    "2026-10-05": [
+    "2026-10-02": [
       "43085032"
     ],
-    "2026-10-06": [
+    "2026-10-05": [
       "43067544"
     ],
-    "2026-10-07": [
+    "2026-10-06": [
       "43049398"
     ],
-    "2026-10-08": [
+    "2026-10-07": [
       "42969552"
     ],
-    "2026-10-09": [
+    "2026-10-08": [
       "42958438"
     ],
-    "2026-10-12": [
+    "2026-10-09": [
       "42915931"
     ],
-    "2026-10-13": [
+    "2026-10-12": [
       "42864475"
     ],
-    "2026-10-14": [
+    "2026-10-13": [
       "42754776"
     ],
-    "2026-10-15": [
+    "2026-10-14": [
       "42725489"
     ],
-    "2026-10-16": [
+    "2026-10-15": [
       "42652006"
     ],
-    "2026-10-19": [
+    "2026-10-16": [
       "42546983"
     ],
-    "2026-10-20": [
+    "2026-10-19": [
       "42429162"
     ],
-    "2026-10-21": [
+    "2026-10-20": [
       "42414861"
     ],
-    "2026-10-22": [
+    "2026-10-21": [
       "43122884"
     ],
-    "2026-10-23": [
+    "2026-10-22": [
       "43093259"
     ],
-    "2026-10-26": [
+    "2026-10-23": [
       "43083725"
     ],
-    "2026-10-27": [
+    "2026-10-26": [
       "42911708"
     ],
-    "2026-10-28": [
+    "2026-10-27": [
       "42896357"
     ],
-    "2026-10-29": [
+    "2026-10-28": [
       "42862297"
     ],
-    "2026-10-30": [
+    "2026-10-29": [
       "42825421"
     ],
-    "2026-11-02": [
+    "2026-10-30": [
       "42799870"
     ],
-    "2026-11-03": [
+    "2026-11-02": [
       "42794422"
     ],
-    "2026-11-04": [
+    "2026-11-03": [
       "42667144"
     ],
-    "2026-11-05": [
+    "2026-11-04": [
       "42568918"
     ],
-    "2026-11-06": [
+    "2026-11-05": [
       "42554770"
     ],
-    "2026-11-09": [
+    "2026-11-06": [
       "42487284"
     ],
-    "2026-11-10": [
+    "2026-11-09": [
       "42458707"
     ],
-    "2026-11-11": [
+    "2026-11-10": [
       "42449784"
     ]
   },
@@ -1414,42 +1411,6 @@
       "pushed_at": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42368154/",
       "doi_url": "https://doi.org/10.1021/acsomega.6c02666"
-    },
-    "42346963": {
-      "pmid": "42346963",
-      "title": "Separation of Monoclonal Antibody Aggregates Using an Analytical Ultrafiltration Technique.",
-      "abstract": "Size exclusion chromatography is the industry-standard method for measuring aggregate content in monoclonal antibody samples. In this paper, we present an orthogonal analytical technique based on ultrafiltration for detecting and quantifying monoclonal antibody aggregates. The sample to be analyzed was injected into the system in the ultrafiltration mode, and the monomeric monoclonal antibody molecules were detected in the form of a permeate peak. The system was then switched to backflow mode, and the aggregates were recovered and detected in the form of a retained species peak. The aggregate content in a given sample was quantified based on the relative peak areas, akin to that in liquid chromatography. Two monoclonal antibodies were tested in this study using the proposed analytical ultrafiltration technique. Size exclusion chromatography served as the control technique. The data obtained using the two techniques were found to be in good agreement. The advantages and limitations of the proposed analytical ultrafiltration technique are discussed.",
-      "authors": [
-        "Raja Ghosh",
-        "Mrunal Ingawale",
-        "Yves Durocher"
-      ],
-      "journal": "Membranes",
-      "journal_abbr": "Membranes (Basel)",
-      "pub_date": "2026-06-10",
-      "entrez_date": "2026-06-25",
-      "doi": "10.3390/membranes16060207",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "keywords": [
-        "aggregates",
-        "analysis",
-        "analytical ultrafiltration",
-        "membrane",
-        "monoclonal antibody"
-      ],
-      "affiliation": "Department of Chemical Engineering, McMaster University, 1280 Main Street West, Hamilton, ON L8S 4L7, Canada.",
-      "language": "eng",
-      "title_zh": "使用分析超滤技术分离单克隆抗体聚集体。",
-      "abstract_zh": "尺寸排阻色谱法是测量单克隆抗体样品中聚集体含量的行业标准方法。在本文中，我们提出了一种基于超滤的正交分析技术，用于检测和定量单克隆抗体聚集体。将待分析样品以超滤模式注入系统，以渗透峰的形式检测到单体单克隆抗体分子。然后将系统切换到回流模式，并以保留物质峰的形式回收和检测聚集体。给定样品中的聚集体含量根据相对峰面积进行定量，类似于液相色谱法。本研究使用所提出的分析超滤技术测试了两种单克隆抗体。尺寸排阻色谱法用作对照技术。使用这两种技术获得的数据被发现非常一致。讨论了所提出的分析超滤技术的优点和局限性。",
-      "translate_provider": "",
-      "score": 7,
-      "source": "PubMed",
-      "source_url": "",
-      "pushed_at": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42346963/",
-      "doi_url": "https://doi.org/10.3390/membranes16060207"
     },
     "43108477": {
       "pmid": "43108477",
