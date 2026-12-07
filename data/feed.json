@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06 02:57:56",
+  "generated_at": "2026-12-07 02:59:42",
   "timezone": "Asia/Shanghai",
   "query": "(见 keyword_groups)",
   "total_articles": 71,
@@ -2015,7 +2015,7 @@
         "HPLC fractionation",
         "Mass spectrometry",
         "Methionine",
-        "Monoclonal Antibody",
+        "Monoclonal antibody",
         "Oxidation scavenger",
         "Peptide mapping"
       ],
