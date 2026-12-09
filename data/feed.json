@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08 07:25:04",
+  "generated_at": "2026-12-09 06:25:50",
   "timezone": "Asia/Shanghai",
   "query": "(见 keyword_groups)",
-  "total_articles": 71,
+  "total_articles": 70,
   "calendar": {
     "2026-08-04": [
       "43077114"
@@ -90,132 +90,129 @@
       "42470740"
     ],
     "2026-09-11": [
-      "42368154"
-    ],
-    "2026-09-14": [
       "43108477"
     ],
-    "2026-09-15": [
+    "2026-09-14": [
       "43062593"
     ],
-    "2026-09-16": [
+    "2026-09-15": [
       "43061969"
     ],
-    "2026-09-17": [
+    "2026-09-16": [
       "43051413"
     ],
-    "2026-09-18": [
+    "2026-09-17": [
       "42982626"
     ],
-    "2026-09-21": [
+    "2026-09-18": [
       "42951158"
     ],
-    "2026-09-22": [
+    "2026-09-21": [
       "42773271"
     ],
-    "2026-09-23": [
+    "2026-09-22": [
       "42768232"
     ],
-    "2026-09-24": [
+    "2026-09-23": [
       "42745724"
     ],
-    "2026-09-25": [
+    "2026-09-24": [
       "42655115"
     ],
-    "2026-09-28": [
+    "2026-09-25": [
       "42645420"
     ],
-    "2026-09-29": [
+    "2026-09-28": [
       "42489360"
     ],
-    "2026-09-30": [
+    "2026-09-29": [
       "42450443"
     ],
-    "2026-10-01": [
+    "2026-09-30": [
       "42376876"
     ],
-    "2026-10-02": [
+    "2026-10-01": [
       "43085032"
     ],
-    "2026-10-05": [
+    "2026-10-02": [
       "43067544"
     ],
-    "2026-10-06": [
+    "2026-10-05": [
       "43049398"
     ],
-    "2026-10-07": [
+    "2026-10-06": [
       "42969552"
     ],
-    "2026-10-08": [
+    "2026-10-07": [
       "42958438"
     ],
-    "2026-10-09": [
+    "2026-10-08": [
       "42915931"
     ],
-    "2026-10-12": [
+    "2026-10-09": [
       "42864475"
     ],
-    "2026-10-13": [
+    "2026-10-12": [
       "42754776"
     ],
-    "2026-10-14": [
+    "2026-10-13": [
       "42725489"
     ],
-    "2026-10-15": [
+    "2026-10-14": [
       "42652006"
     ],
-    "2026-10-16": [
+    "2026-10-15": [
       "42546983"
     ],
-    "2026-10-19": [
+    "2026-10-16": [
       "42429162"
     ],
-    "2026-10-20": [
+    "2026-10-19": [
       "42414861"
     ],
-    "2026-10-21": [
+    "2026-10-20": [
       "43122884"
     ],
-    "2026-10-22": [
+    "2026-10-21": [
       "43093259"
     ],
-    "2026-10-23": [
+    "2026-10-22": [
       "43083725"
     ],
-    "2026-10-26": [
+    "2026-10-23": [
       "42911708"
     ],
-    "2026-10-27": [
+    "2026-10-26": [
       "42896357"
     ],
-    "2026-10-28": [
+    "2026-10-27": [
       "42862297"
     ],
-    "2026-10-29": [
+    "2026-10-28": [
       "42825421"
     ],
-    "2026-10-30": [
+    "2026-10-29": [
       "42799870"
     ],
-    "2026-11-02": [
+    "2026-10-30": [
       "42794422"
     ],
-    "2026-11-03": [
+    "2026-11-02": [
       "42667144"
     ],
-    "2026-11-04": [
+    "2026-11-03": [
       "42568918"
     ],
-    "2026-11-05": [
+    "2026-11-04": [
       "42554770"
     ],
-    "2026-11-06": [
+    "2026-11-05": [
       "42487284"
     ],
-    "2026-11-09": [
+    "2026-11-06": [
       "42458707"
     ],
-    "2026-11-10": [
+    "2026-11-09": [
       "42449784"
     ]
   },
@@ -1371,46 +1368,6 @@
       "pushed_at": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42470740/",
       "doi_url": "https://doi.org/10.1016/j.chroma.2026.467272"
-    },
-    "42368154": {
-      "pmid": "42368154",
-      "title": "Characterization of the Anti-Alzheimer Drug Lecanemab by Mass Spectrometry.",
-      "abstract": "Lecanemab is a humanized mouse monoclonal antibody that is clinically approved for treating Alzheimer's disease by binding to amyloid oligomers, protofibrils, and insoluble fibrils to clear Aβ aggregates in the brain. Although therapeutically effective, lecanemab is also associated with side effects, and its quality might vary among different batches due to impurities and modifications. Herein, we provide proteomics, intact protein, and N-glycoproteomics analyses of lecanemab by liquid chromatography coupled with mass spectrometry. We found that the lecanemab drug is highly pure but displays two major peaks in the chromatography and contains many species with close molecular weights around 150 kDa under mass spectrometric scanning. There were 40 N-glycans found at the N304 site of lecanemab of the heavy chain. Further analysis by MSFragger identified other modifications and additional glycosites. These results provide data as resource for the identification of critical quality attributes of lecanemab in studying its therapeutic effectiveness, side effects, and possible batch-to-batch qualities.",
-      "authors": [
-        "Jiaojiao Sha",
-        "Zijin Geng",
-        "Shanyu Qi",
-        "Liangjia Du",
-        "Qianqian Hu",
-        "Minqi Cai",
-        "Dezhu Chen",
-        "Yiqiang Chen",
-        "Siyuan Liu",
-        "Hongyan Song",
-        "Tianze Ling",
-        "Cheng Chang",
-        "Bing Bai"
-      ],
-      "journal": "ACS omega",
-      "journal_abbr": "ACS Omega",
-      "pub_date": "2026-06-08",
-      "entrez_date": "2026-06-29",
-      "doi": "10.1021/acsomega.6c02666",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "keywords": [],
-      "affiliation": "Department of Laboratory Medicine, Nanjing Drum Tower Hospital Clinical College of Nanjing University of Chinese Medicine, Nanjing, Jiangsu 210008, China.",
-      "language": "eng",
-      "title_zh": "通过质谱法表征抗阿尔茨海默病药物 Lecanemab。",
-      "abstract_zh": "Lecanemab 是一种人源化小鼠单克隆抗体，经临床批准可通过与淀粉样蛋白寡聚物、原纤维和不溶性原纤维结合来清除大脑中的 Aβ 聚集物来治疗阿尔茨海默病。虽然乐卡奈单抗具有治疗效果，但也存在副作用，而且由于杂质和修饰，不同批次的质量可能会有所不同。在此，我们通过液相色谱结合质谱法对 Lecanemab 进行蛋白质组学、完整蛋白质和 N-糖蛋白质组学分析。我们发现lecanemab药物纯度很高，但在色谱中显示出两个主峰，并且在质谱扫描下含有许多分子量接近的物质，约为150 kDa。在lecanemab重链的N304位点发现了40个N-聚糖。 MSFragger 的进一步分析确定了其他修饰和额外的糖位点。这些结果为识别 Lecanemab 的关键质量属性提供了数据资源，以研究其治疗效果、副作用和可能的批次质量。",
-      "translate_provider": "",
-      "score": 7,
-      "source": "PubMed",
-      "source_url": "",
-      "pushed_at": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42368154/",
-      "doi_url": "https://doi.org/10.1021/acsomega.6c02666"
     },
     "43108477": {
       "pmid": "43108477",
