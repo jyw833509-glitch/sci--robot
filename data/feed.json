@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10 10:08:56",
+  "generated_at": "2026-12-11 11:23:18",
   "timezone": "Asia/Shanghai",
   "query": "(见 keyword_groups)",
   "total_articles": 70,
@@ -15,121 +15,121 @@
       "42679766"
     ],
     "2026-08-07": [
-      "43107858"
+      "43164113"
     ],
     "2026-08-10": [
-      "43107814"
+      "43107858"
     ],
     "2026-08-11": [
-      "43083207"
+      "43107814"
     ],
     "2026-08-12": [
-      "43031466"
+      "43083207"
     ],
     "2026-08-13": [
-      "42992892"
+      "43031466"
     ],
     "2026-08-14": [
-      "42969221"
+      "42992892"
     ],
     "2026-08-17": [
-      "42906176"
+      "42969221"
     ],
     "2026-08-18": [
-      "42822555"
+      "42906176"
     ],
     "2026-08-19": [
-      "42737515"
+      "42822555"
     ],
     "2026-08-20": [
-      "42586433"
+      "42737515"
     ],
     "2026-08-21": [
-      "42496057"
+      "42586433"
     ],
     "2026-08-24": [
-      "42415423"
+      "42496057"
     ],
     "2026-08-25": [
-      "42415185"
+      "42415423"
     ],
     "2026-08-26": [
-      "43117417"
+      "42415185"
     ],
     "2026-08-27": [
-      "43081712"
+      "43117417"
     ],
     "2026-08-28": [
-      "42687332"
+      "43081712"
     ],
     "2026-08-31": [
-      "42563142"
+      "42687332"
     ],
     "2026-09-01": [
-      "42402251"
+      "42563142"
     ],
     "2026-09-02": [
-      "43117486"
+      "42402251"
     ],
     "2026-09-03": [
-      "43108448"
+      "43117486"
     ],
     "2026-09-04": [
-      "43074657"
+      "43108448"
     ],
     "2026-09-07": [
-      "42962190"
+      "43074657"
     ],
     "2026-09-08": [
-      "42834531"
+      "42962190"
     ],
     "2026-09-09": [
-      "42570623"
+      "42834531"
     ],
     "2026-09-10": [
-      "42470740"
+      "42570623"
     ],
     "2026-09-11": [
-      "43108477"
+      "42470740"
     ],
     "2026-09-14": [
-      "43062593"
+      "43108477"
     ],
     "2026-09-15": [
-      "43061969"
+      "43062593"
     ],
     "2026-09-16": [
-      "43051413"
+      "43061969"
     ],
     "2026-09-17": [
-      "42982626"
+      "43051413"
     ],
     "2026-09-18": [
-      "42951158"
+      "42982626"
     ],
     "2026-09-21": [
-      "42773271"
+      "42951158"
     ],
     "2026-09-22": [
-      "42768232"
+      "42773271"
     ],
     "2026-09-23": [
-      "42745724"
+      "42768232"
     ],
     "2026-09-24": [
-      "42655115"
+      "42745724"
     ],
     "2026-09-25": [
-      "42645420"
+      "42655115"
     ],
     "2026-09-28": [
-      "42489360"
+      "42645420"
     ],
     "2026-09-29": [
-      "42450443"
+      "42489360"
     ],
     "2026-09-30": [
-      "42376876"
+      "42450443"
     ],
     "2026-10-01": [
       "43085032"
@@ -330,6 +330,53 @@
       "pushed_at": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42679766/",
       "doi_url": "https://doi.org/10.1016/j.jchromb.2026.125273"
+    },
+    "43164113": {
+      "pmid": "43164113",
+      "title": "Digital Membrane Chromatography Purifies Biologically Active Antibodies from Complex Molecule Mixtures for Direct Infusion Mass Spectrometry of Intact Proteins.",
+      "abstract": "Protein A Digital Membrane Chromatography (DMCPrA) uses electrically driven elution as a milder alternative to conventional Protein A affinity chromatography for antibody purification. It is hypothesized that these mild conditions make DMCPrA particularly suitable as a sample preparation step prior to functional assays and mass spectrometry (MS). To test this hypothesis, the recombinant monoclonal antibody trastuzumab was captured via DMCPrA from cell culture medium, and the eluate was directly infused into a mass spectrometer via electrospray-ionization mass spectrometry (ESI). Further, the function and activity of a recombinant monoclonal antibody directed against the Pseudomonas aeruginosa Type III secretion protein PcrV, purified from cell culture supernatant using either conventional affinity chromatography or DMCPrA, were compared in an affinity assay. The high-quality mass spectra of trastuzumab confirmed that the DMCPrA eluate is compatible with direct MS analysis, eliminating the need for desalting. The affinity assay confirmed that DMCPrA purification did not affect the function and activity of the PcrV antibody. Thus, DMCPrA is a valuable new tool enabling both identification and functional characterization of antibodies from the same eluate fraction.",
+      "authors": [
+        "Kilian Lichtenberg",
+        "Irina Rais",
+        "Maria Riedner",
+        "Ulrike Bergjohann",
+        "Julia Rößler",
+        "Jan Rybniker",
+        "Alexandra Albus",
+        "Annalena Wille",
+        "Anna Klassen",
+        "Florian Schmitt",
+        "Hannes Passuth",
+        "Bente Siebels",
+        "Christian Frech",
+        "Alexander Simonis",
+        "Hartmut Schlüter"
+      ],
+      "journal": "Analytical chemistry",
+      "journal_abbr": "Anal Chem",
+      "pub_date": "2026-12-10",
+      "entrez_date": "2026-12-10",
+      "doi": "10.1021/acs.analchem.6c07003",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "keywords": [
+        "antibody sample preparation",
+        "biologically activity",
+        "digital membrane chromatography",
+        "direct infusion mass spectrometry of intact antibodies"
+      ],
+      "affiliation": "Section Mass Spectrometry and Proteomics, University Medical Center Hamburg-Eppendorf, Martinistraße 52, 20246Hamburg, Germany.",
+      "language": "eng",
+      "title_zh": "数字膜色谱法从复杂分子混合物中纯化生物活性抗体，用于完整蛋白质的直接输注质谱分析。",
+      "abstract_zh": "Protein A 数字膜色谱 (DMCPrA) 使用电驱动洗脱作为传统 Protein A 亲和色谱的温和替代方案来纯化抗体。据推测，这些温和的条件使 DMCPrA 特别适合作为功能测定和质谱 (MS) 之前的样品制备步骤。为了检验这一假设，通过 DMCPrA 从细胞培养基中捕获重组单克隆抗体曲妥珠单抗，并通过电喷雾电离质谱 (ESI) 将洗脱液直接注入质谱仪中。此外，在亲和力测定中比较了针对铜绿假单胞菌III型分泌蛋白PcrV的重组单克隆抗体的功能和活性，该重组单克隆抗体使用常规亲和层析或DMCPrA从细胞培养物上清液中纯化。曲妥珠单抗的高质量质谱证实 DMCPrA 洗脱液与直接 MS 分析兼容，无需脱盐。亲和力测定证实DMCPrA纯化不影响PcrV抗体的功能和活性。\n因此，DMCPrA 是一种有价值的新工具，能够对同一洗脱液组分中的抗体进行鉴定和功能表征。",
+      "translate_provider": "google",
+      "score": 9,
+      "source": "PubMed",
+      "source_url": "",
+      "pushed_at": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43164113/",
+      "doi_url": "https://doi.org/10.1021/acs.analchem.6c07003"
     },
     "43107858": {
       "pmid": "43107858",
@@ -1876,42 +1923,6 @@
       "pushed_at": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42450443/",
       "doi_url": "https://doi.org/10.3390/foods15132325"
-    },
-    "42376876": {
-      "pmid": "42376876",
-      "title": "Computer-Aided Rational Hapten Design for Broad-Spectrum Monoclonal Antibody Development against Anthraquinones and Its Application in Lateral Flow Immunoassay.",
-      "abstract": "Plant-derived foods are a vital component of the human diet, but they pose health risks due to the potential presence of anthraquinones (AQs) and their derivatives, and long-term intake of these substances can lead to health issues. Therefore, there is an urgent need for a method to rapidly and simultaneously detect seven AQs, including AQ, emodin, rhein, chrysophanol, aloe emodin, alizarin, and purpurin. In this study, four haptens were designed based on the common parent nucleus structure of the seven AQs combined with computer-aided simulation analysis. MD was used to analyze the recognition mechanism between AQ mAb-4D7 and the seven AQs, revealing that key amino acid residues (TRP90, ASP99, and TYR31) in the complementarity-determining region of the antibody maintain broad-spectrum recognition of AQs through the combined effects of Pi-Pi stacking, hydrogen bonding, and hydrophobic interactions. Based on AQ mAb-4D7, gold nanoparticles based on lateral flow immunoassay (GNP-LFIA) was developed for detecting the seven AQs in tea, aloe vera, and herbal drinks, with calculated limits of detection of 7.282-34.112 μg/kg, 5.536-27.338 μg/kg, and 5.025-26.319 μg/kg, respectively. In real sample detection, the method exhibited high consistency with the results of liquid chromatography-tandem mass spectrometry confirming the accuracy and stability of GNP-LFIA and providing a reliable technical tool for the on-site rapid screening of multiple AQs in plant-derived foods.",
-      "authors": [
-        "Jiaxun Li",
-        "Lingling Guo",
-        "Xiaoling Wu",
-        "Maozhong Sun",
-        "Liguang Xu",
-        "Chuanlai Xu",
-        "Hua Kuang",
-        "Xinxin Xu"
-      ],
-      "journal": "Analytical chemistry",
-      "journal_abbr": "Anal Chem",
-      "pub_date": "2026-06-30",
-      "entrez_date": "2026-06-30",
-      "doi": "10.1021/acs.analchem.6c00568",
-      "publication_types": [
-        "Journal Article",
-        "Research Support, Non-U.S. Gov't"
-      ],
-      "keywords": [],
-      "affiliation": "International Joint Research Laboratory for Biointerface and Biodetection, and School of Food Science and Technology, Jiangnan University, Wuxi, Jiangsu 214122, P. R. China.",
-      "language": "eng",
-      "title_zh": "计算机辅助合理半抗原设计用于抗蒽醌类广谱单克隆抗体的开发及其在侧流免疫分析中的应用。",
-      "abstract_zh": "植物源性食品是人类饮食的重要组成部分，但由于潜在存在蒽醌（AQ）及其衍生物，它们会带来健康风险，长期摄入这些物质可能会导致健康问题。因此，迫切需要一种快速、同时检测AQ、大黄素、大黄酸、大黄酚、芦荟大黄素、茜素和红紫素7种AQ的方法。本研究根据7个AQ的共同母核结构并结合计算机辅助模拟分析，设计了4个半抗原。利用MD分析了AQ mAb-4D7与7个AQ之间的识别机制，揭示了抗体互补决定区的关键氨基酸残基（TRP90、ASP99和TYR31）通过Pi-Pi堆积、氢键和疏水相互作用的综合作用维持了对AQ的广谱识别。以AQ mAb-4D7为基础，开发了基于侧流免疫分析（GNP-LFIA）的金纳米粒子，用于检测茶叶、芦荟和草药饮料中的7种AQ，计算出的检测限分别为7.282-34.112 μg/kg、5.536-27.338 μg/kg和5.025-26.319 μg/kg。\n在实际样品检测中，该方法与液相色谱-串联质谱检测结果具有较高的一致性，证实了GNP-LFIA的准确性和稳定性，为植物源性食品中多种AQ的现场快速筛查提供了可靠的技术工具。",
-      "translate_provider": "",
-      "score": 6,
-      "source": "PubMed",
-      "source_url": "",
-      "pushed_at": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42376876/",
-      "doi_url": "https://doi.org/10.1021/acs.analchem.6c00568"
     },
     "43085032": {
       "pmid": "43085032",
