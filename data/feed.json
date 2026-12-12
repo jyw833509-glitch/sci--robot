@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11 11:23:18",
+  "generated_at": "2026-12-12 11:43:04",
   "timezone": "Asia/Shanghai",
   "query": "(见 keyword_groups)",
-  "total_articles": 70,
+  "total_articles": 69,
   "calendar": {
     "2026-08-04": [
       "43077114"
@@ -69,67 +69,67 @@
       "42563142"
     ],
     "2026-09-02": [
-      "42402251"
-    ],
-    "2026-09-03": [
       "43117486"
     ],
-    "2026-09-04": [
+    "2026-09-03": [
       "43108448"
     ],
-    "2026-09-07": [
+    "2026-09-04": [
       "43074657"
     ],
-    "2026-09-08": [
+    "2026-09-07": [
       "42962190"
     ],
-    "2026-09-09": [
+    "2026-09-08": [
       "42834531"
     ],
-    "2026-09-10": [
+    "2026-09-09": [
       "42570623"
     ],
-    "2026-09-11": [
+    "2026-09-10": [
       "42470740"
     ],
-    "2026-09-14": [
+    "2026-09-11": [
       "43108477"
     ],
-    "2026-09-15": [
+    "2026-09-14": [
       "43062593"
     ],
-    "2026-09-16": [
+    "2026-09-15": [
       "43061969"
     ],
-    "2026-09-17": [
+    "2026-09-16": [
       "43051413"
     ],
-    "2026-09-18": [
+    "2026-09-17": [
       "42982626"
     ],
-    "2026-09-21": [
+    "2026-09-18": [
       "42951158"
     ],
-    "2026-09-22": [
+    "2026-09-21": [
       "42773271"
     ],
-    "2026-09-23": [
+    "2026-09-22": [
       "42768232"
     ],
-    "2026-09-24": [
+    "2026-09-23": [
       "42745724"
     ],
-    "2026-09-25": [
+    "2026-09-24": [
       "42655115"
     ],
-    "2026-09-28": [
+    "2026-09-25": [
       "42645420"
     ],
-    "2026-09-29": [
+    "2026-09-28": [
       "42489360"
     ],
-    "2026-09-30": [
+    "2026-09-29": [
       "42450443"
+    ],
+    "2026-09-30": [
+      "43169843"
     ],
     "2026-10-01": [
       "43085032"
@@ -168,51 +168,48 @@
       "42429162"
     ],
     "2026-10-19": [
-      "42414861"
-    ],
-    "2026-10-20": [
       "43122884"
     ],
-    "2026-10-21": [
+    "2026-10-20": [
       "43093259"
     ],
-    "2026-10-22": [
+    "2026-10-21": [
       "43083725"
     ],
-    "2026-10-23": [
+    "2026-10-22": [
       "42911708"
     ],
-    "2026-10-26": [
+    "2026-10-23": [
       "42896357"
     ],
-    "2026-10-27": [
+    "2026-10-26": [
       "42862297"
     ],
-    "2026-10-28": [
+    "2026-10-27": [
       "42825421"
     ],
-    "2026-10-29": [
+    "2026-10-28": [
       "42799870"
     ],
-    "2026-10-30": [
+    "2026-10-29": [
       "42794422"
     ],
-    "2026-11-02": [
+    "2026-10-30": [
       "42667144"
     ],
-    "2026-11-03": [
+    "2026-11-02": [
       "42568918"
     ],
-    "2026-11-04": [
+    "2026-11-03": [
       "42554770"
     ],
-    "2026-11-05": [
+    "2026-11-04": [
       "42487284"
     ],
-    "2026-11-06": [
+    "2026-11-05": [
       "42458707"
     ],
-    "2026-11-09": [
+    "2026-11-06": [
       "42449784"
     ]
   },
@@ -370,7 +367,7 @@
       "language": "eng",
       "title_zh": "数字膜色谱法从复杂分子混合物中纯化生物活性抗体，用于完整蛋白质的直接输注质谱分析。",
       "abstract_zh": "Protein A 数字膜色谱 (DMCPrA) 使用电驱动洗脱作为传统 Protein A 亲和色谱的温和替代方案来纯化抗体。据推测，这些温和的条件使 DMCPrA 特别适合作为功能测定和质谱 (MS) 之前的样品制备步骤。为了检验这一假设，通过 DMCPrA 从细胞培养基中捕获重组单克隆抗体曲妥珠单抗，并通过电喷雾电离质谱 (ESI) 将洗脱液直接注入质谱仪中。此外，在亲和力测定中比较了针对铜绿假单胞菌III型分泌蛋白PcrV的重组单克隆抗体的功能和活性，该重组单克隆抗体使用常规亲和层析或DMCPrA从细胞培养物上清液中纯化。曲妥珠单抗的高质量质谱证实 DMCPrA 洗脱液与直接 MS 分析兼容，无需脱盐。亲和力测定证实DMCPrA纯化不影响PcrV抗体的功能和活性。\n因此，DMCPrA 是一种有价值的新工具，能够对同一洗脱液组分中的抗体进行鉴定和功能表征。",
-      "translate_provider": "google",
+      "translate_provider": "",
       "score": 9,
       "source": "PubMed",
       "source_url": "",
@@ -1083,46 +1080,6 @@
       "pushed_at": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42563142/",
       "doi_url": "https://doi.org/10.1002/btpr.88544"
-    },
-    "42402251": {
-      "pmid": "42402251",
-      "title": "Administration Study of Bedinvetmab, an Antinerve Growth Factor Monoclonal Antibody, in Horses for Doping Control Purposes.",
-      "abstract": "Monoclonal antibodies (mAbs) targeting nerve growth factor (NGF) represent a novel therapeutic approach for managing acute and chronic pain in humans and animals. However, their potential misuse as pain-masking agents in competitive equine sports raises significant welfare and integrity concerns. To enhance understanding of the elimination profile of anti-NGF mAb if misused in horses, this study describes the first administration of bedinvetmab (a canine anti-NGF mAb) in three geldings, establishing its plasma elimination profile following subcutaneous administration. Bedinvetmab plasma concentrations were determined using a recently developed generic method involving affinity purification with Protein A magnetic beads, followed by tryptic digestion and identification of a proteotypic peptide via capillary flow high performance liquid chromatography coupled with high resolution tandem mass spectrometry (HPLC-HRMS). Significant interindividual variability was observed. Maximum plasma concentrations ranged from approximately 0.97 to 6.0 μg/mL and occurred 1-2 days post-administration. Bedinvetmab was detectable up to the last sampled time point (34 days) in two horses (estimated concentrations: 1.9 and 1.7 μg/mL), while in the third horse, it was detectable only up to 5 days post-administration (0.13 μg/mL). Although the mechanisms underlying this variability were unclear, these results demonstrate that mAbs developed for other species can exert prolonged effects in horses, underscoring the importance of implementing effective doping controls for the misuse of therapeutic mAbs.",
-      "authors": [
-        "Hiu Wing Cheung",
-        "Kin-Sing Wong",
-        "Yung-Ching Choi",
-        "Wai Him Kwok",
-        "Yat-Ming So",
-        "Adrian F Farrington",
-        "Emmie N M Ho"
-      ],
-      "journal": "Drug testing and analysis",
-      "journal_abbr": "Drug Test Anal",
-      "pub_date": "2026-07-05",
-      "entrez_date": "2026-07-05",
-      "doi": "10.1002/dta.70119",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "keywords": [
-        "Protein A",
-        "bedinvetmab",
-        "doping in sports",
-        "equine doping control",
-        "nerve growth factor"
-      ],
-      "affiliation": "Racing Laboratory, The Hong Kong Jockey Club, Sha Tin Racecourse, Sha Tin, N. T, Hong Kong, China.",
-      "language": "eng",
-      "title_zh": "Bedinvetmab（一种抗神经生长因子单克隆抗体）在马中用于兴奋剂控制目的的给药研究。",
-      "abstract_zh": "靶向神经生长因子 (NGF) 的单克隆抗体 (mAb) 代表了一种治疗人类和动物急性和慢性疼痛的新型治疗方法。然而，它们在竞技马术运动中作为止痛剂的潜在滥用引起了重大的福利和诚信问题。为了加深对抗 NGF 单克隆抗体在马中误用的消除情况的了解，本研究描述了在三匹骟马中首次施用 bedinvetmab（一种犬类抗 NGF 单克隆抗体），建立了皮下注射后其血浆消除情况。使用最近开发的通用方法测定 Bedinvetmab 血浆浓度，该方法涉及使用 Protein A 磁珠进行亲和纯化，然后通过毛细管流高效液相色谱与高分辨率串联质谱 (HPLC-HRMS) 相结合进行胰蛋白酶消化和蛋白肽鉴定。观察到显着的个体差异。最大血浆浓度范围约为 0.97 至 6.0 μg/mL，发生在给药后 1-2 天。\n直到最后采样时间点（34 天），在两匹马中均可检测到 Bedinvetmab（估计浓度：1.9 和 1.7 μg/mL），而在第三匹马中，仅在给药后 5 天才可检测到（0.13 μg/mL）。尽管这种变异性背后的机制尚不清楚，但这些结果表明，为其他物种开发的单克隆抗体可以对马产生长期影响，这强调了对治疗性单克隆抗体的滥用实施有效的兴奋剂控制的重要性。",
-      "translate_provider": "",
-      "score": 8,
-      "source": "PubMed",
-      "source_url": "",
-      "pushed_at": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42402251/",
-      "doi_url": "https://doi.org/10.1002/dta.70119"
     },
     "43117486": {
       "pmid": "43117486",
@@ -1924,6 +1881,38 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42450443/",
       "doi_url": "https://doi.org/10.3390/foods15132325"
     },
+    "43169843": {
+      "pmid": "43169843",
+      "title": "Evaluation of cVSSI-Based Direct-Infusion DIA-MS for Rapid Monoclonal Antibody Peptide Mapping.",
+      "abstract": "Liquid chromatography coupled with mass spectrometry is widely used for monoclonal antibody peptide mapping, but chromatographic separation increases the analysis time and limits sample throughput. Direct infusion mass spectrometry provides a faster alternative, although peptide detection can be limited by ion suppression, spectral complexity, and reduced reproducibility in the absence of chromatographic separation. Here, we evaluated capillary vibrating sharp-edge spray ionization coupled with direct-infusion data-independent acquisition mass spectrometry (cVSSI-DI-DIA-MS) for rapid peptide mapping and modification detection of the NIST monoclonal antibody reference material. cVSSI was compared with conventional electrospray ionization under different solvent compositions and reduced sample amount conditions. Under optimized direct-infusion DIA conditions, cVSSI provided high sequence coverage of the antibody heavy and light chains within approximately 7.8 min of acquisition. Compared with ESI, cVSSI showed more consistent peptide coverage under aqueous and ammonium hydroxide solvent conditions and maintained improved peptide detection after a 10-fold dilution. The workflow also enabled the detection of selected modified peptides. Three oxidized peptides met the fragment-ion detection criteria, and oxidation was localized to Met255. One deamidated peptide was observed at the MS1 precursor level with a tentative fragment ion support. Relative levels were estimated from MS1 precursor areas for this deamidated form and for the oxidized DTLMISR. Finally, a targeted DIA strategy reduced the acquisition time to approximately 1.4 min while retaining reproducible antibody sequence coverage. Future work will focus on further improving the performance of the cVSSI-based method to achieve reliable quantitation of most modifications, differentiation of aspartate isomerization, and optimal sequence coverage that meets the needs for biotherapeutic applications.",
+      "authors": [
+        "Herbi Yuliantoro",
+        "Olanrewaju Awoyemi",
+        "Amanda Overby",
+        "Stephen J Valentine",
+        "Peng Li"
+      ],
+      "journal": "ACS omega",
+      "journal_abbr": "ACS Omega",
+      "pub_date": "2026-11-23",
+      "entrez_date": "2026-12-11",
+      "doi": "10.1021/acsomega.6c07989",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "keywords": [],
+      "affiliation": "Department of Chemistry, Lehigh University, Bethlehem, Pennsylvania 18015, United States.",
+      "language": "eng",
+      "title_zh": "基于 cVSSI 的直接输注 DIA-MS 对快速单克隆抗体肽图分析的评估。",
+      "abstract_zh": "液相色谱与质谱联用广泛用于单克隆抗体肽图分析，但色谱分离增加了分析时间并限制了样品通量。直接输注质谱法提供了一种更快的替代方法，尽管肽检测可能受到离子抑制、光谱复杂性以及在没有色谱分离的情况下重现性降低的限制。在这里，我们评估了毛细管振动锐边喷雾电离与直接输注数据独立采集质谱 (cVSSI-DI-DIA-MS) 的结合，用于 NIST 单克隆抗体参考材料的快速肽图分析和修饰检测。在不同溶剂组成和减少样品量的条件下，将 cVSSI 与传统电喷雾电离进行了比较。在优化的直接输注 DIA 条件下，cVSSI 在采集后约 7.8 分钟内提供了抗体重链和轻链的高序列覆盖率。与 ESI 相比，cVSSI 在水和氢氧化铵溶剂条件下表现出更一致的肽覆盖率，并在 10 倍稀释后保持改进的肽检测。\n该工作流程还能够检测选定的修饰肽。三种氧化肽符合碎片离子检测标准，氧化定位于 Met255。在暂定碎片离子支持下，在 MS1 前体水平观察到一种脱酰胺肽。根据该脱酰胺形式和氧化 DTLMISR 的 MS1 前体区域估算相对水平。最后，有针对性的 DIA 策略将采集时间缩短至约 1.4 分钟，同时保留可重复的抗体序列覆盖范围。未来的工作将集中于进一步提高基于 cVSSI 的方法的性能，以实现大多数修饰的可靠定量、天冬氨酸异构化的区分以及满足生物治疗应用需求的最佳序列覆盖度。",
+      "translate_provider": "google",
+      "score": 5,
+      "source": "PubMed",
+      "source_url": "",
+      "pushed_at": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43169843/",
+      "doi_url": "https://doi.org/10.1021/acsomega.6c07989"
+    },
     "43085032": {
       "pmid": "43085032",
       "title": "An LC-HRMS workflow with deconvolution data processing for screening and classification of potential leachables in monoclonal antibody formulations.",
@@ -2377,42 +2366,6 @@
       "pushed_at": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42429162/",
       "doi_url": "https://doi.org/10.1039/d6ay00620e"
-    },
-    "42414861": {
-      "pmid": "42414861",
-      "title": "Demonstration of nanofiltration-based virus safety for AAV manufacturing using model viruses.",
-      "abstract": "Virus safety for biopharmaceutical products has been a well-established concern for several decades. While various virus reduction steps have been identified and implemented for traditional plasma-derived and monoclonal antibody products, there are various challenges to achieving the same virus safety in emerging gene therapy products. Virus removal filtration, or nanofiltration, has proven difficult to implement for larger gene therapy modalities, though there is a regulatory expectation to incorporate this step for smaller modalities such as adeno-associated virus (AAV) vector products. Here, we demonstrate the applicability of a virus removal filter with a 35 nm mean pore size distribution for AAV processes based on filtrations with porcine parvovirus (PPV) as a model for AAV vector and simian virus 40 (SV40) as a model contaminant virus. Filtration runs were performed at low pressure and included a defined process pause, two manufacturing conditions known to potentially impact viral clearance. All filtrations demonstrated SV40 reduction to below the limit of detection and no detectable reduction in PPV, indicating robust removal of large contaminating viruses without impacting product yields for AAV products. Thus, virus removal filtration is appropriate for the removal of adventitious viruses in gene therapy product manufacturing. Virus removal filters have an established history of improving patient safety and should be included in the manufacture of advanced gene therapy products whenever possible.",
-      "authors": [
-        "Brian Buesing",
-        "Tomoki Igi",
-        "Daniel Strauss"
-      ],
-      "journal": "Biotechnology progress",
-      "journal_abbr": "Biotechnol Prog",
-      "pub_date": "2026-07-07",
-      "entrez_date": "2026-07-07",
-      "doi": "10.1002/btpr.88541",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "keywords": [
-        "adeno‐associated virus (AAV)",
-        "downstream processing",
-        "process disruptions",
-        "viral clearance",
-        "virus filtration"
-      ],
-      "affiliation": "Asahi Kasei Bioprocess America, Inc., Glenview, Illinois, USA.",
-      "language": "eng",
-      "title_zh": "使用模型病毒演示基于纳滤的 AAV 制造的病毒安全性。",
-      "abstract_zh": "几十年来，生物制药产品的病毒安全性一直是人们普遍关注的问题。虽然针对传统血浆源抗体和单克隆抗体产品已经确定并实施了各种病毒减少步骤，但在新兴基因治疗产品中实现相同的病毒安全性仍面临各种挑战。事实证明，病毒去除过滤或纳滤很难用于较大的基因治疗方式，尽管监管机构期望将这一步骤纳入腺相关病毒（AAV）载体产品等较小的方式中。在这里，我们展示了平均孔径分布为 35 nm 的病毒去除过滤器对于 AAV 过程的适用性，该过滤器基于以猪细小病毒 (PPV) 作为 AAV 载体模型和猿猴病毒 40 (SV40) 作为模型污染物病毒的过滤。过滤运行在低压下进行，并包括规定的工艺暂停，这两种已知可能影响病毒清除的生产条件。\n所有过滤均表明 SV40 降低至检测限以下，且 PPV 未检测到降低，这表明可以有效去除大型污染病毒，且不会影响 AAV 产品的产量。因此，病毒去除过滤适用于去除基因治疗产品制造中的外来病毒。病毒去除过滤器在改善患者安全方面有着悠久的历史，应尽可能将其纳入先进基因治疗产品的制造中。",
-      "translate_provider": "",
-      "score": 5,
-      "source": "PubMed",
-      "source_url": "",
-      "pushed_at": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42414861/",
-      "doi_url": "https://doi.org/10.1002/btpr.88541"
     },
     "43122884": {
       "pmid": "43122884",
