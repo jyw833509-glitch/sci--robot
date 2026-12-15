@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14 09:50:25",
+  "generated_at": "2026-12-15 15:55:15",
   "timezone": "Asia/Shanghai",
   "query": "(见 keyword_groups)",
-  "total_articles": 69,
+  "total_articles": 68,
   "calendar": {
     "2026-08-04": [
       "43077114"
@@ -51,165 +51,162 @@
       "42496057"
     ],
     "2026-08-25": [
-      "42415423"
+      "43184755"
     ],
     "2026-08-26": [
-      "42415185"
-    ],
-    "2026-08-27": [
       "43117417"
     ],
-    "2026-08-28": [
+    "2026-08-27": [
       "43081712"
     ],
-    "2026-08-31": [
+    "2026-08-28": [
       "42687332"
     ],
-    "2026-09-01": [
+    "2026-08-31": [
       "42563142"
     ],
-    "2026-09-02": [
+    "2026-09-01": [
       "43117486"
     ],
-    "2026-09-03": [
+    "2026-09-02": [
       "43108448"
     ],
-    "2026-09-04": [
+    "2026-09-03": [
       "43074657"
     ],
-    "2026-09-07": [
+    "2026-09-04": [
       "42962190"
     ],
-    "2026-09-08": [
+    "2026-09-07": [
       "42834531"
     ],
-    "2026-09-09": [
+    "2026-09-08": [
       "42570623"
     ],
-    "2026-09-10": [
+    "2026-09-09": [
       "42470740"
     ],
-    "2026-09-11": [
+    "2026-09-10": [
       "43108477"
     ],
-    "2026-09-14": [
+    "2026-09-11": [
       "43062593"
     ],
-    "2026-09-15": [
+    "2026-09-14": [
       "43061969"
     ],
-    "2026-09-16": [
+    "2026-09-15": [
       "43051413"
     ],
-    "2026-09-17": [
+    "2026-09-16": [
       "42982626"
     ],
-    "2026-09-18": [
+    "2026-09-17": [
       "42951158"
     ],
-    "2026-09-21": [
+    "2026-09-18": [
       "42773271"
     ],
-    "2026-09-22": [
+    "2026-09-21": [
       "42768232"
     ],
-    "2026-09-23": [
+    "2026-09-22": [
       "42745724"
     ],
-    "2026-09-24": [
+    "2026-09-23": [
       "42655115"
     ],
-    "2026-09-25": [
+    "2026-09-24": [
       "42645420"
     ],
-    "2026-09-28": [
+    "2026-09-25": [
       "42489360"
     ],
-    "2026-09-29": [
+    "2026-09-28": [
       "42450443"
     ],
-    "2026-09-30": [
+    "2026-09-29": [
       "43169843"
     ],
-    "2026-10-01": [
+    "2026-09-30": [
       "43085032"
     ],
-    "2026-10-02": [
+    "2026-10-01": [
       "43067544"
     ],
-    "2026-10-05": [
+    "2026-10-02": [
       "43049398"
     ],
-    "2026-10-06": [
+    "2026-10-05": [
       "42969552"
     ],
-    "2026-10-07": [
+    "2026-10-06": [
       "42958438"
     ],
-    "2026-10-08": [
+    "2026-10-07": [
       "42915931"
     ],
-    "2026-10-09": [
+    "2026-10-08": [
       "42864475"
     ],
-    "2026-10-12": [
+    "2026-10-09": [
       "42754776"
     ],
-    "2026-10-13": [
+    "2026-10-12": [
       "42725489"
     ],
-    "2026-10-14": [
+    "2026-10-13": [
       "42652006"
     ],
-    "2026-10-15": [
+    "2026-10-14": [
       "42546983"
     ],
-    "2026-10-16": [
-      "42429162"
+    "2026-10-15": [
+      "43184388"
     ],
-    "2026-10-19": [
+    "2026-10-16": [
       "43122884"
     ],
-    "2026-10-20": [
+    "2026-10-19": [
       "43093259"
     ],
-    "2026-10-21": [
+    "2026-10-20": [
       "43083725"
     ],
-    "2026-10-22": [
+    "2026-10-21": [
       "42911708"
     ],
-    "2026-10-23": [
+    "2026-10-22": [
       "42896357"
     ],
-    "2026-10-26": [
+    "2026-10-23": [
       "42862297"
     ],
-    "2026-10-27": [
+    "2026-10-26": [
       "42825421"
     ],
-    "2026-10-28": [
+    "2026-10-27": [
       "42799870"
     ],
-    "2026-10-29": [
+    "2026-10-28": [
       "42794422"
     ],
-    "2026-10-30": [
+    "2026-10-29": [
       "42667144"
     ],
-    "2026-11-02": [
+    "2026-10-30": [
       "42568918"
     ],
-    "2026-11-03": [
+    "2026-11-02": [
       "42554770"
     ],
-    "2026-11-04": [
+    "2026-11-03": [
       "42487284"
     ],
-    "2026-11-05": [
+    "2026-11-04": [
       "42458707"
     ],
-    "2026-11-06": [
+    "2026-11-05": [
       "42449784"
     ]
   },
@@ -828,89 +825,43 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42496057/",
       "doi_url": "https://doi.org/10.1080/19420862.2026.2706886"
     },
-    "42415423": {
-      "pmid": "42415423",
-      "title": "Deep dive into drug substance HCP patterns for comprehensive safety assessment in recombinant mAb formats.",
-      "abstract": "The presence of host cell proteins (HCPs) as process-related impurities in monoclonal antibody (mAb) therapeutics presents risks, including immunogenicity, product instability, and reduced therapeutic efficacy. Therefore, HCP levels are seen as a critical quality attribute which requires monitoring. Characterization of residual HCPs is essential during process development and after process changes in late project phases including post-submission changes. Mass spectrometry-based analysis of HCPs is increasingly employed to overcome the limitations of ELISAs, particularly in identifying individual low-abundance HCPs. In this study, we systematically compared three enrichment strategies: hexapeptide enrichment, immunoaffinity chromatography (IAC), and native digest (ND), to enhance LC-MS/MS-based detection of low-abundance HCPs across five recombinant products expressed in CHO cells. Our results show that both ND and IAC substantially expand HCP detection beyond hexapeptide enrichment and in-solution digest in total number of HCP identification. While IAC supported the detection of several potentially critical HCPs, ND uniquely identified additional low-abundance HCPs not captured by antibody-based methods. Furthermore, pull-down assays revealed product-specific HCPs likely interacting with the active pharmaceutical ingredient, suggesting that standard purification steps may be insufficient for their removal. Together, our findings emphasize the complementary nature of ND and IAC for in-depth HCP profiling. We propose the combined application of both methods to ensure comprehensive detection of potentially critical HCPs in biopharmaceutical products, particularly when facing issues with low product or polysorbate stability caused by HCPs with enzymatic activities. This integrative approach supports enhanced product safety and control of consistent HCP depletion in the process.",
+    "43184755": {
+      "pmid": "43184755",
+      "title": "Direct monoclonal antibody capture from cell cultures.",
+      "abstract": "A novel radial flow device with large chromatography resin beads has been investigated to capture monoclonal antibodies directly from cell cultures. By combining cell removal and product capture in a single stage, the potential exists for higher productivity, lower operational cost and a reduced operational footprint. The output from the novel column displayed critical quality attributes equivalent to a conventional depth filtration - Protein A capture process. A dynamic binding capacity of 12 (for an IgG2 antibody) and 17 mg/mL (for an IgG4 antibody) at 10 min residence time was measured, which was significantly lower compared to typical Protein A columns. Product recovery was also low at 64%, primarily due to the need for additional post-load washes to clear cells from the device. Despite having lower recovery, larger eluate volumes and higher buffer consumption due to increased column volume, the harvest and capture operating costs to process 20 batches were calculated to be 81% of the conventional process. The lower cost was primarily due to the absence of clarification costs using depth filtration. Despite a lower total process cost, the use of the novel device resulted in a slightly higher (2%) normalised cost per gram of recovered product than the conventional Protein A process, primarily due to lower recovery and productivity. Comparable eluate quality between the two approaches indicates that improving yield and throughput will be critical to realising the full economic potential of direct capture using this device.",
       "authors": [
-        "Daniel M Waldera-Lupa",
-        "Anne Gehrke-Oltmanns",
-        "Alireza Dehghani",
-        "Melissa Morgenroth",
-        "Antje-Alke Betz",
-        "Heiner Falkenberg",
-        "Thomas Flad",
-        "Ulli Backofen",
-        "Thomas Waerner"
+        "Kauthar Maalim",
+        "Ben Hunt",
+        "Tizita Horning",
+        "Innocent Bekard",
+        "Sally L Gras",
+        "Sandra E Kentish"
       ],
-      "journal": "Biotechnology progress",
-      "journal_abbr": "Biotechnol Prog",
-      "pub_date": "2026-07-07",
-      "entrez_date": "2026-07-08",
-      "doi": "10.1002/btpr.88540",
+      "journal": "Bioprocess and biosystems engineering",
+      "journal_abbr": "Bioprocess Biosyst Eng",
+      "pub_date": "2026-12-14",
+      "entrez_date": "2026-12-14",
+      "doi": "10.1007/s00449-026-03465-w",
       "publication_types": [
         "Journal Article"
       ],
       "keywords": [
-        "drug substance",
-        "host cell proteins",
-        "immunoaffinity chromatography",
-        "monoclonal antibodies",
-        "native digest"
+        "Clarification",
+        "Cost of goods",
+        "Monoclonal antibodies",
+        "Protein A chromatography"
       ],
-      "affiliation": "Analytical Development, ProtaGene GmbH, Dortmund, Germany.",
+      "affiliation": "The ARC Digital Bioprocess Development Hub, The University of Melbourne, Parkville, VIC, 3010, Australia.",
       "language": "eng",
-      "title_zh": "深入研究原料药 HCP 模式，以对重组 mAb 形式进行全面的安全性评估。",
-      "abstract_zh": "单克隆抗体 (mAb) 疗法中宿主细胞蛋白 (HCP) 作为工艺相关杂质的存在存在风险，包括免疫原性、产品不稳定和治疗功效降低。因此，HCP 水平被视为需要监测的关键质量属性。残留 HCP 的表征在工艺开发期间以及项目后期阶段的工艺变更后（包括提交后变更）至关重要。基于质谱的 HCP 分析越来越多地用于克服 ELISA 的局限性，特别是在识别个体低丰度 HCP 方面。在本研究中，我们系统地比较了三种富集策略：六肽富集、免疫亲和层析 (IAC) 和天然消化 (ND)，以增强基于 LC-MS/MS 对 CHO 细胞中表达的五种重组产物的低丰度 HCP 的检测。我们的结果表明，ND 和 IAC 都大大扩展了 HCP 检测范围，超出了六肽富集和溶液内消化的 HCP 识别总数。\n虽然 IAC 支持检测几种潜在的关键 HCP，但 ND 独特地识别了基于抗体的方法未捕获的其他低丰度 HCP。此外，下拉分析显示产品特异性 HCP 可能与活性药物成分相互作用，这表明标准纯化步骤可能不足以去除它们。总之，我们的研究结果强调了 ND 和 IAC 在深入 HCP 分析方面的互补性。我们建议结合应用这两种方法，以确保全面检测生物制药产品中潜在的关键 HCP，特别是在面临由具有酶活性的 HCP 引起的产品或聚山梨酯稳定性低的问题时。这种综合方法支持增强产品安全性并控制流程中一致的 HCP 消耗。",
-      "translate_provider": "",
-      "score": 9,
+      "title_zh": "从细胞培养物中直接捕获单克隆抗体。",
+      "abstract_zh": "已经研究了一种带有大型色谱树脂珠的新型径向流动装置，用于直接从细胞培养物中捕获单克隆抗体。通过将细胞去除和产物捕获结合在一个阶段中，可以提高生产率、降低运营成本并减少运营占地面积。新型色谱柱的输出显示出与传统深度过滤 - 蛋白 A 捕获过程相当的关键质量属性。在 10 分钟停留时间下测得的动态结合能力为 12（对于 IgG2 抗体）和 17 mg/mL（对于 IgG4 抗体），与典型的 Protein A 柱相比明显较低。产品回收率也较低，为 64%，这主要是由于需要进行额外的加载后清洗以清除设备中的细胞。尽管由于柱体积增加而导致回收率较低、洗脱液体积较大以及缓冲液消耗较高，但处理 20 个批次的收获和捕获操作成本经计算为传统工艺的 81%。成本较低主要是由于使用深层过滤无需澄清成本。\n尽管总工艺成本较低，但与传统的 Protein A 工艺相比，使用新型设备导致每克回收产品的标准化成本略高 (2%)，这主要是由于回收率和生产率较低。两种方法之间的洗脱液质量相当，表明提高产量和通量对于充分发挥使用该设备直接捕获的经济潜力至关重要。",
+      "translate_provider": "google",
+      "score": 8,
       "source": "PubMed",
       "source_url": "",
       "pushed_at": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42415423/",
-      "doi_url": "https://doi.org/10.1002/btpr.88540"
-    },
-    "42415185": {
-      "pmid": "42415185",
-      "title": "Application of commercial ultrafiltration membranes for protein purification by high performance countercurrent membrane purification (HPCMP).",
-      "abstract": "High performance countercurrent membrane purification (HPCMP) has emerged as a promising diffusive separation strategy for the purification of recombinant proteins and monoclonal antibodies (mAbs). However, prior studies employed dialysis membranes, which are designed for diffusive separations but have not been validated for biopharmaceutical manufacturing. This study evaluates the ability of commercial ultrafiltration (UF) membranes, engineered for pressure-driven filtration, to support highly selective diffusive separations. Scanning electron microscopy (SEM) analysis of the membrane cross-sections revealed marked morphological differences between UF and dialysis membranes. Yet, transport studies using polydisperse dextrans and model proteins demonstrated that UF membranes can deliver exceptional diffusive separation selectivity. In particular, a 100 kDa polysulfone membrane (Cytiva) provided >150-fold diffusive selectivity between bovine serum albumin (BSA) and immunoglobulin G (IgG). When utilized for mAb separation from a clarified CHO cell culture fluid, this membrane achieved >98% product yield, near-complete removal of low molecular weight species, and significant reduction in both DNA and host cell protein (HCP) levels. These results demonstrate that commercial UF membranes that are validated for bioprocessing applications can be repurposed for HPCMP, enabling scalable, continuous downstream processing of biotherapeutics.",
-      "authors": [
-        "Aylin Mohammadzadehmarandi",
-        "Nate Heller",
-        "Mohammadreza Ahmadimashhadi",
-        "Jon Petrone",
-        "Nicholas Marchand",
-        "Siavash Darvishmanesh",
-        "Ka Zhang",
-        "Stefano Menegatti",
-        "Andrew L Zydney"
-      ],
-      "journal": "Biotechnology progress",
-      "journal_abbr": "Biotechnol Prog",
-      "pub_date": "2026-07-07",
-      "entrez_date": "2026-07-07",
-      "doi": "10.1002/btpr.88537",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "keywords": [
-        "bioprocessing",
-        "bioseparations",
-        "diffusive transport",
-        "membranes",
-        "monoclonal antibody"
-      ],
-      "affiliation": "Department of Chemical Engineering, The Pennsylvania State University, University Park, Pennsylvania, USA.",
-      "language": "eng",
-      "title_zh": "应用商用超滤膜通过高性能逆流膜纯化 (HPCMP) 进行蛋白质纯化。",
-      "abstract_zh": "高性能逆流膜纯化 (HPCMP) 已成为一种有前景的扩散分离策略，用于纯化重组蛋白和单克隆抗体 (mAb)。然而，先前的研究采用了透析膜，该膜是为扩散分离而设计​​的，但尚未在生物制药制造中得到验证。本研究评估了专为压力驱动过滤而设计的商用超滤 (UF) 膜支持高选择性扩散分离的能力。膜横截面的扫描电子显微镜 (SEM) 分析显示超滤膜和透析膜之间存在显着的形态差异。然而，使用多分散葡聚糖和模型蛋白的传输研究表明，超滤膜可以提供卓越的扩散分离选择性。特别是，100 kDa 聚砜膜 (Cytiva) 在牛血清白蛋白 (BSA) 和免疫球蛋白 G (IgG) 之间提供 >150 倍的扩散选择性。\n当用于从澄清的 CHO 细胞培养液中分离 mAb 时，该膜实现了 >98% 的产物收率，几乎完全去除了低分子量物质，并显着降低了 DNA 和宿主细胞蛋白 (HCP) 水平。这些结果表明，经过生物加工应用验证的商用超滤膜可以重新用于 HPCMP，从而实现生物治疗药物的可扩展、连续的下游加工。",
-      "translate_provider": "",
-      "score": 9,
-      "source": "PubMed",
-      "source_url": "",
-      "pushed_at": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42415185/",
-      "doi_url": "https://doi.org/10.1002/btpr.88537"
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43184755/",
+      "doi_url": "https://doi.org/10.1007/s00449-026-03465-w"
     },
     "43117417": {
       "pmid": "43117417",
@@ -2336,36 +2287,33 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42546983/",
       "doi_url": "https://doi.org/10.1016/j.ejpb.2026.115202"
     },
-    "42429162": {
-      "pmid": "42429162",
-      "title": "Application of FT-IR spectroscopy as a non-invasive multi-attribute monitoring platform for critical quality attributes in monoclonal antibodies.",
-      "abstract": "Monoclonal antibodies (mAbs) are a major class of biopharmaceuticals widely used to treat cancers and inflammatory, infectious, and autoimmune diseases. The manufacturing of these therapeutics involves multiple complex and time-consuming steps that may introduce product- and process-related impurities and cause alterations in critical quality attributes (CQAs). Such changes can affect the structural integrity, stability, pharmacokinetics, and pharmacodynamics of monoclonal antibodies. Conventional analytical techniques used to monitor impurities and CQAs in protein therapeutics are effective but often labour-intensive, time-consuming, and costly, highlighting the need for rapid and integrated analytical approaches. This study investigates the feasibility of Fourier transform infrared (FT-IR) spectroscopy as a rapid, non-invasive, and cost-effective multi-attribute monitoring strategy for assessing CQAs, including aggregation, oxidation, deamidation, and glycation. Characteristic FT-IR spectral regions in stressed and non-stressed monoclonal antibody samples were analysed using multivariate statistical tools. Liquid chromatography-mass spectrometry (LC-MS), including top-down and bottom-up approaches, confirmed the post-translational modifications (PTMs) detected by FT-IR spectroscopy. Circular dichroism (CD) spectroscopy revealed a decrease in α-helical content and an increase in β-sheet structures in stressed samples, indicating stress-induced structural changes. Complementary analyses using size-exclusion chromatography-high-performance liquid chromatography (SEC-HPLC), dynamic light scattering (DLS), and sodium dodecyl sulfate-polyacrylamide gel electrophoresis (SDS-PAGE) further confirmed the presence of aggregates and fragments. Overall, these findings highlight the potential of FT-IR spectroscopy for rapid monitoring of biotherapeutic structural integrity and quality attributes.",
+    "43184388": {
+      "pmid": "43184388",
+      "title": "Abstract Supplement: Biomarkers.",
+      "abstract": "BACKGROUND: Evaluation of Alzheimer's disease (AD) and related neurodegenerative disorders relies on cerebrospinal fluid (CSF) biomarkers and PET imaging, but their use is limited by invasiveness, cost, and accessibility. Blood biomarkers are minimally invasive; however, plasma total tau is influenced by peripheral sources and may not accurately represent brain tau dynamics. We tested whether plasma amyloid precursor-like protein 1 (APLP1)-positive extracellular vesicles (EVs) provide a brain-enriched tau biomarker.\nMETHODS: We generated an anti-APLP1 monoclonal antibody and established a workflow combining size-exclusion chromatography with APLP1 immunocapture and epitope-peptide competitive elution to isolate APLP1-positive EVs (APLP1-EVs). EV identity and brain/neuronal enrichment were validated by immunoblotting and liquid chromatography-tandem mass spectrometry proteomics. Total tau in peptide-eluted APLP1-EVs and matched plasma was quantified using Simoa. In a proof-of-concept cohort of 30 individuals with cognitive impairment, associations with CSF Aβ42/Aβ40 and CSF pTau181 were tested.\nRESULTS: APLP1 was detected on iPSC neuron-derived small EVs and co-fractionated with canonical EV markers in human plasma. Proteomic profiling indicated that APLP1-EVs were enriched for brain/neuronal proteins and neurodegeneration-related pathways. APLP1-EV tau did not differ significantly among clinical diagnoses but showed a trend toward lower levels in AD group. Across all participants, APLP1-EV tau correlated positively with CSF Aβ42/Aβ40 (r = 0.3830, p = 0.0367) and negatively with CSF pTau181 (r = -0.4142, p = 0.0229), and showed no association with plasma total tau (r = -0.1835, p = 0.3318).\nCONCLUSION: Selective enrichment of APLP1-EVs enables minimally invasive measurement of a brain-enriched tau signal that differs from bulk plasma tau and is lower in individuals with an AD-compatible CSF biomarker profile (low Aβ42/Aβ40 and high pTau181). Reduced tau in APLP1-EVs may reflect decreased availability of soluble tau for EV loading in AD, supporting this approach as a complementary blood-based readout for neurodegeneration.",
       "authors": [
-        "Ameya N Parkar",
-        "Prajakta Dandekar",
-        "Ratnesh Jain"
+        "Takashi Kudo"
       ],
-      "journal": "Analytical methods : advancing methods and applications",
-      "journal_abbr": "Anal Methods",
-      "pub_date": "2026-08-13",
-      "entrez_date": "2026-07-10",
-      "doi": "10.1039/d6ay00620e",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "journal_abbr": "Alzheimers Dement",
+      "pub_date": "2026-12",
+      "entrez_date": "2026-12-14",
+      "doi": "10.1002/alz71966_003317",
       "publication_types": [
-        "Journal Article",
-        "Research Support, Non-U.S. Gov't"
+        "Journal Article"
       ],
       "keywords": [],
-      "affiliation": "Department of Biological Sciences and Biotechnology, Institute of Chemical Technology, Mumbai, India. rd.jain@ictmumbai.edu.in.",
+      "affiliation": "Osaka University, Osaka, Japan.",
       "language": "eng",
-      "title_zh": "应用 FT-IR 光谱作为单克隆抗体关键质量属性的非侵入性多属性监测平台。",
-      "abstract_zh": "单克隆抗体 (mAb) 是一类主要的生物制药，广泛用于治疗癌症以及炎症、感染性和自身免疫性疾病。这些治疗药物的制造涉及多个复杂且耗时的步骤，可能会引入与产品和工艺相关的杂质，并导致关键质量属性 (CQA) 的改变。此类变化会影响单克隆抗体的结构完整性、稳定性、药代动力学和药效学。用于监测蛋白质治疗中的杂质和 CQA 的传统分析技术是有效的，但通常是劳动密集型、耗时且昂贵的，这凸显了对快速和集成分析方法的需求。本研究探讨了傅里叶变换红外 (FT-IR) 光谱作为一种快速、非侵入性且经济高效的多属性监测策略来评估 CQA（包括聚集、氧化、脱酰胺和糖化）的可行性。使用多元统计工具分析受压和非受压单克隆抗体样品中的特征 FT-IR 光谱区域。\n液相色谱-质谱 (LC-MS)，包括自上而下和自下而上的方法，证实了 FT-IR 光谱检测到的翻译后修饰 (PTM)。圆二色性 (CD) 光谱显示，受应力样品中 α 螺旋含量减少，β 折叠结构增加，表明应力引起的结构变化。使用尺寸排阻色谱-高效液相色谱 (SEC-HPLC)、动态光散射 (DLS) 和十二烷基硫酸钠-聚丙烯酰胺凝胶电泳 (SDS-PAGE) 的补充分析进一步证实了聚集体和片段的存在。总体而言，这些发现凸显了 FT-IR 光谱在快速监测生物治疗结构完整性和质量属性方面的潜力。",
-      "translate_provider": "",
-      "score": 5,
+      "title_zh": "摘要补充：生物标志物。",
+      "abstract_zh": "背景：阿尔茨海默病 (AD) 和相关神经退行性疾病的评估依赖于脑脊液 (CSF) 生物标志物和 PET 成像，但其使用受到侵入性、成本和可及性的限制。血液生物标志物是微创的；然而，血浆总 tau 蛋白受外周来源的影响，可能无法准确代表大脑 tau 蛋白动态。我们测试了血浆淀粉样前体样蛋白 1 (APLP1) 阳性的细胞外囊泡 (EV) 是否提供大脑富集的 tau 生物标志物。\n方法：我们生成了抗 APLP1 单克隆抗体，并建立了将尺寸排阻色谱法与 APLP1 免疫捕获和表位-肽竞争性洗脱相结合的工作流程，以分离 APLP1 阳性 EV（APLP1-EV）。通过免疫印迹和液相色谱-串联质谱蛋白质组学验证了 EV 身份和脑/神经元富集。使用 Simoa 对肽洗脱 APLP1-EV 和匹配血浆中的总 tau 蛋白进行定量。在由 30 名认知障碍患者组成的概念验证队列中，测试了 CSF Aβ42/Aβ40 和 CSF pTau181 的关联。\n结果：在 iPSC 神经元衍生的小 EV 上检测到 APLP1，并与人血浆中的典型 EV 标记物共同分级。蛋白质组分析表明 APLP1-EV 富含脑/神经元蛋白和神经退行性变相关通路。 APLP1-EV tau 在临床诊断之间没有显着差异，但在 AD 组中表现出较低水平的趋势。在所有参与者中，APLP1-EV tau 与 CSF Aβ42/Aβ40 呈正相关（r = 0.3830，p = 0.0367），与 CSF pTau181 呈负相关（r = -0.4142，p = 0.0229），并且与血浆总 tau 无关（r = -0.1835，p = 0.3318）。\n结论：选择性富集 APLP1-EV 可以微创测量大脑富集的 tau 信号，该信号不同于大量血浆 tau，并且在具有 AD 相容性 CSF 生物标志物谱（低 Aβ42/Aβ40 和高 pTau181）的个体中较低。 APLP1-EV 中 tau 蛋白的减少可能反映了 AD 中 EV 负载的可溶性 tau 蛋白可用性的降低，支持这种方法作为神经退行性变的补充性基于血液的读数。",
+      "translate_provider": "google",
+      "score": 4,
       "source": "PubMed",
       "source_url": "",
       "pushed_at": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42429162/",
-      "doi_url": "https://doi.org/10.1039/d6ay00620e"
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43184388/",
+      "doi_url": "https://doi.org/10.1002/alz71966_003317"
     },
     "43122884": {
       "pmid": "43122884",
