@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16 09:41:54",
+  "generated_at": "2026-12-17 02:01:53",
   "timezone": "Asia/Shanghai",
   "query": "(见 keyword_groups)",
   "total_articles": 68,
@@ -883,7 +883,7 @@
       ],
       "journal": "Bioconjugate chemistry",
       "journal_abbr": "Bioconjug Chem",
-      "pub_date": "2026-12-01",
+      "pub_date": "2026-12-16",
       "entrez_date": "2026-12-01",
       "doi": "10.1021/acs.bioconjchem.6c00574",
       "publication_types": [
