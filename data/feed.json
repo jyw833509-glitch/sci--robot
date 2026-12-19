@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18 01:12:16",
+  "generated_at": "2026-12-19 01:00:23",
   "timezone": "Asia/Shanghai",
   "query": "(见 keyword_groups)",
   "total_articles": 68,
@@ -162,7 +162,7 @@
       "42546983"
     ],
     "2026-10-15": [
-      "43184388"
+      "42429162"
     ],
     "2026-10-16": [
       "43122884"
@@ -2287,33 +2287,36 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42546983/",
       "doi_url": "https://doi.org/10.1016/j.ejpb.2026.115202"
     },
-    "43184388": {
-      "pmid": "43184388",
-      "title": "Abstract Supplement: Biomarkers.",
-      "abstract": "BACKGROUND: Evaluation of Alzheimer's disease (AD) and related neurodegenerative disorders relies on cerebrospinal fluid (CSF) biomarkers and PET imaging, but their use is limited by invasiveness, cost, and accessibility. Blood biomarkers are minimally invasive; however, plasma total tau is influenced by peripheral sources and may not accurately represent brain tau dynamics. We tested whether plasma amyloid precursor-like protein 1 (APLP1)-positive extracellular vesicles (EVs) provide a brain-enriched tau biomarker.\nMETHODS: We generated an anti-APLP1 monoclonal antibody and established a workflow combining size-exclusion chromatography with APLP1 immunocapture and epitope-peptide competitive elution to isolate APLP1-positive EVs (APLP1-EVs). EV identity and brain/neuronal enrichment were validated by immunoblotting and liquid chromatography-tandem mass spectrometry proteomics. Total tau in peptide-eluted APLP1-EVs and matched plasma was quantified using Simoa. In a proof-of-concept cohort of 30 individuals with cognitive impairment, associations with CSF Aβ42/Aβ40 and CSF pTau181 were tested.\nRESULTS: APLP1 was detected on iPSC neuron-derived small EVs and co-fractionated with canonical EV markers in human plasma. Proteomic profiling indicated that APLP1-EVs were enriched for brain/neuronal proteins and neurodegeneration-related pathways. APLP1-EV tau did not differ significantly among clinical diagnoses but showed a trend toward lower levels in AD group. Across all participants, APLP1-EV tau correlated positively with CSF Aβ42/Aβ40 (r = 0.3830, p = 0.0367) and negatively with CSF pTau181 (r = -0.4142, p = 0.0229), and showed no association with plasma total tau (r = -0.1835, p = 0.3318).\nCONCLUSION: Selective enrichment of APLP1-EVs enables minimally invasive measurement of a brain-enriched tau signal that differs from bulk plasma tau and is lower in individuals with an AD-compatible CSF biomarker profile (low Aβ42/Aβ40 and high pTau181). Reduced tau in APLP1-EVs may reflect decreased availability of soluble tau for EV loading in AD, supporting this approach as a complementary blood-based readout for neurodegeneration.",
+    "42429162": {
+      "pmid": "42429162",
+      "title": "Application of FT-IR spectroscopy as a non-invasive multi-attribute monitoring platform for critical quality attributes in monoclonal antibodies.",
+      "abstract": "Monoclonal antibodies (mAbs) are a major class of biopharmaceuticals widely used to treat cancers and inflammatory, infectious, and autoimmune diseases. The manufacturing of these therapeutics involves multiple complex and time-consuming steps that may introduce product- and process-related impurities and cause alterations in critical quality attributes (CQAs). Such changes can affect the structural integrity, stability, pharmacokinetics, and pharmacodynamics of monoclonal antibodies. Conventional analytical techniques used to monitor impurities and CQAs in protein therapeutics are effective but often labour-intensive, time-consuming, and costly, highlighting the need for rapid and integrated analytical approaches. This study investigates the feasibility of Fourier transform infrared (FT-IR) spectroscopy as a rapid, non-invasive, and cost-effective multi-attribute monitoring strategy for assessing CQAs, including aggregation, oxidation, deamidation, and glycation. Characteristic FT-IR spectral regions in stressed and non-stressed monoclonal antibody samples were analysed using multivariate statistical tools. Liquid chromatography-mass spectrometry (LC-MS), including top-down and bottom-up approaches, confirmed the post-translational modifications (PTMs) detected by FT-IR spectroscopy. Circular dichroism (CD) spectroscopy revealed a decrease in α-helical content and an increase in β-sheet structures in stressed samples, indicating stress-induced structural changes. Complementary analyses using size-exclusion chromatography-high-performance liquid chromatography (SEC-HPLC), dynamic light scattering (DLS), and sodium dodecyl sulfate-polyacrylamide gel electrophoresis (SDS-PAGE) further confirmed the presence of aggregates and fragments. Overall, these findings highlight the potential of FT-IR spectroscopy for rapid monitoring of biotherapeutic structural integrity and quality attributes.",
       "authors": [
-        "Takashi Kudo"
+        "Ameya N Parkar",
+        "Prajakta Dandekar",
+        "Ratnesh Jain"
       ],
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "journal_abbr": "Alzheimers Dement",
-      "pub_date": "2026-12",
-      "entrez_date": "2026-12-14",
-      "doi": "10.1002/alz71966_003317",
+      "journal": "Analytical methods : advancing methods and applications",
+      "journal_abbr": "Anal Methods",
+      "pub_date": "2026-08-13",
+      "entrez_date": "2026-07-10",
+      "doi": "10.1039/d6ay00620e",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
       ],
       "keywords": [],
-      "affiliation": "Osaka University, Osaka, Japan.",
+      "affiliation": "Department of Biological Sciences and Biotechnology, Institute of Chemical Technology, Mumbai, India. rd.jain@ictmumbai.edu.in.",
       "language": "eng",
-      "title_zh": "摘要补充：生物标志物。",
-      "abstract_zh": "背景：阿尔茨海默病 (AD) 和相关神经退行性疾病的评估依赖于脑脊液 (CSF) 生物标志物和 PET 成像，但其使用受到侵入性、成本和可及性的限制。血液生物标志物是微创的；然而，血浆总 tau 蛋白受外周来源的影响，可能无法准确代表大脑 tau 蛋白动态。我们测试了血浆淀粉样前体样蛋白 1 (APLP1) 阳性的细胞外囊泡 (EV) 是否提供大脑富集的 tau 生物标志物。\n方法：我们生成了抗 APLP1 单克隆抗体，并建立了将尺寸排阻色谱法与 APLP1 免疫捕获和表位-肽竞争性洗脱相结合的工作流程，以分离 APLP1 阳性 EV（APLP1-EV）。通过免疫印迹和液相色谱-串联质谱蛋白质组学验证了 EV 身份和脑/神经元富集。使用 Simoa 对肽洗脱 APLP1-EV 和匹配血浆中的总 tau 蛋白进行定量。在由 30 名认知障碍患者组成的概念验证队列中，测试了 CSF Aβ42/Aβ40 和 CSF pTau181 的关联。\n结果：在 iPSC 神经元衍生的小 EV 上检测到 APLP1，并与人血浆中的典型 EV 标记物共同分级。蛋白质组分析表明 APLP1-EV 富含脑/神经元蛋白和神经退行性变相关通路。 APLP1-EV tau 在临床诊断之间没有显着差异，但在 AD 组中表现出较低水平的趋势。在所有参与者中，APLP1-EV tau 与 CSF Aβ42/Aβ40 呈正相关（r = 0.3830，p = 0.0367），与 CSF pTau181 呈负相关（r = -0.4142，p = 0.0229），并且与血浆总 tau 无关（r = -0.1835，p = 0.3318）。\n结论：选择性富集 APLP1-EV 可以微创测量大脑富集的 tau 信号，该信号不同于大量血浆 tau，并且在具有 AD 相容性 CSF 生物标志物谱（低 Aβ42/Aβ40 和高 pTau181）的个体中较低。 APLP1-EV 中 tau 蛋白的减少可能反映了 AD 中 EV 负载的可溶性 tau 蛋白可用性的降低，支持这种方法作为神经退行性变的补充性基于血液的读数。",
+      "title_zh": "应用 FT-IR 光谱作为单克隆抗体关键质量属性的非侵入性多属性监测平台。",
+      "abstract_zh": "单克隆抗体 (mAb) 是一类主要的生物制药，广泛用于治疗癌症以及炎症、感染性和自身免疫性疾病。这些治疗药物的制造涉及多个复杂且耗时的步骤，可能会引入与产品和工艺相关的杂质，并导致关键质量属性 (CQA) 的改变。此类变化会影响单克隆抗体的结构完整性、稳定性、药代动力学和药效学。用于监测蛋白质治疗中的杂质和 CQA 的传统分析技术是有效的，但通常是劳动密集型、耗时且昂贵的，这凸显了对快速和集成分析方法的需求。本研究探讨了傅里叶变换红外 (FT-IR) 光谱作为一种快速、非侵入性且经济高效的多属性监测策略来评估 CQA（包括聚集、氧化、脱酰胺和糖化）的可行性。使用多元统计工具分析受压和非受压单克隆抗体样品中的特征 FT-IR 光谱区域。\n液相色谱-质谱 (LC-MS)，包括自上而下和自下而上的方法，证实了 FT-IR 光谱检测到的翻译后修饰 (PTM)。圆二色性 (CD) 光谱显示，受应力样品中 α 螺旋含量减少，β 折叠结构增加，表明应力引起的结构变化。使用尺寸排阻色谱-高效液相色谱 (SEC-HPLC)、动态光散射 (DLS) 和十二烷基硫酸钠-聚丙烯酰胺凝胶电泳 (SDS-PAGE) 的补充分析进一步证实了聚集体和片段的存在。总体而言，这些发现凸显了 FT-IR 光谱在快速监测生物治疗结构完整性和质量属性方面的潜力。",
       "translate_provider": "",
-      "score": 4,
+      "score": 5,
       "source": "PubMed",
       "source_url": "",
       "pushed_at": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43184388/",
-      "doi_url": "https://doi.org/10.1002/alz71966_003317"
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42429162/",
+      "doi_url": "https://doi.org/10.1039/d6ay00620e"
     },
     "43122884": {
       "pmid": "43122884",
