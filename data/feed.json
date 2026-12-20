@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19 01:00:23",
+  "generated_at": "2026-12-20 00:28:50",
   "timezone": "Asia/Shanghai",
   "query": "(见 keyword_groups)",
   "total_articles": 68,
@@ -51,118 +51,118 @@
       "42496057"
     ],
     "2026-08-25": [
-      "43184755"
+      "43211232"
     ],
     "2026-08-26": [
-      "43117417"
+      "43184755"
     ],
     "2026-08-27": [
-      "43081712"
+      "43117417"
     ],
     "2026-08-28": [
-      "42687332"
+      "43081712"
     ],
     "2026-08-31": [
-      "42563142"
+      "42687332"
     ],
     "2026-09-01": [
-      "43117486"
+      "42563142"
     ],
     "2026-09-02": [
-      "43108448"
+      "43117486"
     ],
     "2026-09-03": [
-      "43074657"
+      "43108448"
     ],
     "2026-09-04": [
-      "42962190"
+      "43074657"
     ],
     "2026-09-07": [
-      "42834531"
+      "42962190"
     ],
     "2026-09-08": [
-      "42570623"
+      "42834531"
     ],
     "2026-09-09": [
-      "42470740"
+      "42570623"
     ],
     "2026-09-10": [
-      "43108477"
+      "42470740"
     ],
     "2026-09-11": [
-      "43062593"
+      "43108477"
     ],
     "2026-09-14": [
-      "43061969"
+      "43062593"
     ],
     "2026-09-15": [
-      "43051413"
+      "43061969"
     ],
     "2026-09-16": [
-      "42982626"
+      "43051413"
     ],
     "2026-09-17": [
-      "42951158"
+      "42982626"
     ],
     "2026-09-18": [
-      "42773271"
+      "42951158"
     ],
     "2026-09-21": [
-      "42768232"
+      "42773271"
     ],
     "2026-09-22": [
-      "42745724"
+      "42768232"
     ],
     "2026-09-23": [
-      "42655115"
+      "42745724"
     ],
     "2026-09-24": [
-      "42645420"
+      "42655115"
     ],
     "2026-09-25": [
-      "42489360"
+      "42645420"
     ],
     "2026-09-28": [
-      "42450443"
+      "42489360"
     ],
     "2026-09-29": [
-      "43169843"
+      "42450443"
     ],
     "2026-09-30": [
-      "43085032"
+      "43169843"
     ],
     "2026-10-01": [
-      "43067544"
+      "43085032"
     ],
     "2026-10-02": [
-      "43049398"
+      "43067544"
     ],
     "2026-10-05": [
-      "42969552"
+      "43049398"
     ],
     "2026-10-06": [
-      "42958438"
+      "42969552"
     ],
     "2026-10-07": [
-      "42915931"
+      "42958438"
     ],
     "2026-10-08": [
-      "42864475"
+      "42915931"
     ],
     "2026-10-09": [
-      "42754776"
+      "42864475"
     ],
     "2026-10-12": [
-      "42725489"
+      "42754776"
     ],
     "2026-10-13": [
-      "42652006"
+      "42725489"
     ],
     "2026-10-14": [
-      "42546983"
+      "42652006"
     ],
     "2026-10-15": [
-      "42429162"
+      "42546983"
     ],
     "2026-10-16": [
       "43122884"
@@ -824,6 +824,44 @@
       "pushed_at": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42496057/",
       "doi_url": "https://doi.org/10.1080/19420862.2026.2706886"
+    },
+    "43211232": {
+      "pmid": "43211232",
+      "title": "Bayesian Optimization in biologics purification process development Part I: A systematic framework for multiobjective chromatography development via active learning.",
+      "abstract": "Bayesian Optimization (BO) was investigated as an active learning framework for multiobjective biologics purification process development using flow through multimodal anion-exchange chromatography. Process pH, conductivity, and loading were simultaneously optimized to balance yield and high-molecular-weight (HMW) species removal under a limited experimental budget. Using only nine experiments, BO identified five feasible operating conditions, compared with two to four using conventional statistical experimental designs, and provided the closest reconstruction of the reference Pareto front. At a comparable HMW removal rate of 74%, BO achieved a yield of 86%, compared with 83% for the best-performing DOE design and 38% for the worst-performing DOE design. Beyond these experimental comparisons, a systematic evaluation was conducted to investigate the influence of observation noise treatment, initialization and burn-in allocation, batch size, Gaussian Process surrogate formulation, design space adaptation, and acquisition function selection on BO performance. SHapley Additive exPlanations were further employed to guide worst case experimental evaluations, while Multivariate Value-at-Risk was used to assess process robustness and support the selection of the final process condition. The proposed framework provides practical guidance for configuring multiobjective BO campaigns when material availability, development timelines, analytical throughput, and requirements for process understanding and robustness must be considered simultaneously.",
+      "authors": [
+        "Wendi Zhang",
+        "Eunsol Kim",
+        "Lei Cao",
+        "Scott H Altern",
+        "Moiz Diwan"
+      ],
+      "journal": "Journal of chromatography. A",
+      "journal_abbr": "J Chromatogr A",
+      "pub_date": "2026-12-16",
+      "entrez_date": "2026-12-18",
+      "doi": "10.1016/j.chroma.2026.467697",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "keywords": [
+        "Bayesian optimization",
+        "Machine learning",
+        "Monoclonal antibody",
+        "Multimodal chromatography",
+        "Purification process development"
+      ],
+      "affiliation": "Purification Process Development, Product Development Science & Technology, AbbVie Bioresearch Center, Worcester, 01605, MA, USA. Electronic address: wendi.zhang@abbvie.com.",
+      "language": "eng",
+      "title_zh": "生物制剂纯化工艺开发中的贝叶斯优化第一部分：通过主动学习进行多目标色谱开发的系统框架。",
+      "abstract_zh": "贝叶斯优化 (BO) 被研究为一种主动学习框架，用于使用流过多模式阴离子交换色谱的多目标生物制剂纯化工艺开发。同时优化工艺 pH、电导率和负载，以在有限的实验预算下平衡产量和高分子量 (HMW) 物质的去除。仅使用九个实验，BO 就确定了五种可行的操作条件，而使用传统统计实验设计的则为两到四种，并提供了参考帕累托前沿的最接近的重建。在 74% 的可比 HMW 去除率下，BO 的产率达到 86%，而性能最佳的 DOE 设计为 83%，性能最差的 DOE 设计为 38%。除了这些实验比较之外，还进行了系统评估，以研究观测噪声处理、初始化和老化分配、批量大小、高斯过程替代公式、设计空间适应和采集函数选择对 BO 性能的影响。\n进一步采用 SHapley 附加解释来指导最坏情况实验评估，同时使用多变量风险值来评估过程稳健性并支持最终过程条件的选择。当必须同时考虑材料可用性、开发时间表、分析吞吐量以及流程理解和稳健性要求时，所提出的框架为配置多目标 BO 活动提供了实用指导。",
+      "translate_provider": "google",
+      "score": 8,
+      "source": "PubMed",
+      "source_url": "",
+      "pushed_at": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43211232/",
+      "doi_url": "https://doi.org/10.1016/j.chroma.2026.467697"
     },
     "43184755": {
       "pmid": "43184755",
@@ -2286,37 +2324,6 @@
       "pushed_at": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42546983/",
       "doi_url": "https://doi.org/10.1016/j.ejpb.2026.115202"
-    },
-    "42429162": {
-      "pmid": "42429162",
-      "title": "Application of FT-IR spectroscopy as a non-invasive multi-attribute monitoring platform for critical quality attributes in monoclonal antibodies.",
-      "abstract": "Monoclonal antibodies (mAbs) are a major class of biopharmaceuticals widely used to treat cancers and inflammatory, infectious, and autoimmune diseases. The manufacturing of these therapeutics involves multiple complex and time-consuming steps that may introduce product- and process-related impurities and cause alterations in critical quality attributes (CQAs). Such changes can affect the structural integrity, stability, pharmacokinetics, and pharmacodynamics of monoclonal antibodies. Conventional analytical techniques used to monitor impurities and CQAs in protein therapeutics are effective but often labour-intensive, time-consuming, and costly, highlighting the need for rapid and integrated analytical approaches. This study investigates the feasibility of Fourier transform infrared (FT-IR) spectroscopy as a rapid, non-invasive, and cost-effective multi-attribute monitoring strategy for assessing CQAs, including aggregation, oxidation, deamidation, and glycation. Characteristic FT-IR spectral regions in stressed and non-stressed monoclonal antibody samples were analysed using multivariate statistical tools. Liquid chromatography-mass spectrometry (LC-MS), including top-down and bottom-up approaches, confirmed the post-translational modifications (PTMs) detected by FT-IR spectroscopy. Circular dichroism (CD) spectroscopy revealed a decrease in α-helical content and an increase in β-sheet structures in stressed samples, indicating stress-induced structural changes. Complementary analyses using size-exclusion chromatography-high-performance liquid chromatography (SEC-HPLC), dynamic light scattering (DLS), and sodium dodecyl sulfate-polyacrylamide gel electrophoresis (SDS-PAGE) further confirmed the presence of aggregates and fragments. Overall, these findings highlight the potential of FT-IR spectroscopy for rapid monitoring of biotherapeutic structural integrity and quality attributes.",
-      "authors": [
-        "Ameya N Parkar",
-        "Prajakta Dandekar",
-        "Ratnesh Jain"
-      ],
-      "journal": "Analytical methods : advancing methods and applications",
-      "journal_abbr": "Anal Methods",
-      "pub_date": "2026-08-13",
-      "entrez_date": "2026-07-10",
-      "doi": "10.1039/d6ay00620e",
-      "publication_types": [
-        "Journal Article",
-        "Research Support, Non-U.S. Gov't"
-      ],
-      "keywords": [],
-      "affiliation": "Department of Biological Sciences and Biotechnology, Institute of Chemical Technology, Mumbai, India. rd.jain@ictmumbai.edu.in.",
-      "language": "eng",
-      "title_zh": "应用 FT-IR 光谱作为单克隆抗体关键质量属性的非侵入性多属性监测平台。",
-      "abstract_zh": "单克隆抗体 (mAb) 是一类主要的生物制药，广泛用于治疗癌症以及炎症、感染性和自身免疫性疾病。这些治疗药物的制造涉及多个复杂且耗时的步骤，可能会引入与产品和工艺相关的杂质，并导致关键质量属性 (CQA) 的改变。此类变化会影响单克隆抗体的结构完整性、稳定性、药代动力学和药效学。用于监测蛋白质治疗中的杂质和 CQA 的传统分析技术是有效的，但通常是劳动密集型、耗时且昂贵的，这凸显了对快速和集成分析方法的需求。本研究探讨了傅里叶变换红外 (FT-IR) 光谱作为一种快速、非侵入性且经济高效的多属性监测策略来评估 CQA（包括聚集、氧化、脱酰胺和糖化）的可行性。使用多元统计工具分析受压和非受压单克隆抗体样品中的特征 FT-IR 光谱区域。\n液相色谱-质谱 (LC-MS)，包括自上而下和自下而上的方法，证实了 FT-IR 光谱检测到的翻译后修饰 (PTM)。圆二色性 (CD) 光谱显示，受应力样品中 α 螺旋含量减少，β 折叠结构增加，表明应力引起的结构变化。使用尺寸排阻色谱-高效液相色谱 (SEC-HPLC)、动态光散射 (DLS) 和十二烷基硫酸钠-聚丙烯酰胺凝胶电泳 (SDS-PAGE) 的补充分析进一步证实了聚集体和片段的存在。总体而言，这些发现凸显了 FT-IR 光谱在快速监测生物治疗结构完整性和质量属性方面的潜力。",
-      "translate_provider": "",
-      "score": 5,
-      "source": "PubMed",
-      "source_url": "",
-      "pushed_at": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42429162/",
-      "doi_url": "https://doi.org/10.1039/d6ay00620e"
     },
     "43122884": {
       "pmid": "43122884",
