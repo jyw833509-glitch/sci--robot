@@ -1,216 +1,263 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20 00:28:50",
+  "generated_at": "2026-12-21 00:54:42",
   "timezone": "Asia/Shanghai",
   "query": "(见 keyword_groups)",
-  "total_articles": 68,
+  "total_articles": 69,
   "calendar": {
     "2026-08-04": [
-      "43077114"
+      "43216574"
     ],
     "2026-08-05": [
-      "42894435"
+      "43077114"
     ],
     "2026-08-06": [
-      "42679766"
+      "42894435"
     ],
     "2026-08-07": [
-      "43164113"
+      "42679766"
     ],
     "2026-08-10": [
-      "43107858"
+      "43164113"
     ],
     "2026-08-11": [
-      "43107814"
+      "43107858"
     ],
     "2026-08-12": [
-      "43083207"
+      "43107814"
     ],
     "2026-08-13": [
-      "43031466"
+      "43083207"
     ],
     "2026-08-14": [
-      "42992892"
+      "43031466"
     ],
     "2026-08-17": [
-      "42969221"
+      "42992892"
     ],
     "2026-08-18": [
-      "42906176"
+      "42969221"
     ],
     "2026-08-19": [
-      "42822555"
+      "42906176"
     ],
     "2026-08-20": [
-      "42737515"
+      "42822555"
     ],
     "2026-08-21": [
-      "42586433"
+      "42737515"
     ],
     "2026-08-24": [
-      "42496057"
+      "42586433"
     ],
     "2026-08-25": [
-      "43211232"
+      "42496057"
     ],
     "2026-08-26": [
-      "43184755"
+      "43211232"
     ],
     "2026-08-27": [
-      "43117417"
+      "43184755"
     ],
     "2026-08-28": [
-      "43081712"
+      "43117417"
     ],
     "2026-08-31": [
-      "42687332"
+      "43081712"
     ],
     "2026-09-01": [
-      "42563142"
+      "42687332"
     ],
     "2026-09-02": [
-      "43117486"
+      "42563142"
     ],
     "2026-09-03": [
-      "43108448"
+      "43117486"
     ],
     "2026-09-04": [
-      "43074657"
+      "43108448"
     ],
     "2026-09-07": [
-      "42962190"
+      "43074657"
     ],
     "2026-09-08": [
-      "42834531"
+      "42962190"
     ],
     "2026-09-09": [
-      "42570623"
+      "42834531"
     ],
     "2026-09-10": [
-      "42470740"
+      "42570623"
     ],
     "2026-09-11": [
-      "43108477"
+      "42470740"
     ],
     "2026-09-14": [
-      "43062593"
+      "43108477"
     ],
     "2026-09-15": [
-      "43061969"
+      "43062593"
     ],
     "2026-09-16": [
-      "43051413"
+      "43061969"
     ],
     "2026-09-17": [
-      "42982626"
+      "43051413"
     ],
     "2026-09-18": [
-      "42951158"
+      "42982626"
     ],
     "2026-09-21": [
-      "42773271"
+      "42951158"
     ],
     "2026-09-22": [
-      "42768232"
+      "42773271"
     ],
     "2026-09-23": [
-      "42745724"
+      "42768232"
     ],
     "2026-09-24": [
-      "42655115"
+      "42745724"
     ],
     "2026-09-25": [
-      "42645420"
+      "42655115"
     ],
     "2026-09-28": [
-      "42489360"
+      "42645420"
     ],
     "2026-09-29": [
-      "42450443"
+      "42489360"
     ],
     "2026-09-30": [
-      "43169843"
+      "42450443"
     ],
     "2026-10-01": [
-      "43085032"
+      "43169843"
     ],
     "2026-10-02": [
-      "43067544"
+      "43085032"
     ],
     "2026-10-05": [
-      "43049398"
+      "43067544"
     ],
     "2026-10-06": [
-      "42969552"
+      "43049398"
     ],
     "2026-10-07": [
-      "42958438"
+      "42969552"
     ],
     "2026-10-08": [
-      "42915931"
+      "42958438"
     ],
     "2026-10-09": [
-      "42864475"
+      "42915931"
     ],
     "2026-10-12": [
-      "42754776"
+      "42864475"
     ],
     "2026-10-13": [
-      "42725489"
+      "42754776"
     ],
     "2026-10-14": [
-      "42652006"
+      "42725489"
     ],
     "2026-10-15": [
-      "42546983"
+      "42652006"
     ],
     "2026-10-16": [
-      "43122884"
+      "42546983"
     ],
     "2026-10-19": [
-      "43093259"
+      "43122884"
     ],
     "2026-10-20": [
-      "43083725"
+      "43093259"
     ],
     "2026-10-21": [
-      "42911708"
+      "43083725"
     ],
     "2026-10-22": [
-      "42896357"
+      "42911708"
     ],
     "2026-10-23": [
-      "42862297"
+      "42896357"
     ],
     "2026-10-26": [
-      "42825421"
+      "42862297"
     ],
     "2026-10-27": [
-      "42799870"
+      "42825421"
     ],
     "2026-10-28": [
-      "42794422"
+      "42799870"
     ],
     "2026-10-29": [
-      "42667144"
+      "42794422"
     ],
     "2026-10-30": [
-      "42568918"
+      "42667144"
     ],
     "2026-11-02": [
-      "42554770"
+      "42568918"
     ],
     "2026-11-03": [
-      "42487284"
+      "42554770"
     ],
     "2026-11-04": [
-      "42458707"
+      "42487284"
     ],
     "2026-11-05": [
+      "42458707"
+    ],
+    "2026-11-06": [
       "42449784"
     ]
   },
   "articles": {
+    "43216574": {
+      "pmid": "43216574",
+      "title": "Mechanistic modeling of the impact of resin material attributes on cation exchange chromatography for monoclonal antibody purification.",
+      "abstract": "Lot-to-lot variability of resin properties, such as ligand density and porosity, can significantly affect the performance of chromatography steps in monoclonal antibody (mAb) downstream processing. This study explores the application of mechanistic modeling using the colloidal particle adsorption (CPA) isotherm to investigate the impact of resin attributes on process performance. A cation exchange chromatography polishing step for mAb purification is used as a case study. Different resin lot prototypes with a wide range of properties, which can fall outside the normal resin specifications, are characterized, and three prototypes with an especially large deviation in ligand density are selected for further investigation by mechanistic modeling. A CPA model, which allows for the distinction between resin- and biomolecule-specific parameters, is calibrated on a reference resin lot. To apply the model to the other prototype lots, the biomolecule parameters are kept constant while the resin and column properties are adjusted to the different lots. The developed model was able to accurately predict the process performance from prototypes with very different ligand densities without additional calibration runs. The validated model was then used to design a step elution process for aggregate removal, considering resin lot variability. Two possible design strategies were showcased: one which identifies a robust operating point that achieves high purity for all resin lots, and another which adapts the process to a given resin lot to consistently achieve high yield and purity.",
+      "authors": [
+        "Thomas Fuchs",
+        "Gabriela Sanchez Reyes",
+        "Ashley Shu",
+        "Spyridon Konstantinidis",
+        "Patricia Roch",
+        "Tatjana Trunzer",
+        "Lalita Kanwar Shekhawat",
+        "Gunnar Malmquist",
+        "Eva Heldin",
+        "Tobias Hahn"
+      ],
+      "journal": "Journal of chromatography. A",
+      "journal_abbr": "J Chromatogr A",
+      "pub_date": "2026-12-16",
+      "entrez_date": "2026-12-19",
+      "doi": "10.1016/j.chroma.2026.467721",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "keywords": [
+        "Antibody polishing",
+        "Colloidal particle adsorption isotherm",
+        "Ion exchange chromatography",
+        "Ligand density",
+        "Mechanistic modeling",
+        "Resin variability"
+      ],
+      "affiliation": "Cytiva, R&D, Karlsruhe, Germany.",
+      "language": "eng",
+      "title_zh": "树脂材料属性对单克隆抗体纯化的阳离子交换层析影响的机制建模。",
+      "abstract_zh": "树脂特性（例如配体密度和孔隙率）的批次间差异会显着影响单克隆抗体 (mAb) 下游处理中层析步骤的性能。本研究探讨了使用胶体颗粒吸附 (CPA) 等温线进行机械建模的应用，以研究树脂属性对工艺性能的影响。以用于 mAb 纯化的阳离子交换色谱精制步骤作为案例研究。对具有多种性能（可能超出正常树脂规格）的不同树脂批次原型进行了表征，并选择配体密度偏差特别大的三个原型通过机械建模进行进一步研究。 CPA 模型可以区分树脂特定参数和生物分子特定参数，并在参考树脂批次上进行校准。为了将该模型应用于其他原型批次，生物分子参数保持恒定，同时树脂和色谱柱特性根据不同批次进行调整。\n开发的模型能够准确预测配体密度差异很大的原型的工艺性能，而无需额外的校准运行。然后，考虑到树脂批次的可变性，使用经过验证的模型来设计用于去除聚集体的步骤洗脱过程。展示了两种可能的设计策略：一种确定了一个稳健的操作点，可以为所有树脂批次实现高纯度，另一种使工艺适应给定的树脂批次，以始终如一地实现高产量和纯度。",
+      "translate_provider": "google",
+      "score": 11,
+      "source": "PubMed",
+      "source_url": "",
+      "pushed_at": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43216574/",
+      "doi_url": "https://doi.org/10.1016/j.chroma.2026.467721"
+    },
     "43077114": {
       "pmid": "43077114",
       "title": "Grafting monoclonal antibody expressing transgenic tobacco onto tomato rootstocks reduces alkaloid load and benefits downstream protein A affinity chromatography.",
@@ -855,7 +902,7 @@
       "language": "eng",
       "title_zh": "生物制剂纯化工艺开发中的贝叶斯优化第一部分：通过主动学习进行多目标色谱开发的系统框架。",
       "abstract_zh": "贝叶斯优化 (BO) 被研究为一种主动学习框架，用于使用流过多模式阴离子交换色谱的多目标生物制剂纯化工艺开发。同时优化工艺 pH、电导率和负载，以在有限的实验预算下平衡产量和高分子量 (HMW) 物质的去除。仅使用九个实验，BO 就确定了五种可行的操作条件，而使用传统统计实验设计的则为两到四种，并提供了参考帕累托前沿的最接近的重建。在 74% 的可比 HMW 去除率下，BO 的产率达到 86%，而性能最佳的 DOE 设计为 83%，性能最差的 DOE 设计为 38%。除了这些实验比较之外，还进行了系统评估，以研究观测噪声处理、初始化和老化分配、批量大小、高斯过程替代公式、设计空间适应和采集函数选择对 BO 性能的影响。\n进一步采用 SHapley 附加解释来指导最坏情况实验评估，同时使用多变量风险值来评估过程稳健性并支持最终过程条件的选择。当必须同时考虑材料可用性、开发时间表、分析吞吐量以及流程理解和稳健性要求时，所提出的框架为配置多目标 BO 活动提供了实用指导。",
-      "translate_provider": "google",
+      "translate_provider": "",
       "score": 8,
       "source": "PubMed",
       "source_url": "",
