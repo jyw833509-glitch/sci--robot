@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21 00:54:42",
+  "generated_at": "2026-12-22 03:00:06",
   "timezone": "Asia/Shanghai",
   "query": "(见 keyword_groups)",
-  "total_articles": 69,
+  "total_articles": 70,
   "calendar": {
     "2026-08-04": [
       "43216574"
@@ -72,144 +72,147 @@
       "42563142"
     ],
     "2026-09-03": [
-      "43117486"
+      "43218894"
     ],
     "2026-09-04": [
-      "43108448"
+      "43117486"
     ],
     "2026-09-07": [
-      "43074657"
+      "43108448"
     ],
     "2026-09-08": [
-      "42962190"
+      "43074657"
     ],
     "2026-09-09": [
-      "42834531"
+      "42962190"
     ],
     "2026-09-10": [
-      "42570623"
+      "42834531"
     ],
     "2026-09-11": [
-      "42470740"
+      "42570623"
     ],
     "2026-09-14": [
-      "43108477"
+      "42470740"
     ],
     "2026-09-15": [
-      "43062593"
+      "43108477"
     ],
     "2026-09-16": [
-      "43061969"
+      "43062593"
     ],
     "2026-09-17": [
-      "43051413"
+      "43061969"
     ],
     "2026-09-18": [
-      "42982626"
+      "43051413"
     ],
     "2026-09-21": [
-      "42951158"
+      "42982626"
     ],
     "2026-09-22": [
-      "42773271"
+      "42951158"
     ],
     "2026-09-23": [
-      "42768232"
+      "42773271"
     ],
     "2026-09-24": [
-      "42745724"
+      "42768232"
     ],
     "2026-09-25": [
-      "42655115"
+      "42745724"
     ],
     "2026-09-28": [
-      "42645420"
+      "42655115"
     ],
     "2026-09-29": [
-      "42489360"
+      "42645420"
     ],
     "2026-09-30": [
-      "42450443"
+      "42489360"
     ],
     "2026-10-01": [
-      "43169843"
+      "42450443"
     ],
     "2026-10-02": [
-      "43085032"
+      "43169843"
     ],
     "2026-10-05": [
-      "43067544"
+      "43085032"
     ],
     "2026-10-06": [
-      "43049398"
+      "43067544"
     ],
     "2026-10-07": [
-      "42969552"
+      "43049398"
     ],
     "2026-10-08": [
-      "42958438"
+      "42969552"
     ],
     "2026-10-09": [
-      "42915931"
+      "42958438"
     ],
     "2026-10-12": [
-      "42864475"
+      "42915931"
     ],
     "2026-10-13": [
-      "42754776"
+      "42864475"
     ],
     "2026-10-14": [
-      "42725489"
+      "42754776"
     ],
     "2026-10-15": [
-      "42652006"
+      "42725489"
     ],
     "2026-10-16": [
-      "42546983"
+      "42652006"
     ],
     "2026-10-19": [
-      "43122884"
+      "42546983"
     ],
     "2026-10-20": [
-      "43093259"
+      "43122884"
     ],
     "2026-10-21": [
-      "43083725"
+      "43093259"
     ],
     "2026-10-22": [
-      "42911708"
+      "43083725"
     ],
     "2026-10-23": [
-      "42896357"
+      "42911708"
     ],
     "2026-10-26": [
-      "42862297"
+      "42896357"
     ],
     "2026-10-27": [
-      "42825421"
+      "42862297"
     ],
     "2026-10-28": [
-      "42799870"
+      "42825421"
     ],
     "2026-10-29": [
-      "42794422"
+      "42799870"
     ],
     "2026-10-30": [
-      "42667144"
+      "42794422"
     ],
     "2026-11-02": [
-      "42568918"
+      "42667144"
     ],
     "2026-11-03": [
-      "42554770"
+      "42568918"
     ],
     "2026-11-04": [
-      "42487284"
+      "42554770"
     ],
     "2026-11-05": [
-      "42458707"
+      "42487284"
     ],
     "2026-11-06": [
+      "42458707"
+    ],
+    "2026-11-09": [
       "42449784"
     ]
   },
@@ -250,7 +253,7 @@
       "language": "eng",
       "title_zh": "树脂材料属性对单克隆抗体纯化的阳离子交换层析影响的机制建模。",
       "abstract_zh": "树脂特性（例如配体密度和孔隙率）的批次间差异会显着影响单克隆抗体 (mAb) 下游处理中层析步骤的性能。本研究探讨了使用胶体颗粒吸附 (CPA) 等温线进行机械建模的应用，以研究树脂属性对工艺性能的影响。以用于 mAb 纯化的阳离子交换色谱精制步骤作为案例研究。对具有多种性能（可能超出正常树脂规格）的不同树脂批次原型进行了表征，并选择配体密度偏差特别大的三个原型通过机械建模进行进一步研究。 CPA 模型可以区分树脂特定参数和生物分子特定参数，并在参考树脂批次上进行校准。为了将该模型应用于其他原型批次，生物分子参数保持恒定，同时树脂和色谱柱特性根据不同批次进行调整。\n开发的模型能够准确预测配体密度差异很大的原型的工艺性能，而无需额外的校准运行。然后，考虑到树脂批次的可变性，使用经过验证的模型来设计用于去除聚集体的步骤洗脱过程。展示了两种可能的设计策略：一种确定了一个稳健的操作点，可以为所有树脂批次实现高纯度，另一种使工艺适应给定的树脂批次，以始终如一地实现高产量和纯度。",
-      "translate_provider": "google",
+      "translate_provider": "",
       "score": 11,
       "source": "PubMed",
       "source_url": "",
@@ -1116,6 +1119,49 @@
       "pushed_at": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42563142/",
       "doi_url": "https://doi.org/10.1002/btpr.88544"
+    },
+    "43218894": {
+      "pmid": "43218894",
+      "title": "Effect of Arginine on Monoclonal Antibody Filtration Through Virus Removal Membranes.",
+      "abstract": "Virus reduction filtration is often a critical step of the overall virus clearance strategy in the antibody purification processes. However, processing high-concentration antibody solutions remains challenging due to severe membrane fouling and flux decay. Constant-pressure filtration experiments were performed using highly concentrated, difficult-to-filter monoclonal antibody (mAb) through three different commercial virus filters (Viresolve Pro, IsoBlock VF, and Planova FG1). The average filtrate flux at 21 g/L was more than 10 times smaller than that at 7 g/L. To mitigate this issue, the effects of arginine, NaCl and sucrose on filtration performance were evaluated. Use of arginine at 100 mM exhibited a sixfold increase in the average filtrate flux on Viresolve Pro, and the observed flux decay at high protein concentration was nearly fully reversible. Although the beneficial effects of arginine were observed across all three virus filters, the magnitude of improvement was membrane-dependent. Importantly, arginine addition did not compromise the robust virus clearance capabilities of the membrane (minute virus of mice [MVM] logarithmic reduction value [LRV] ≥ 6.3). Multiple light scattering techniques were used to characterize the intermolecular interactions between mAb molecules in solutions with various excipients and correlate flux decay with reversible aggregation. The implications of these results for understanding the nature of high concentration mAb filtration are discussed.",
+      "authors": [
+        "Renjing Huang",
+        "Jason Burch",
+        "Guanglou Cheng",
+        "Michael Elbaum",
+        "Dharmesh Kanani",
+        "Ernestas Gaidamauskas",
+        "Abhijit Shirke"
+      ],
+      "journal": "Biotechnology and bioengineering",
+      "journal_abbr": "Biotechnol Bioeng",
+      "pub_date": "2026-12-20",
+      "entrez_date": "2026-12-21",
+      "doi": "10.1002/bit.70479",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "keywords": [
+        "antibody",
+        "arginine",
+        "downstream process",
+        "fouling",
+        "nanofiltration",
+        "protein–protein interaction",
+        "reversible aggregate",
+        "virus filtration"
+      ],
+      "affiliation": "Drug Substance Development, Biologics CMC, Teva Branded Pharmaceutical Products R&D LLC, West Chester, Pennsylvania, USA.",
+      "language": "eng",
+      "title_zh": "精氨酸对病毒去除膜单克隆抗体过滤的影响。",
+      "abstract_zh": "病毒减少过滤通常是抗体纯化过程中整体病毒清除策略的关键步骤。然而，由于严重的膜污染和通量衰减，处理高浓度抗体溶液仍然具有挑战性。使用高浓度、难以过滤的单克隆抗体 (mAb) 通过三种不同的商业病毒过滤器（Viresolve Pro、IsoBlock VF 和 Planova FG1）进行恒压过滤实验。 21 g/L 时的平均滤液通量比 7 g/L 时小 10 倍以上。为了缓解这个问题，评估了精氨酸、氯化钠和蔗糖对过滤性能的影响。使用 100 mM 精氨酸可使 Viresolve Pro 上的平均滤液通量增加六倍，并且在高蛋白质浓度下观察到的通量衰减几乎完全可逆。尽管在所有三种病毒过滤器中都观察到精氨酸的有益作用，但改善的程度取决于膜。重要的是，精氨酸的添加并没有损害膜强大的病毒清除能力（小鼠微小病毒[MVM]对数减少值[LRV]≥6.3）。\n使用多重光散射技术来表征具有各种赋形剂的溶液中 mAb 分子之间的分子间相互作用，并将通量衰减与可逆聚集相关联。讨论了这些结果对于理解高浓度 mAb 过滤性质的影响。",
+      "translate_provider": "google",
+      "score": 7,
+      "source": "PubMed",
+      "source_url": "",
+      "pushed_at": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43218894/",
+      "doi_url": "https://doi.org/10.1002/bit.70479"
     },
     "43117486": {
       "pmid": "43117486",
