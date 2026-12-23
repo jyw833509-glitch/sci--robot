@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22 03:00:06",
+  "generated_at": "2026-12-23 01:57:00",
   "timezone": "Asia/Shanghai",
   "query": "(见 keyword_groups)",
   "total_articles": 70,
@@ -398,7 +398,7 @@
       ],
       "journal": "Analytical chemistry",
       "journal_abbr": "Anal Chem",
-      "pub_date": "2026-12-10",
+      "pub_date": "2026-12-22",
       "entrez_date": "2026-12-10",
       "doi": "10.1021/acs.analchem.6c07003",
       "publication_types": [
@@ -1155,7 +1155,7 @@
       "language": "eng",
       "title_zh": "精氨酸对病毒去除膜单克隆抗体过滤的影响。",
       "abstract_zh": "病毒减少过滤通常是抗体纯化过程中整体病毒清除策略的关键步骤。然而，由于严重的膜污染和通量衰减，处理高浓度抗体溶液仍然具有挑战性。使用高浓度、难以过滤的单克隆抗体 (mAb) 通过三种不同的商业病毒过滤器（Viresolve Pro、IsoBlock VF 和 Planova FG1）进行恒压过滤实验。 21 g/L 时的平均滤液通量比 7 g/L 时小 10 倍以上。为了缓解这个问题，评估了精氨酸、氯化钠和蔗糖对过滤性能的影响。使用 100 mM 精氨酸可使 Viresolve Pro 上的平均滤液通量增加六倍，并且在高蛋白质浓度下观察到的通量衰减几乎完全可逆。尽管在所有三种病毒过滤器中都观察到精氨酸的有益作用，但改善的程度取决于膜。重要的是，精氨酸的添加并没有损害膜强大的病毒清除能力（小鼠微小病毒[MVM]对数减少值[LRV]≥6.3）。\n使用多重光散射技术来表征具有各种赋形剂的溶液中 mAb 分子之间的分子间相互作用，并将通量衰减与可逆聚集相关联。讨论了这些结果对于理解高浓度 mAb 过滤性质的影响。",
-      "translate_provider": "google",
+      "translate_provider": "",
       "score": 7,
       "source": "PubMed",
       "source_url": "",
