@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24 02:15:22",
+  "generated_at": "2026-12-25 02:09:48",
   "timezone": "Asia/Shanghai",
   "query": "(见 keyword_groups)",
   "total_articles": 70,
@@ -135,85 +135,85 @@
       "42450443"
     ],
     "2026-10-02": [
-      "43169843"
+      "43233861"
     ],
     "2026-10-05": [
-      "43085032"
+      "43169843"
     ],
     "2026-10-06": [
-      "43067544"
+      "43085032"
     ],
     "2026-10-07": [
-      "43049398"
+      "43067544"
     ],
     "2026-10-08": [
-      "42969552"
+      "43049398"
     ],
     "2026-10-09": [
-      "42958438"
+      "42969552"
     ],
     "2026-10-12": [
-      "42915931"
+      "42958438"
     ],
     "2026-10-13": [
-      "42864475"
+      "42915931"
     ],
     "2026-10-14": [
-      "42754776"
+      "42864475"
     ],
     "2026-10-15": [
-      "42725489"
+      "42754776"
     ],
     "2026-10-16": [
-      "42652006"
+      "42725489"
     ],
     "2026-10-19": [
-      "42546983"
+      "42652006"
     ],
     "2026-10-20": [
-      "43122884"
+      "42546983"
     ],
     "2026-10-21": [
-      "43093259"
+      "43122884"
     ],
     "2026-10-22": [
-      "43083725"
+      "43093259"
     ],
     "2026-10-23": [
-      "42911708"
+      "43083725"
     ],
     "2026-10-26": [
-      "42896357"
+      "42911708"
     ],
     "2026-10-27": [
-      "42862297"
+      "42896357"
     ],
     "2026-10-28": [
-      "42825421"
+      "42862297"
     ],
     "2026-10-29": [
-      "42799870"
+      "42825421"
     ],
     "2026-10-30": [
-      "42794422"
+      "42799870"
     ],
     "2026-11-02": [
-      "42667144"
+      "42794422"
     ],
     "2026-11-03": [
-      "42568918"
+      "42667144"
     ],
     "2026-11-04": [
-      "42554770"
+      "42568918"
     ],
     "2026-11-05": [
-      "42487284"
+      "42554770"
     ],
     "2026-11-06": [
-      "42458707"
+      "42487284"
     ],
     "2026-11-09": [
-      "42449784"
+      "42458707"
     ]
   },
   "articles": {
@@ -1963,6 +1963,53 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42450443/",
       "doi_url": "https://doi.org/10.3390/foods15132325"
     },
+    "43233861": {
+      "pmid": "43233861",
+      "title": "Dual affinity-enrichment proteomics defines a candidate pNP868R-associated proteome during ASFV infection.",
+      "abstract": "African swine fever (ASF), caused by African swine fever virus (ASFV), remains a major threat to global swine production. Although ASFV encodes numerous proteins involved in viral transcription, RNA processing, and replication, the functions and infection-associated protein networks of many viral proteins remain poorly defined. NP868R is predicted to participate in mRNA capping, but its temporal expression, association with viral gene-expression and replication-related markers, and protein-association landscape in infected cells have not been systematically investigated. Here, we characterized NP868R in ASFV-infected primary porcine alveolar macrophages. NP868R transcripts increased from 8 h post-infection and exhibited kinetics similar to those of the late gene B646L; pNP868R protein abundance likewise increased markedly from 8 h post-infection, supporting a late-expression profile. A stable NP868R deletion virus was not recovered under the conditions tested, leaving the essentiality of NP868R unresolved. Consistently, siRNA-mediated NP868R knockdown reduced NP868R expression and was accompanied by lower transcript and protein levels of the viral structural proteins p30 and p72. To identify candidate proteins associated with pNP868R during infection, we combined two complementary enrichment strategies: affinity purification from a recombinant ASFV expressing endogenously C-terminal Twin-Strep-tagged pNP868R and immunoprecipitation with in-house monoclonal antibody 6C1 4E11, followed by LC-MS/MS. The two enrichment workflows identified a reproducible set of candidate proteins co-enriched with pNP868R, rather than confirmed direct interactors. Functional enrichment associated the host candidates primarily with cellular metabolism, ribonucleoprotein-complex biogenesis, generation of precursor metabolites and energy, translation, the ribosome, the spliceosome, and endocytosis-related pathways. Collectively, these findings characterize pNP868R as a conserved, late-expressed ASFV protein linked to viral replication-associated markers and provide an experimentally derived candidate protein-association network for future mechanistic studies of ASFV RNA processing and host-virus interactions.",
+      "authors": [
+        "Fei Xi",
+        "Bozhang Sun",
+        "Zhirui Liu",
+        "Haiyang Song",
+        "Yunxu Huang",
+        "Chaochao Shen",
+        "Weijun Cao",
+        "Yanyan Chang",
+        "Yan Sun",
+        "Dongan Cui",
+        "Haixue Zheng",
+        "Zixiang Zhu",
+        "Guoliang Zhu"
+      ],
+      "journal": "Veterinary microbiology",
+      "journal_abbr": "Vet Microbiol",
+      "pub_date": "2026-12-22",
+      "entrez_date": "2026-12-23",
+      "doi": "10.1016/j.vetmic.2026.111342",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "keywords": [
+        "Affinity enrichment",
+        "African swine fever virus",
+        "LC-MS/MS-based protein interaction profiling",
+        "NP868R",
+        "Viral replication",
+        "mRNA capping"
+      ],
+      "affiliation": "State Key Laboratory of Animal Disease Control and Prevention, College of Veterinary Medicine, Lanzhou University, Lanzhou Veterinary Research Institute, Chinese Academy of Agricultural Sciences, Lanzhou 730000, China; Gansu Province Research Center for Basic Disciplines of Pathogen Biology, Lanzhou 730046, China.",
+      "language": "eng",
+      "title_zh": "双亲和力富集蛋白质组学定义了 ASFV 感染期间候选的 pNP868R 相关蛋白质组。",
+      "abstract_zh": "由非洲猪瘟病毒（ASFV）引起的非洲猪瘟（ASF）仍然是全球生猪生产的主要威胁。尽管 ASFV 编码大量参与病毒转录、RNA 加工和复制的蛋白质，但许多病毒蛋白质的功能和感染相关蛋白质网络仍不清楚。 NP868R 预计参与 mRNA 加帽，但其时间表达、与病毒基因表达和复制相关标记的关联以及感染细胞中的蛋白质关联景观尚未得到系统研究。在这里，我们表征了 ASFV 感染的原代猪肺泡巨噬细胞中的 NP868R。 NP868R 转录本从感染后 8 小时开始增加，并表现出与晚期基因 B646L 相似的动力学； pNP868R 蛋白丰度同样从感染后 8 小时开始显着增加，支持晚期表达谱。在测试的条件下没有恢复到稳定的 NP868R 缺失病毒，因此 NP868R 的本质尚未得到解决。一致地，siRNA介导的NP868R敲低降低了NP868R表达，并伴随着病毒结构蛋白p30和p72的转录物和蛋白水平降低。\n为了鉴定感染过程中与 pNP868R 相关的候选蛋白，我们结合了两种互补的富集策略：从表达内源性 C 端双链球菌标记 pNP868R 的重组 ASFV 中进行亲和纯化，并使用内部单克隆抗体 6C1 4E11 进行免疫沉淀，然后进行 LC-MS/MS。两个富集工作流程鉴定了一组可重复的与 pNP868R 共同富集的候选蛋白，而不是确认的直接相互作用蛋白。功能富集主要与细胞代谢、核糖核蛋白复合物生物合成、前体代谢物和能量的产生、翻译、核糖体、剪接体和内吞作用相关途径相关。总的来说，这些发现将 pNP868R 描述为一种保守的、晚期表达的 ASFV 蛋白，与病毒复制相关标记相关，并为未来 ASFV RNA 加工和宿主-病毒相互作用的机制研究提供了一个实验衍生的候选蛋白关联网络。",
+      "translate_provider": "google",
+      "score": 5,
+      "source": "PubMed",
+      "source_url": "",
+      "pushed_at": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43233861/",
+      "doi_url": "https://doi.org/10.1016/j.vetmic.2026.111342"
+    },
     "43169843": {
       "pmid": "43169843",
       "title": "Evaluation of cVSSI-Based Direct-Infusion DIA-MS for Rapid Monoclonal Antibody Peptide Mapping.",
@@ -2973,47 +3020,6 @@
       "pushed_at": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42458707/",
       "doi_url": "https://doi.org/10.1002/btpr.88539"
-    },
-    "42449784": {
-      "pmid": "42449784",
-      "title": "Development of a Double-Antibody Sandwich ELISA for the Detection of HPV16 E6 Protein.",
-      "abstract": "Background: The HPV16 E6 oncoprotein facilitates the ubiquitin-mediated degradation of the tumor suppressor p53, constituting a pivotal mechanism underlying viral immune evasion, cellular immortalization, and ultimately, malignant transformation. This study aimed to develop a reliable detection tool for the HPV16 E6 protein. Methods: Recombinant GST-E6 and E6-His proteins were expressed and purified using a prokaryotic expression system. Female BALB/c mice were immunized with GST-E6, and two hybridoma cell lines (G11A11 and A4) stably secreting anti-HPV16 E6 monoclonal antibodies were generated via hybridoma technology. Antibody pairing experiments identified A4 and G11A11 as suitable for sandwich ELISA. The optimal detection system was established using A4 antibody at 2 μg/mL for coating, HPV16 E6-His at 5 μg/mL as the detection antigen, and G11A11-HRP at a 1:200 dilution as the detection antibody. To validate the reliability, Hacat-HPV16E6 cell lysates were tested in parallel with a commercial ELISA kit. Results: After purification, the titers of both antibodies reached 1:204,800. The lower limit of quantification (LOQ) was 4.79 ng/mL and the limit of detection (LOD) was 3.39 ng/mL. The comparison with the commercial kit showed good consistency, with percentage differences ranging from 20% to 40%, confirming that the established ELISA is reliable for quantitative detection. Conclusions: This study successfully yielded high-titer and highly specific anti-HPV16 E6 monoclonal antibodies and developed a specific double-antibody sandwich ELISA, thereby furnishing a technical foundation for both fundamental research and laboratory-based applications related to HPV16-associated tumors.",
-      "authors": [
-        "Peiyang Ding",
-        "Mingyang Yan",
-        "Xue Wang",
-        "Haili Wang",
-        "Wenying Yan",
-        "Yanwei Wang",
-        "Jingming Zhou",
-        "Aiping Wang"
-      ],
-      "journal": "Diagnostics (Basel, Switzerland)",
-      "journal_abbr": "Diagnostics (Basel)",
-      "pub_date": "2026-06-26",
-      "entrez_date": "2026-07-15",
-      "doi": "10.3390/diagnostics16132002",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "keywords": [
-        "E6 protein",
-        "double-antibody sandwich ELISA",
-        "human papillomavirus type 16",
-        "hybridoma technology",
-        "monoclonal antibody"
-      ],
-      "affiliation": "Longhu Laboratory of Advanced Immunology, Zhengzhou 450046, China.",
-      "language": "eng",
-      "title_zh": "开发用于检测 HPV16 E6 蛋白的双抗体夹心 ELISA。",
-      "abstract_zh": "背景：HPV16 E6癌蛋白促进泛素介导的抑癌基因p53降解，构成病毒免疫逃避、细胞永生化和最终恶性转化的关键机制。本研究旨在开发一种可靠的 HPV16 E6 蛋白检测工具。方法：利用原核表达系统表达并纯化重组GST-E6和E6-His蛋白。用GST-E6免疫雌性BALB/c小鼠，通过杂交瘤技术产生稳定分泌抗HPV16 E6单克隆抗体的两种杂交瘤细胞系（G11A11和A4）。抗体配对实验确定 A4 和 G11A11 适合夹心 ELISA。以2 μg/mL A4抗体包被、5 μg/mL HPV16 E6-His为检测抗原、1:200稀释的G11A11-HRP为检测抗体建立了最佳检测体系。为了验证可靠性，Hacat-HPV16E6 细胞裂解物与商业 ELISA 试剂盒同时进行了测试。结果：纯化后，两种抗体效价均达到1:204,800。\n定量下限 (LOQ) 为 4.79 ng/mL，检测限 (LOD) 为 3.39 ng/mL。与市售试剂盒的比较显示出良好的一致性，百分比差异在20%至40%之间，证实所建立的ELISA用于定量检测是可靠的。结论：本研究成功获得了高滴度、高特异性的抗HPV16 E6单克隆抗体，并开发了特异性双抗体夹心ELISA，为HPV16相关肿瘤的基础研究和实验室应用奠定了技术基础。",
-      "translate_provider": "",
-      "score": 4,
-      "source": "PubMed",
-      "source_url": "",
-      "pushed_at": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42449784/",
-      "doi_url": "https://doi.org/10.3390/diagnostics16132002"
     }
   }
 }
