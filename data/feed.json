@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30 02:26:17",
+  "generated_at": "2026-12-31 02:09:04",
   "timezone": "Asia/Shanghai",
   "query": "(见 keyword_groups)",
-  "total_articles": 70,
+  "total_articles": 69,
   "calendar": {
     "2026-08-04": [
       "43216574"
@@ -96,43 +96,43 @@
       "42470740"
     ],
     "2026-09-15": [
-      "43108477"
+      "43254305"
     ],
     "2026-09-16": [
-      "43062593"
+      "43108477"
     ],
     "2026-09-17": [
-      "43061969"
+      "43062593"
     ],
     "2026-09-18": [
-      "43051413"
+      "43061969"
     ],
     "2026-09-21": [
-      "42982626"
+      "43051413"
     ],
     "2026-09-22": [
-      "42951158"
+      "42982626"
     ],
     "2026-09-23": [
-      "42773271"
+      "42951158"
     ],
     "2026-09-24": [
-      "42768232"
+      "42773271"
     ],
     "2026-09-25": [
-      "42745724"
+      "42768232"
     ],
     "2026-09-28": [
-      "42655115"
+      "42745724"
     ],
     "2026-09-29": [
-      "42645420"
+      "42655115"
     ],
     "2026-09-30": [
-      "42489360"
+      "42645420"
     ],
     "2026-10-01": [
-      "42450443"
+      "42489360"
     ],
     "2026-10-02": [
       "43233861"
@@ -211,9 +211,6 @@
     ],
     "2026-11-06": [
       "42487284"
-    ],
-    "2026-11-09": [
-      "42458707"
     ]
   },
   "articles": {
@@ -1455,6 +1452,51 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42470740/",
       "doi_url": "https://doi.org/10.1016/j.chroma.2026.467272"
     },
+    "43254305": {
+      "pmid": "43254305",
+      "title": "Characterization of a low abundance high molecular weight species in the panitumumab reference product: Implications for biosimilar comparability assessment.",
+      "abstract": "High-molecular-weight species (HMWS) that arise during the manufacture of therapeutic antibodies are critical quality attributes. Here we identify an HMWS in the panitumumab reference product. A tiered analytical strategy was applied; SEC-MALS gave an apparent molar mass of 198.9 kDa, and CE-SDS revealed covalently disulfide-linked subunits together with an elevated light-chain to heavy-chain area ratio. Reduced intact-mass analysis revealed an unassigned 27,502 Da chain, which peptide mapping with de novo sequencing traced to a hinge-proximal extension. The species carries approximately 1.35 times the mass of the monomer. Its activity per unit mass was 72% (cell-based) and 75% (binding) of the monomer, whereas its activity per molecule was ∼0.97 and ∼1.02 times that of the monomer and thus indistinguishable within assay precision. In the lots examined, the species accounted for approximately 1% of the SEC profile. The extension terminus is identical in a distinct antibody product, indicating that such extensions are not unique to panitumumab. Size-exclusion release testing reports such species as peak-area percentages, but their structural identity may not be evident from disclosed data; proactive characterization of unassigned HMWS is therefore warranted.",
+      "authors": [
+        "Cheng Hang",
+        "Dandan Liu",
+        "Feifei Liu",
+        "Qingming Wang",
+        "Haopeng An",
+        "Bo Sun",
+        "Zhenhao Yin",
+        "Hongyan Ye",
+        "Guohua Han",
+        "Chuanlei Liu",
+        "Daoyuan Li"
+      ],
+      "journal": "Journal of pharmaceutical sciences",
+      "journal_abbr": "J Pharm Sci",
+      "pub_date": "2026-12-29",
+      "entrez_date": "2026-12-29",
+      "doi": "10.1016/j.xphs.2026.104672",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "keywords": [
+        "Biosimilar(s)",
+        "Liquid Chromatography-Mass Spectrometry (LC-MS)",
+        "Mass Spectrometry (MS)",
+        "Monoclonal antibody(s)",
+        "Protein aggregation",
+        "Protein structure(s)"
+      ],
+      "affiliation": "Institute of Biopharmaceutical Research, Qilu Pharmaceutical Co., Ltd., Jinan Shandong, China.",
+      "language": "eng",
+      "title_zh": "",
+      "abstract_zh": "",
+      "translate_provider": "",
+      "score": 6,
+      "source": "PubMed",
+      "source_url": "",
+      "pushed_at": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43254305/",
+      "doi_url": "https://doi.org/10.1016/j.xphs.2026.104672"
+    },
     "43108477": {
       "pmid": "43108477",
       "title": "A Novel Method for Measuring the Amount of Sucrose and Trehalose in Monoclonal Antibodies Using Liquid Chromatography-Tandem Mass Spectrometry Technology.",
@@ -1923,45 +1965,6 @@
       "pushed_at": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42489360/",
       "doi_url": "https://doi.org/10.1021/acs.analchem.6c01884"
-    },
-    "42450443": {
-      "pmid": "42450443",
-      "title": "The Hapten Design, Monoclonal Antibody Preparation, and Immunoassay Development for Rapid Detection of Isofenphos-Methyl.",
-      "abstract": "Isofenphos-methyl (IFP), a highly toxic and persistent organophosphate pesticide (OP), is widely used for soil pest control in crops but poses severe risks to ecological safety and human health because of its environmental accumulation and bioaccumulation. Herein, a sensitive and specific indirect competitive enzyme-linked immunosorbent assay (ic-ELISA) was developed for rapid IFP detection in vegetables. A novel IFP hapten was rationally designed and synthesized via computer-aided molecular simulation, and its structure was validated by liquid chromatography-tandem mass spectrometry (LC-MS/MS) and nuclear magnetic resonance (NMR). High-specificity anti-IFP monoclonal antibodies (mAbs) with strong anti-matrix interference were prepared for the first time using a matrix effect-enhanced screening strategy. The optimized ic-ELISA showed high sensitivity, with an IC50 of 6.087 ng/mL and a detection range of 1.165-30.490 ng/mL, and no cross-reactivity with other common OPs. Spiked recovery experiments in celery and chili pepper matrices yielded recoveries of 81.87-97.95% (RSD < 5.44%), with highly consistent LC-MS/MS results. The method exhibited a weak positive matrix effect in vegetable matrices, eliminating complex pretreatment and enabling rapid onsite detection.",
-      "authors": [
-        "Yajie Lei",
-        "Yunyun Chang",
-        "Wenchong Shan",
-        "Miao Wang",
-        "Yongxin She",
-        "A M Abd El-Aty",
-        "Jing Wang"
-      ],
-      "journal": "Foods (Basel, Switzerland)",
-      "journal_abbr": "Foods",
-      "pub_date": "2026-07-01",
-      "entrez_date": "2026-07-15",
-      "doi": "10.3390/foods15132325",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "keywords": [
-        "hapten prediction",
-        "indirect competitive enzyme-linked immunosorbent assay",
-        "isofenphos-methyl",
-        "monoclonal antibody"
-      ],
-      "affiliation": "National Nanfan Research Institute (Sanya), Chinese Academy of Agricultural Sciences, Sanya 572024, China.",
-      "language": "eng",
-      "title_zh": "用于快速检测甲基异苯磷的半抗原设计、单克隆抗体制备和免疫测定法开发。",
-      "abstract_zh": "甲基异苯磷（IFP）是一种高毒、持久性有机磷农药（OP），广泛用于农作物土壤害虫防治，但因其环境富集和生物富集而对生态安全和人类健康构成严重风险。本文开发了一种灵敏且特异的间接竞争酶联免疫吸附测定 (ic-ELISA)，用于快速检测蔬菜中的 IFP。通过计算机辅助分子模拟合理设计并合成了一种新型IFP半抗原，并通过液相色谱-串联质谱（LC-MS/MS）和核磁共振（NMR）对其结构进行了验证。采用基质效应增强筛选策略，首次制备了具有强抗基质干扰的高特异性抗IFP单克隆抗体（mAb）。优化后的ic-ELISA具有较高的灵敏度，IC50为6.087 ng/mL，检测范围为1.165-30.490 ng/mL，且与其他常见OP无交叉反应。芹菜和辣椒基质中的加标回收率实验的回收率为 81.87-97.95% (RSD < 5.44%)，且 LC-MS/MS 结果高度一致。\n该方法在蔬菜基质中表现出微弱的正基质效应，无需复杂的预处理，可实现快速现场检测。",
-      "translate_provider": "",
-      "score": 6,
-      "source": "PubMed",
-      "source_url": "",
-      "pushed_at": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42450443/",
-      "doi_url": "https://doi.org/10.3390/foods15132325"
     },
     "43233861": {
       "pmid": "43233861",
@@ -2977,49 +2980,6 @@
       "pushed_at": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42487284/",
       "doi_url": "https://doi.org/10.1177/10849785261458520"
-    },
-    "42458707": {
-      "pmid": "42458707",
-      "title": "Screening of bispecific antibodies during single cell cloning of recombinant Chinese hamster ovary cell lines to improve titer and product quality.",
-      "abstract": "Development of therapeutic bispecific antibodies (BsAbs) poses significant manufacturability challenges associated with correct chain pairing and an increased diversity of impurities. Here we address this with a product quality assessment during cell line development (CLD), forgoing the need for genetic characterization during cell line screening. Using Chinese Hamster Ovary (CHO) cell lines expressing a panel of monoclonal antibodies (mAb) and BsAbs, we demonstrate the highly specific binding of SpotLight™ Huλ, Huĸ and HuFc reagents to their target chain isotypes (lambda or kappa light chain and Fc regions) during single cell cloning workflows on a Bruker Beacon® Optofluidic System. We then demonstrate combinatorial use of SpotLight™ Huλ and Huĸ reagents as an early product quality indicator on a CHO cell line expressing a BsAb with dual kappa-lambda light chain configuration. Cell lines presenting equal binding profiles for each SpotLight assay exhibited platform-typical heterodimer levels with an average of 87.26% following fed-batch bioreactor production assessment. Conversely, cell lines biased towards either SpotLight™ assay resulted in lower than desired heterodimer (0%-84.23%) and increased associated impurities. This study demonstrates the application of dual SpotLight™ assays as an identifier of CHO cell lines expressing a kappa-lambda light chain BsAb with a high heterodimer percentage. This allows cell lines with optimal product quality to be identified earlier in CLD, resulting in fewer cell lines being progressed to resource-intensive fed-batch studies and subsequent product quality assessment. Furthermore, this assay provides an opportunity to characterize impurity expression biases prior to developing downstream purification processes.",
-      "authors": [
-        "Molly Robinson",
-        "Jessica Willmott",
-        "Holly Corrigall",
-        "Daniela Lega",
-        "Joseph Stirling",
-        "Vithiya Vimalraj",
-        "Mitul Patel",
-        "Robyn Emmins"
-      ],
-      "journal": "Biotechnology progress",
-      "journal_abbr": "Biotechnol Prog",
-      "pub_date": "2026-07-15",
-      "entrez_date": "2026-07-16",
-      "doi": "10.1002/btpr.88539",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "keywords": [
-        "Beacon® optofluidic system",
-        "BsAb",
-        "SpotLight™ assay",
-        "bispecific antibody",
-        "cell line development",
-        "product quality",
-        "single cell cloning"
-      ],
-      "affiliation": "BioPharm Process Research, Drug Substance Development, GSK, Stevenage, UK.",
-      "language": "eng",
-      "title_zh": "在重组中国仓鼠卵巢细胞系的单细胞克隆过程中筛选双特异性抗体，以提高效价和产品质量。",
-      "abstract_zh": "治疗性双特异性抗体 (BsAb) 的开发带来了与正确的链配对和增加的杂质多样性相关的重大可制造性挑战。在这里，我们通过细胞系开发 (CLD) 过程中的产品质量评估来解决这个问题，而无需在细胞系筛选过程中进行遗传表征。使用表达一组单克隆抗体 (mAb) 和 BsAb 的中国仓鼠卵巢 (CHO) 细胞系，我们在 Bruker Beacon® 光流控系统上的单细胞克隆工作流程中证明了 SpotLight™ Huλ、Huĸ 和 HuFc 试剂与其靶链同种型（lambda 或 kappa 轻链和 Fc 区）的高度特异性结合。然后，我们展示了 SpotLight™ Huλ 和 Huĸ 试剂的组合使用，作为表达具有双 kappa-lambda 轻链配置的 BsAb 的 CHO 细胞系的早期产品质量指标。在每次 SpotLight 测定中呈现相同结合谱的细胞系表现出平台典型的异二聚体水平，在补料分批生物反应器生产评估后平均为 87.26%。\n相反，偏向于 SpotLight™ 检测的细胞系会导致异二聚体低于预期 (0%-84.23%) 并增加相关杂质。本研究展示了双 SpotLight™ 测定法作为表达具有高异二聚体百分比的 kappa-lambda 轻链 BsAb 的 CHO 细胞系的标识符的应用。这使得在 CLD 中能够更早地鉴定出具有最佳产品质量的细胞系，从而减少进入资源密集型补料分批研究和随后的产品质量评估的细胞系。此外，该测定提供了在开发下游纯化工艺之前表征杂质表达偏差的机会。",
-      "translate_provider": "",
-      "score": 4,
-      "source": "PubMed",
-      "source_url": "",
-      "pushed_at": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42458707/",
-      "doi_url": "https://doi.org/10.1002/btpr.88539"
     }
   }
 }
