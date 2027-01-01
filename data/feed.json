@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31 02:09:04",
+  "generated_at": "2027-01-01 02:27:04",
   "timezone": "Asia/Shanghai",
   "query": "(见 keyword_groups)",
-  "total_articles": 69,
+  "total_articles": 70,
   "calendar": {
     "2026-08-04": [
       "43216574"
@@ -174,42 +174,45 @@
       "42546983"
     ],
     "2026-10-21": [
-      "43122884"
+      "43262214"
     ],
     "2026-10-22": [
-      "43093259"
+      "43122884"
     ],
     "2026-10-23": [
-      "43083725"
+      "43093259"
     ],
     "2026-10-26": [
-      "42911708"
+      "43083725"
     ],
     "2026-10-27": [
-      "42896357"
+      "42911708"
     ],
     "2026-10-28": [
-      "42862297"
+      "42896357"
     ],
     "2026-10-29": [
-      "42825421"
+      "42862297"
     ],
     "2026-10-30": [
-      "42799870"
+      "42825421"
     ],
     "2026-11-02": [
-      "42794422"
+      "42799870"
     ],
     "2026-11-03": [
-      "42667144"
+      "42794422"
     ],
     "2026-11-04": [
-      "42568918"
+      "42667144"
     ],
     "2026-11-05": [
-      "42554770"
+      "42568918"
     ],
     "2026-11-06": [
+      "42554770"
+    ],
+    "2026-11-09": [
       "42487284"
     ]
   },
@@ -1487,9 +1490,9 @@
       ],
       "affiliation": "Institute of Biopharmaceutical Research, Qilu Pharmaceutical Co., Ltd., Jinan Shandong, China.",
       "language": "eng",
-      "title_zh": "",
-      "abstract_zh": "",
-      "translate_provider": "",
+      "title_zh": "帕尼单抗参考产品中低丰度高分子量物质的表征：对生物仿制药可比性评估的影响。",
+      "abstract_zh": "治疗性抗体制造过程中产生的高分子量物质 (HMWS) 是关键的质量属性。在这里，我们确定了帕尼单抗参考产品中的 HMWS。应用了分层分析策略； SEC-MALS 给出的表观摩尔质量为 198.9 kDa，CE-SDS 揭示了共价二硫键连接的亚基以及升高的轻链与重链面积比。减少的完整质量分析揭示了一条未分配的 27,502 Da 链，该链通过从头测序的肽图谱追踪到铰链近端延伸。该物质的质量约为单体质量的 1.35 倍。其每单位质量的活性分别为单体的 72%（基于细胞）和 75%（结合），而每分子的活性分别为单体的 ∼0.97 和 ∼1.02 倍，因此在测定精度内无法区分。在所检查的批次中，该物种约占 SEC 分布的 1%。不同抗体产品中的延伸末端是相同的，表明此类延伸并非帕尼单抗所独有。\n尺寸排除释放测试报告了诸如峰面积百分比之类的物种，但从披露的数据中它们的结构特性可能并不明显；因此，有必要对未分配的 HMWS 进行主动表征。",
+      "translate_provider": "google",
       "score": 6,
       "source": "PubMed",
       "source_url": "",
@@ -2467,6 +2470,43 @@
       "pushed_at": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42546983/",
       "doi_url": "https://doi.org/10.1016/j.ejpb.2026.115202"
+    },
+    "43262214": {
+      "pmid": "43262214",
+      "title": "Orthogonal Chemoproteomic Profiling of Drug-Target Interactions and Affinities.",
+      "abstract": "Elucidating the global pharmacological interactome of therapeutics is critical for delineating their efficacy, off-target toxicities, and resistance mechanisms. While competitive chemoproteomics enables the simultaneous profiling of Drug-Target Interaction (DTI) and Drug-Target Affinity, current label-free approaches are fundamentally plagued by two opposing challenges: high biochemical background noise that generates false positives and stochastic single-point quantitative outliers that distort curve fitting, leading to severe algorithmic false negatives. Here, we present OPTIC, an orthogonal label-free chemoproteomic platform that integrates affinity purification-mass spectrometry with competitive binding assays to improve the specificity and fidelity of drug-target profiling. OPTIC is supported by InteractomeProfiler, a companion analysis suite featuring an R2-Gain Score-weighted regression framework that detects and penalizes localized outliers, thereby rescuing authentic dose-response relationships missed by conventional models. Across a rapid three-day workflow, OPTIC enabled high-confidence profiling of DTIs and relative affinities across distinct therapeutic modalities. For the small-molecule inhibitor olaparib, OPTIC recovered the canonical targets PARP1 and PARP2 together with their relative affinities (EC50 = 0.14 nM and 15.74 nM, respectively). Applied to the monoclonal antibody trastuzumab, OPTIC uncovered a previously uncharacterized translation-associated protein complex, and the derived EC50 values showed strong correlation with calculated binding free energies (Pearson's r = 0.704, p-value = 0.0105). Ultimately, by deciphering the authentic pharmacological interactome, OPTIC paves the way for uncovering elusive off-target toxicities, interrogating complex resistance mechanisms, and guiding the rational design of next-generation therapeutics.",
+      "authors": [
+        "Yun Wu",
+        "Liuqing She",
+        "Wei Liu",
+        "Shun Shen",
+        "Chunhui Deng"
+      ],
+      "journal": "Analytical chemistry",
+      "journal_abbr": "Anal Chem",
+      "pub_date": "2026-12-31",
+      "entrez_date": "2026-12-31",
+      "doi": "10.1021/acs.analchem.6c07330",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "keywords": [
+        "chemoproteomics",
+        "drug−target affinity",
+        "polypharmacology",
+        "target deconvolution"
+      ],
+      "affiliation": "Department of Chemistry, Fudan University, 2005 Songhu Road, Shanghai200438, P. R. China.",
+      "language": "eng",
+      "title_zh": "药物-靶标相互作用和亲和力的正交化学蛋白质组学分析。",
+      "abstract_zh": "阐明治疗方法的整体药理学相互作用组对于描述其疗效、脱靶毒性和耐药机制至关重要。虽然竞争性化学蛋白质组学能够同时分析药物-靶标相互作用 (DTI) 和药物-靶标亲和力，但当前的无标记方法从根本上受到两个相反挑战的困扰：产生假阳性的高生化背景噪声和扭曲曲线拟合的随机单点定量异常值，导致严重的算法假阴性。在这里，我们推出了 OPTIC，这是一个正交的无标记化学蛋白质组学平台，它将亲和纯化-质谱法与竞争性结合测定相结合，以提高药物靶标分析的特异性和保真度。 OPTIC 得到 InteractomeProfiler 的支持，InteractomeProfiler 是一个配套分析套件，具有 R2-Gain 得分加权回归框架，可检测和惩罚局部异常值，从而挽救传统模型遗漏的真实剂量反应关系。在为期三天的快速工作流程中，OPTIC 能够对不同治疗方式的 DTI 和相对亲和力进行高置信度分析。\n对于小分子抑制剂奥拉帕尼，OPTIC 恢复了典型靶标 PARP1 和 PARP2 及其相对亲和力（EC50 分别 = 0.14 nM 和 15.74 nM）。将 OPTIC 应用于单克隆抗体曲妥珠单抗后，发现了一种先前未表征的翻译相关蛋白复合物，并且得出的 EC50 值与计算的结合自由能显示出很强的相关性（Pearson's r = 0.704，p 值 = 0.0105）。最终，通过破译真实的药理学相互作用组，OPTIC 为揭示难以捉摸的脱靶毒性、探究复杂的耐药机制以及指导下一代疗法的合理设计铺平了道路。",
+      "translate_provider": "google",
+      "score": 4,
+      "source": "PubMed",
+      "source_url": "",
+      "pushed_at": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43262214/",
+      "doi_url": "https://doi.org/10.1021/acs.analchem.6c07330"
     },
     "43122884": {
       "pmid": "43122884",
